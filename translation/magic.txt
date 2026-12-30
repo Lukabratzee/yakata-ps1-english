@@ -1,0 +1,47 @@
+0 Dummy|Dummy
+1 Nightmare Flame|Attack: fire, one enemy
+2 Nightmare Bolt|Attack: light, one enemy
+3 Nightmare Windfang|Attack: wind, all enemies
+4 Nightmare Eruption|Attack: fire, one enemy
+5 Nightmare Slash|Attack: wind, one enemy
+6 Nightmare Thunder|Attack: light, all enemies
+7 Nightmare Flash|Attack: light, one enemy
+8 Nightmare Quake|Attack: earth, one enemy
+9 Nightmare Firering|Attack: fire, all enemies
+10 Breath of Fire|Attack: fire, an area
+11 Nightmare Gale|Attack: wind, one enemy
+12 Breath of Water|Attack: water, an area
+13 Nightmare Tremor|Attack: earth, all enemies
+14 Breath of Light|Attack: wind, an area
+15 Nightmare Whirlwind|Attack: wind, all enemies
+16 Nightmare Skybolt|Attack: light, one enemy
+17 Breath of Earth|Attack: earth, an area
+18 Nightmare Inferno|Attack: fire, one enemy
+19 Nightmare Charge|Team magic A1
+20 Nightmare Charge|Team magic A2
+21 Nightmare Charge|Team magic A3
+22 Nightmare Wave|Team magic B1
+23 Nightmare Wave|Team magic B3
+24 Nightmare Shift|Team magic C1
+25 Nightmare Shift|Team magic C2
+26 Nightmare Shift|Team magic C3
+27 Nightmare Blossom|Team magic D1
+28 Nightmare Blossom|Team magic D2
+29 Nightmare Blossom|Team magic D3
+30 Nightmare Star|Team magic E1
+31 Nightmare Star|Team magic E2
+32 Nightmare Star|Team magic E3
+33 Nightmare Grace|Restores HP (one member)
+34 Nightmare Dew|Restores HP (everyone)
+35 Nightmare Blessing|Restores HP (one member)
+36 Nightmare Rain|Restores HP (everyone)
+37 Nightmare River|Restores HP (everyone)
+38 Nightmare Miracle|Restores HP (one member)
+39 Nightmare Relief|Cures any condition
+40 Nightmare Gloom|Makes enemies "weak"
+41 Nightmare Chains|Makes enemies "slow"
+42 Nightmare Valour|Makes members "strong"
+43 Nightmare Mirror|Makes members "reflect"
+44 Nightmare Timeslip|AP +1
+45 Nightmare Gust|Attack: wind, one enemy
+46 Nightmare Mudslide|Attack: earth, all enemies

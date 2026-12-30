@@ -1,0 +1,193 @@
+0 Man-Eating Tree
+1 Killer Ant
+2 Giant Spider
+3 Centipede
+4 Killer Moth
+5 Hanged Man
+6 Giant Cockroach
+7 Red Spider
+8 Burning Man
+9 Weeping Woman
+10 Wooden Doll
+11 Wooden Doll
+12 Barrel
+13 Rose Woman
+14 Black Wooden Doll
+15 Black Wooden Doll
+16 Mogi
+17 Stilt Man
+18 The Scream
+19 Colossal Cockroach
+20 Anguish
+21 Mercator
+22 Venus
+23 Nike
+24 Moebius
+25 Killer Snake
+26 Red Centipede
+27 Giant Bat
+28 Killer Bee
+29 Egyptian Cross
+30 Egyptian Cross
+31 Lycanthrope
+32 X
+33 Minotaur
+34 Room 409
+35 Cyclops
+36 Vertigo
+37 XY
+38 Werewolf
+39 Atropos
+40 Ox Demon
+41 XYZ
+42 Killer Robot
+43 Harpy
+44 Sphinx
+45 Siren
+46 Nosferatu
+47 Demon Bird
+48 She-Monster
+49 Genie
+50 Frank
+51 Tremendous Scream
+52 Innsmouth
+53 Red Bat
+54 Ron
+55 Ron
+56 Ron
+57 Stringed Doll
+58 Stringed Doll
+59 Stringed Doll
+60 Iron Rat's Cage
+61 Taro
+62 Yoshida
+63 Yoshida
+64 Issun-boshi
+65 Kikuno
+66 Puppet
+67 Jiro
+68 Taro
+69 Skeleton
+70 Snowman
+71 Misha
+72 Misha
+73 Devil's Handball
+74 Hanako
+75 Marionette
+76 Marianne
+77 Lily
+78 George
+79 Puppet Master
+80 Midori
+81 Tin King
+82 Curse
+83 Curse
+84 Bob
+85 Clown
+86 Corrosion
+87 Corrosion
+88 Trilobite
+89 Odontogriphus
+90 Anomalocaris
+91 Doedicurus
+92 Opabinia
+93 Moa
+94 Megatherium
+95 Sabre-Toothed Tiger
+96 Dodo
+97 Triceratops
+98 Tyrannosaurus
+99 Nippon Jay
+100 Wings of Darkness
+101 Flying Horse
+102 Twilight Stranger
+103 Lamp of God
+104 Ouroboros
+105 Dark Star x
+106 Dark Star x
+107 Dark Star x
+108 Dark Star y
+109 Dark Star y
+110 Dark Star y
+111 Dark Star z
+112 Dark Star z
+113 Dark Star z
+114 Poison Monkey
+115 Poison Monkey
+116 Chinese Orange
+117 Room 509
+118 Severed Head Chime
+119 Philosopher's Room
+120 Violent Vertigo
+121 Level 7
+122 Crystal Pyramid
+123 Level 49
+124 Dark Pyramid
+125 Level 2401
+126 Blood Pyramid
+127 The Killer I
+128 The Killer II
+129 Laughing Woman
+130 Golden Venus
+131 Dali's Cocoon
+132 Tremendous Scream
+133 Zombie Kiichi
+134 Aesthete
+135 Aesthete
+136 Magician from Hell
+137 Double-Headed Devil
+138 Captain Cut-Throat
+139 Dogra
+140 Magra
+141 Downfall
+142 Nihility
+143 Ranko Doll
+144 Tiger Doll
+145 Rika Doll
+146 Tenku Doll
+147 Ayame
+148 Ayame
+149 Ruin
+150 Marine Chimera
+151 Land Chimera
+152 Sky Chimera
+153 Towa
+154 Michinori
+155 Aeon
+156 Orochi
+157 Tamami
+158 Arima
+159 Kinugawa
+160 Beppu
+161 Orochi (Nightmare)
+162 Tamami (Nightmare)
+163 Arima (Nightmare)
+164 Kinugawa (Nightmare)
+165 Beppu (Nightmare)
+166 Chiori
+167 Evolved Chiori
+168 Reality
+169 Reality
+170 Reality
+171 Double-Headed Devil
+172 Laughing Woman II
+173 Golden Venus II
+174 Dali's Cocoon II
+175 Tremendous Scream II
+176 Tremendous Scream II
+177 Magician from Hell II
+178 Double-Headed Devil II
+179 Double-Headed Devil II
+180 Captain Cut-Throat II
+181 Dogra II
+182 Magra II
+183 Ranko Doll II
+184 Tiger Doll II
+185 Rika Doll II
+186 Tenku Doll II
+187 Aesthete II
+188 Aesthete II
+189 Downfall II
+190 Ruin II
+191 Aeon II
+192 Dummy

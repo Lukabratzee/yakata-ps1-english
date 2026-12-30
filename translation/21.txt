@@ -1,0 +1,539 @@
+1 Hey, why don't we take a look at the boat?
+2 Hey, shouldn't we try the boat after all?
+3 You think Mizuki's somewhere?
+4 I don't know about that, but something's bothering me.
+5 Huh?
+6 What is it?
+7 It looks as if somebody's used the boat. Look, there's all this on the deck...
+8 So there is. It's filthy. Hey, ain't these fish scales?
+9 It's really dirty. Aren't these fish scales?
+10 What does that mean? The key to this boat was supposed to be missing...
+11 It does look as if this boat has been used...
+12 How strange.
+13 The key goes missing now, of all times. Talk about bad luck.
+14 You said it.
+15 There's a boat.
+16 There's no point getting on it again and again.
+17 There's no key, so I can't start it.
+18 Huh? That's odd.
+19 Something wrong?
+20 ...The deck's been cleaned. Remember, last time we looked it was covered in fish scales and things?
+21 Oh, you're right. It's clean now.
+22 Maybe that Beppu fellow cleaned it.
+23 The key's lost and nobody can use this boat, right? And he came all the way out here just to clean it?
+24 With the Nightmare Forest in between...
+25 Mm. That is odd.
+26 It looks as if somebody's used the boat. Look, there's all this on the deck...
+27 So there is. It's filthy. Aren't these fish scales?
+28 Ugh... Hold on a moment.
+29 Why did you come out here, Ranko?
+30 Why do you think? With evidence this blatant staring us in the face...
+31 Evidence?
+32 The dirt on that deck, of course.
+33 The key's missing, so nobody can use the boat. Yet its deck is covered in fish scales and who knows what. What's more...
+34 Think back. When we got back from the Mill House, what did Arima say?
+35 Arima... You mean the cook?
+36 Um... I think he said tonight's menu would be fish, or something like that.
+37 What he said was, "Tonight's menu is built around fish from local waters."
+38 And just as he said, dinner that night was made with fresh fish.
+39 It was delicious, that fish.
+40 And how exactly did he get hold of that fish?
+41 Well... I think he said he'd caught it himself.
+42 Right. But nowhere on this island is there a decent spot for fishing, is there?
+43 Oh... Now that you mention it, no.
+44 And on top of that, the mess on this deck... A boat that can't be used shows every sign of having been used.
+45 The answer's obvious. In other words...
+46 Arima took this boat out to sea and caught the fish there. What else could it be?
+47 Then...
+48 Then this boat does run?
+49 Exactly. The missing key was a lie. Arima at least must know where it is.
+50 And the deck's clean now because he realised afterwards that we mustn't see it?
+51 Probably.
+52 But why tell a lie like that? To stop us from contacting the mainland?
+53 That's what I'd say. He didn't want the police called in, I suppose.
+54 Which means...
+55 He's the one who killed Chiori?
+56 I wouldn't go that far yet... but yes, he's certainly suspicious. Arima, and Beppu too.
+57 Beppu... Him as well?
+58 He seems to be the one who runs this boat, so I'd say he's the first person we ought to suspect.
+59 ...You're right.
+60 Think back. The day we got back from the Mill House, what was for dinner?
+61 Um... I think it was some kind of fish...
+62 Right. Fish. And made with extremely fresh ingredients...
+63 It was delicious, that.
+64 And how exactly did anyone get hold of fish that fresh?
+65 Well...
+66 If the boat can't be used, they can't have gone to buy it. So did somebody catch it?
+67 But nowhere on this island is there a decent spot for fishing, is there?
+68 ...No, there isn't.
+69 Somebody took this boat out to sea. Most likely Arima, the cook himself, or else that Beppu fellow.
+70 And caught the fish out there. What else could it be?
+71 You mean this boat does run?
+72 Exactly. The missing key was a lie. Arima or Beppu, at least, must know where it is.
+73 But why tell a lie like that? To stop us from contacting the mainland?
+74 So one of those two killed Chiori?
+75 I wouldn't go that far yet... but yes, they're certainly suspicious.
+76 ...I suppose so.
+77 Shall we see whether the boat runs?
+78 There we go. The engine's started...
+79 Now then, what shall we do?
+80 What do you mean?
+81 The boat runs. That means we can get off this island, doesn't it?
+82 We could go to the mainland and bring back the police.
+83 What will you do?<15>Set off in the boat/Leave it for now
+84 OK. Off we go!
+85 Ranko, can you even drive a boat?
+86 What sort of great detective can't handle a boat or two?
+87 Wow. So you have a licence.
+88 A licence? Of course not.
+89 Of course not...? Now wait a minute.
+90 It'll be fine. It's much the same as a car.
+91 Ranko, won't you get seasick? You were in a terrible state on the way over here.
+92 It's Souichi who can't take boats. I'm a different personality.
+93 Does it work like that?
+94 What's going on? Isn't that Tsunojima?
+95 Oh, it is. But why...?
+96 Is there a Nightmare barrier here too?
+97 So Tsunojima and the sea around it are completely sealed in?
+98 Could be. There are monsters in the forest and the maze, so the island is clearly under the influence of the Nightmare...
+99 And just when we'd got the boat to run...
+100 Looks as if we'll have to give up on escaping from the island for now.
+101 Let's leave it for now, then. I'm worried about where Mizuki's got to, as well.
+102 Even with the boat, we can't leave the island. Let's not.
+103 Where are you going? Aren't we going to look for Mizuki and the others?
+104 It's no use, I think, however often we try.
+105 Um, Ranko? About us finding the boat key, should we tell the people at the mansion...?
+106 I think we'd better keep it to ourselves for now.
+107 But surely Mr. Kinugawa, at least...
+108 Arima and Beppu are the obvious suspects, but we can't be sure the others are innocent either.
+109 Suspecting everything is the first rule of detection.
+110 I see...
+111 For the time being, let's pretend we don't know a thing.
+112 You said the boat key was in this hut, didn't you?
+113 Let's go over every corner of it once more.
+114 Let's have a look, then.
+115 There's a well.
+116 It's dark inside. I can't see much.
+117 Oh...
+118 Don't any of you feel anything?
+119 ......
+120 Do you feel something?
+121 I don't feel a thing.
+122 Neither do I, really...
+123 Feel what, Yurie?
+124 The Nightmare...
+125 The Nightmare? Out here?
+126 You don't mean... from inside this well?
+127 ...Yes. I can feel something horrible, just like what I felt in the Mill House.
+128 How can I put it? It's as if a wet hand were stroking my insides...
+129 A hand on your insides? Ugh, that's disgusting.
+130 That's the kind of horrible presence I can feel hanging around here.
+131 Compared with the Nightmare that filled the Mill House, it's far weaker, though...
+132 There's no doubt you have the ability to detect the Nightmare, Yurie.
+133 If you say so, perhaps we should take a look.
+134 It looks as if we can get in. See, here.
+135 Please be careful. I can feel the Nightmare.
+136 What shall we do?
+137 It'd be a shame to turn back now. Let's go in and see.
+138 Searching the Decagon House comes first.
+139 This is no time to be going off to the forest.
+140 <0c01>, quick, to the Decagon House!
+141 There's a doorbell.
+142 Ring it?<15>Ring/Don't ring
+143 Um, excuse me, is this... the Blue Mansion?
+144 Would you be Master <0c01> Koga?
+145 Ah... yes.
+146 You are very late, sir. When we heard that you had not come to the harbour at the appointed time, we were most concerned.
+147 Please, do come in. I am Kinugawa, the butler.
+148 Isn't this the place in the photograph?
+149 ...I knew it.
+150 You knew what?
+151 Look. The Blue Mansion in this photograph and the one standing here now... They're different.
+152 What?
+153 Compare them carefully.
+154 This one shows Koyo Hiryu and Seiji Nakamura in front of the Blue Mansion...
+155 And this one shows Michinori Koga and Seiji Nakamura...
+156 It's the same place in both, right?
+157 But...
+158 ...They're quite different, aren't they?
+159 Aren't they?
+160 Everyone at the mansion, Chiori Nakamura included, told us the same thing.
+161 That this Blue Mansion burned down two years ago, and that Chiori had it rebuilt exactly as it was before.
+162 But it isn't. The Blue Mansion before the fire and the Blue Mansion standing here now... They aren't the same at all.
+163 What does that mean?
+164 I can't say for certain, but it might just be...
+165 Why, there you all are.
+166 Dinner will be ready shortly. Please come inside.
+167 <0c01>, let's take shelter, quickly!
+168 To the Decagon House! We have to take shelter there!
+169 It's locked, as I thought.
+170 Right, leave it to me.
+171 It's locked, as I thought. What shall we do?
+172 Nothin' for it but to break it down. If the four of us ram it together, it's bound to give.
+173 Won't Mr. Kinugawa be angry with us?
+174 It'll be fine. Let's do it.
+175 One, two, three!
+176 What is it with this door? Four of us threw ourselves at it and it didn't budge...
+177 Raaaargh!
+178 Wh-what? What's wrong, Ranko?
+179 Hold on a moment.
+180 What's with him?
+181 Who knows? Maybe he isn't a split personality at all. Maybe there are three of them.
+182 Surely not.
+183 Looks like you hit the nail on the head, Miruko.
+184 Um, and who might you be?
+185 Me?
+186 I am the third personality of Souichi Akagi...
+187 The masked wrestler of the century, the fighting god Thunder Tiger!
+188 I... I see.
+189 Hey, what's that? What's with the doubtful look?
+190 Just you watch. I'll have this door down in no time.
+191 Um, but there is somebody with a key...
+192 You what?
+193 Here goes!
+194 Thunder Special Sky-High Attack!
+195 Impossible. I threw myself at it and it didn't break?
+196 It looks as if some special power is at work on this door.
+197 Special power?
+198 I'm not sure, but... it's something you wouldn't normally believe possible, something strange...
+199 Otherwise no door, however solid, could take all that without budging an inch.
+200 What should we do?
+201 It looks as if we'll have to open it with a key.
+202 We used the decagonal key!
+203 It's locked.
+204 Please take care not to lose the key.
+205 They seem to keep pigs in here.
+206 Come to think of it, Mr. Arima said something about that.
+207 Mr. Kinugawa, so this is where you were. We can get into the Decagon House now...
+208 Ah, the front door has opened? I am very glad to hear it.
+209 So we'd like to look through all the rooms in there.
+210 Please feel free.
+211 There are some doors that are locked. So...
+212 Ah, of course. The key that was in Miss Chiori's bedroom, yes?
+213 May we borrow it?
+214 Certainly.
+215 Miss Chiori instructed me to assist you all in every way.
+216 Ah, here it is. This would be the key.
+217 You got Decagon Key 1!
+218 I shall take my leave, then.
+219 When I came to,
+220 I was lying all alone
+221 on the beach of that island...
+222 Let's look around the outside of the mansion first.
+223 A letter?
+224 The address says...
+225 <0c01> Koga...
+226 Is that... my name?
+227 Oh... I just don't know.
+228 The sender is... Chiori Nakamura. And the address... No, the ink has run here too. I can't read it.
+229 ........................../............be surprised........................../this is extremely important......................./....r my...............trust.....instructions............../............
+230 ...........you must, without fail, come to..../island in Kyushu.................................../to do so............your.....mission./Even now, when people no longer dream,/you................still have nightmares....../............
+231 Why do you still............nightmares.........?/To know why.....................you must come/to Tsunojima............................/.....the world is.........a critical state............/In people's sleep........the lost nightmares,/with terrible power........are eating into our/world.............if this is left as it is,/something dreadful will......................
+232 Still having nightmares.........on that power of/yours, as it were......the survival of this world/depends................................/It is hard to believe..................., but please,/to me........the Blue Mansion on Tsunojima......./............................................../To <0c01> Koga/              The Master of the Blue Mansion
+233 Could this be Tsunojima?
+234 And what on earth... am I?
+235 What was that forest just now?
+236 Those monsters... They were just like, well, a nightmare...
+237 The letter said something like "nightmares are eating into the real world". Is there some connection?
+238 Oh yes. There's something I've been wondering about...
+239 What is it?
+240 Those photographs...
+241 Photographs?
+242 The one of my father we found in the Clock House... Michinori Koga. And the one of Koyo Hiryu we found in the Doll House.
+243 Both of them were standing with Seiji Nakamura. It's been on my mind ever since.
+244 Both were taken in front of the Blue Mansion, weren't they?
+245 Right. I'd like to go and find the spot where they were taken.
+246 Hmm, I see.
+247 Round towers on all four sides, joined by long corridors... So that's the layout.
+248 And that huge triple waterwheel...
+249 Hence the Mill House.
+250 Right. Hence the Mill House.
+251 A mansion deep in the mountains... Three waterwheels... And... a girl...
+252 A girl?
+253 Oh, no... It's nothin'.
+254 Shall we go inside, then?
+255 Let's look around the building a little more.
+256 No good. It won't budge.
+257 The gate's open!
+258 The people who were inside have already left, I suppose.
+259 So we can get out? Then we can go straight home from here.
+260 Hey, hey. You're not just going to go home, are you?
+261 This is Okayama, right? You want us to go all the way back to Kyushu?
+262 The police come first. We have to report the murder and get them to investigate on Tsunojima.
+263 Murder?
+264 There was a murder in the place we were at before we came here.
+265 And get this: it was a locked-room murder.
+266 Still, once the police look into it, they'll have it solved in no time.
+267 I wonder about that.
+268 What's that supposed to mean?
+269 I don't think things will go quite that smoothly.
+270 ...Well, let's get outside first, anyway.
+271 It's really high.
+272 We'll never climb that.
+273 It's a stone building.
+274 It's Seiji Nakamura's work too, but it's built very differently from the Blue Mansion.
+275 There seems to be a long hallway here.
+276 This is the corridor.
+277 There seems to be a long hallway here. ...Still, this side is awfully high.
+278 This is the corridor. From outside, it looks as if this part is a good deal higher than the rest...
+279 What's this? It seems to be a very large room...
+280 Huh? There's somebody inside.
+281 This is where the round hall was.
+282 There are no windows, so I can't see in. Still, it's really high.
+283 There was a round hall here too.
+284 This seems to be the dining room.
+285 This was the dining room.
+286 What's wrong, Mizuki?
+287 Nah, it's this view... I really have seen it before.
+288 A mansion deep in the mountains, three huge waterwheels. And then... Yurie...
+289 Mizuki?
+290 ...Huh? Oh, it's you, Miruko.
+291 What's wrong? You've gone all quiet.
+292 Nah... That girl called Yurie we were talkin' about before... I reckon I know her.
+293 What?
+294 Really?
+295 I have been here before, a long time ago.
+296 When I was a kid... Must be eight or nine years ago now.
+297 My gran had a house in the country in Okayama, and I went to stay there in the summer holidays. And then...
+298 One day I was explorin' the forest on my own and got lost... I walked for hours, and then I came across this huge mansion.
+299 The girl I met then... She must've been the ward of that Kiichi Fujinuma we were talkin' about.
+300 Hmm. So that's what happened. The Mill House of your memories.
+301 And I bet this Yurie was a beautiful girl, just your type. And you've never been able to forget her...
+302 N-no, it ain't like that.
+303 Ooh, young love.
+304 Aw, give over... Not you too, Souichi...
+305 Give over... Not you too, Ranko...
+306 Oh dear. Mizuki, you're bright red.
+307 It's a huge waterwheel. Three of them, in fact...
+308 This triple waterwheel must be how the Mill House got its name.
+309 It isn't turning now, though.
+310 When we emerged
+311 from the endless darkness...
+312 we were standing
+313 in front of the mansion.
+314 Where are we? What on earth happened?
+315 What's that buildin'? It's a mighty grand... Huh?
+316 That's... I feel like I've seen it somewhere before...
+317 It's the Mill House, I bet.
+318 The Mill House? That thing?
+319 The mansion Seiji Nakamura designed for a man called Kiichi Fujinuma... It was in the computer database, remember?
+320 But Miruko, the Mill House is supposed to be in the mountains of Okayama...
+321 That's what it said.
+322 So what, we've come all the way from an island off Kyushu to the wilds of Okayama?
+323 Hah. You can't seriously expect me to believe that.
+324 "This building now holds within it a space that transcends the laws of reality."
+325 It said that too, remember? Under "Decagon House" in the database. So...
+326 Beyond that door there was one of those spaces, one that transcends reality...
+327 I think that's what the Path really is.
+328 A Path through another dimension, leading straight from the Decagon House to the Mill House...
+329 And we took this Path and flew here in an instant?
+330 That's about it.
+331 But still, I mean, come on...
+332 At least there was no building like this on Tsunojima, was there?
+333 Well, no.
+334 And the landscape's completely different.
+335 The Mill House, huh? Then let's find what we have to find and be done with it.
+336 Find... what?
+337 That thing they call the Nightmare Tablet.
+338 Oh...
+339 If this is the Mill House, that Tablet's supposed to be somewhere around here, isn't it?
+340 And if that business about the Last Mansion is true, we'd better not let anyone complete a thing that dangerous.
+341 We've come all this way. We might as well find it and smash it, or whatever it takes.
+342 In for a penny, in for a pound, eh?
+343 Right. First of all, let's look around the building.
+344 Those were the same kind of monsters as in the forest on Tsunojima.
+345 They were. So the Nightmare is already eating into the Mill House itself.
+346 And our clothes... They're normal now, but while we were fighting they were different.
+347 The source of our Powers is the Nightmare too... Maybe that's why.
+348 This seems to be the entrance.
+349 I hear there's a maze built inside this place?
+350 Right. Most of the building's underground, and the corridors are literally a complicated maze.
+351 When were you here before, Miruko?
+352 About three years ago, I think. The editor in charge of Mr. Miyagaki brought me along to meet him. I was so nervous.
+353 Is Yotaro Miyagaki such an important writer?
+354 I'll say. People called him "the master in the shadows".
+355 Master or not, I'd have my doubts about the nerves of anyone who builds a house like this.
+356 If there's one thing I hate in an RPG, it's an underground dungeon.
+357 What's wrong? Let's go back to Tsunojima.
+358 The gate is shut. It won't open.
+359 And once again we were
+360 swallowed by darkness and flew.
+361 To the mansion that holds
+362 a tangled maze in its bosom...
+363 So we've flown off again after all. Is this the Labyrinth House?
+364 ...Yes. I don't think there's any doubt.
+365 The mansion Seiji Nakamura designed for the mystery writer Yotaro Miyagaki. It's near the tip of the Tango Peninsula...
+366 ...Actually, I was supposed to come here on business before long.
+367 To meet that Miyagaki, the writer?
+368 No, not that. Mr. Miyagaki is already...
+369 Let's go inside, anyway. Maybe Mizuki got here before us...
+370 I doubt it.
+371 But...
+372 Are you that worried about him?
+373 ......
+374 Shall we go? We won't get anywhere until we've been inside.
+375 What's wrong? Let's go back to Tsunojima.
+376 The gate is firmly shut.
+377 The darkness spat us out,
+378 and there the mansion stood, silent.
+379 Under a leaden sky,
+380 holding its heavy sorrow...
+381 This is... the Doll House?
+382 Compared with the Mill House and the Labyrinth House, it looks almost like an ordinary home.
+383 Souichi?
+384 Hm? ...Oh, sorry.
+385 Is something wrong?
+386 The Doll House in Kyoto...
+387 The mansion Seiji Nakamura designed for the doll maker Koyo Hiryu... That's how the database put it, wasn't it?
+388 Yes, I remember.
+389 This is Kyoto, no doubt about it. And this house...
+390 Why is this house the Doll House?
+391 Mizuki and Miruko turned out to have a connection with a mansion. So you're the one with ties to this one, Souichi?
+392 Ties to this mansion... Hah, I certainly have. But...
+393 ...Well, never mind. You'll soon see. Let's go inside. I'll explain later.
+394 <0c01>!
+395 Do you know this dog?
+396 Huh? ...Oh, of course you'd wonder.
+397 His name is <0c01>. He's the dog I keep here, and...
+398 Woof!
+399 Good boy. I'm back, <0c01>.
+400 It does seem that your memory is coming back.
+401 ...Yes. Until now it was like being in a fog where I couldn't see a thing...
+402 And now I can just about see a few dozen metres ahead. ...Something like that.
+403 Let's go inside. I expect things will get a lot clearer then.
+404 Woof! Woof!!
+405 What is it, <0c01>? Do you want to come along too?
+406 <0c01> is joining us.
+407 This is turning into a very odd party. ...Oh well.
+408 The gate is firmly shut. Just like at the other mansions.
+409 It's the clock tower.
+410 But I don't see an entrance.
+411 True. How do you get inside, I wonder?
+412 It's the clock tower. It's about as tall as the <Pendulum Tower> over there.
+413 This tower is... the <Pendulum Tower>.
+414 So there are two towers, the clock tower and this one.
+415 Yes. They look about the same height...
+416 Why, if it isn't <0c01>.
+417 Ah, um...
+418 You're Mr. Tadokoro, aren't you? You work here at the house...
+419 What's the matter? Why would you say a thing like that?
+420 No... I mean, I was only making sure...
+421 If you're back, does that mean people can get out again now?
+422 No, I'm afraid...
+423 No, eh? That's a nuisance.
+424 Well, there's plenty of food, so we needn't worry about starving... But it really does give me the creeps.
+425 With things going on like this, even my stomach's gone all wrong.
+426 How's your stomach? I can give you some medicine for it, if you like.<15>Yes, please/No, thanks
+427 You got Stomach Medicine!
+428 But you're still young. I don't suppose you need such things.
+429 There are some creepy things about in the <Old Wing>. If you're going there, do be careful.
+430 The name's Kusatsu. I'm a hot spring maniac who happened to be passing.
+431 I heard they'd struck a hot spring around here, so I came to see... Looks as if it was just a rumour.
+432 When the hard work's done, everybody off to a hot spring... Aah, wouldn't that be nice?
+433 I'm Kusatsu, the hot spring maniac.
+434 When the hard work's done, everybody off to a hot spring... Aah, bliss.
+435 I'm Yuka! I'm a clock maniac who happened to be passing.
+436 I came to see the clock collection in this mansion... but something funny seems to be going on.
+437 Did you know? They say that seen from the sky, this house is shaped like a great big pendulum clock.
+438 I'm Yuka, the clock maniac!
+439 They say that seen from the sky, this house is shaped like a great big pendulum clock.
+440 Mr. Nonomiya?
+441 Oh, it is you. So you have come back. But how? This place is supposed to be cut off from the outside world now...
+442 Um...
+443 What is it?
+444 The truth is, I had an accident on my travels, and I lost my memory...
+445 Oho.
+446 Since coming back here I've remembered quite a lot. But I feel as if I'm still forgetting something very important...
+447 And so you come to me?
+448 ...Yes.
+449 What do you wish to ask?
+450 Well... um, about your prophecies, for one thing.
+451 ...Hmm.
+452 Can you really see the future, Mr. Nonomiya?
+453 Tell me, Mr. Nonomiya.
+454 It is not a thing that reason can explain. I see it... No, I saw it. That is all the answer I can give.
+455 To believe or not is up to the one who hears it. Michinori lived his whole life believing my words.
+456 Did you "see" Tokiyo's death as well...?
+457 That is so. Whether it was right to tell Michinori of it is, of course, another question.
+458 And my sister's... Towa's death too?
+459 That was a cruel prophecy. But what I have seen, I have seen. There is no helping it.
+460 Whatever I see, I must tell. That was the promise between Michinori and me, from long ago.
+461 Towa was... a beautiful girl, the living image of her dead mother Tokiyo.
+462 Tokiyo married Michinori when she was only sixteen...
+463 When Towa learned of that, she dreamed of wearing a bride's dress at sixteen, just as her mother had.
+464 And yet the future that I saw...
+465 Was that Towa would die before her sixteenth birthday. Wasn't it?
+466 ...It was a cruel thing. Michinori must have hated me bitterly for it.
+467 To escape from a fate that cannot be escaped, Michinori came to wish that he could control time itself...
+468 And so he built this Clock House?
+469 Yes. Michinori was... mad. And what drove him mad, in the end, was my doing.
+470 And Towa... just as you prophesied, fell ill and died before she turned sixteen.
+471 ...Hm?
+472 That's what happened, isn't it, Mr. Nonomiya?
+473 ...Hmm. I see. So you...
+474 You have not yet remembered all of it... I see, I see.
+475 You do not want to remember, I should think.
+476 Perhaps it is better that way.<15>Perhaps it is/No, I have to know...
+477 Yes... Perhaps it is.
+478 <0c01>, are you sure about this!?
+479 You wish to remember, you say?
+480 In that case...
+481 Here. Take this with you.
+482 ...A key.
+483 It is the key to the <Pendulum Tower>.
+484 So this is...
+485 Use that key and enter the tower. Then go to the <Pendulum Room> on the top floor.
+486 Do so, and I dare say you will remember, whether you like it or not.
+487 You got the <Pendulum Tower> Key!
+488 Well now. I think I shall go back to my room.
+489 Perhaps it is better for you not to remember.<15>Perhaps it is/No, I have to know...
+490 That clock tower... There really is no way in anywhere.
+491 Perhaps there's another secret door somewhere?
+492 Seiji Nakamura did build this place, after all.
+493 But the bell rings like this, and the clock is running... How do they look after it?
+494 Sayo might know, if we ask her.
+495 To think that the clock tower should collapse... I was astonished.
+496 My, that gave me a fright. It really did give me a fright.
+497 ...Hmm. That was quite a tremendous sight.
+498 I want to go to a hot spring. Aah, a hot spring... Bliss.
+499 Wow, that was really something. Yuka got such a surprise!
+500 As the endless darkness swallows me,
+501 I ask myself over and over.
+502 Who am I?
+503 Who...?
+504 The answer
+505 was supposed to lie
+506 at the far end of this Path...
+507 ...The sound of a bell.
+508 ...The bell
+509 of a clock tower.
+510 Clocks...
+511 So many
+512 ...Oh. Yes.
+513 This is...
+514 This is the...
+515 <0c01>?
+516 <0c01>?
+517 ...<0c01>.
+518 ...That's right. My name is <0c01>.
+519 In this house... In this Clock House, I...
+520 Has your memory come back?
+521 You remembered?
+522 Only a little... Oh, but it's still so hazy.
+523 All I'm certain of is that I know this mansion...
+524 One day I was explorin' the forest on my own and got lost... I walked for hours, and then I came across this huge mansion.
+525 When we emerged from the endless darkness... we were standing in front of the mansion.
+526 "This building now holds within it a space that transcends the laws of reality."
+527 If you're back, does that mean folks can get out again now?
+528 No, eh? That's a nuisance.
+529 Well, there's plenty of food, so we needn't worry about starving... But it don't half give me the creeps.
+530 With things going on like this, even my stomach's gone all wrong.
+531 How's your stomach? I can give you some medicine for it, if you like.<15>Yes, please/No, thanks
+532 There are some creepy things about in the <Old Wing>. If you're going there, watch yourself.
+533 My, that gave me a fright. It really did give me a fright.
+534 As the endless darkness swallows me, I ask myself over and over.
+535 Who am I? Who...? Who...?
+536 The answer was supposed to lie at the far end of this Path...
+537 ...The sound of a bell. ...The bell of a clock tower.
+538 Clocks... So many clocks...
+539 ...Oh. Yes. This is... This is the...

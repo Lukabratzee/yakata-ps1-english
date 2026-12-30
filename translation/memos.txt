@@ -1,0 +1,104 @@
+0 <Blue Mansion>
+1  imagined
+2 "a clever-looking dog".
+3 <Blue Mansion>
+4  imagined
+5 "a sturdy-looking dog".
+6 <Blue Mansion>
+7  imagined
+8 "a strong-looking dog".
+9 <Mill House, Nightmare World 1>
+10 To open the door, push the pictures
+11 on the walls in the order
+12 "two, four, one, three".
+13 <Mill House, Nightmare World 1>
+14 "The Amerivan Gun Mystery"
+15 "The Poisoned Chocolates Sase"
+16 "The Red Nouse Mystery"
+17 "The Ponson Cuse"
+18 ...V, S, N, U?
+19 "The Tangled Autometon"
+20 "The Tower of Three Hoads"
+21 "The Phantom Pllusion"
+22 "Why Are Dolls Hilled?"
+23 ...E, O, P, H?
+24 "The Easino Murder Case"
+25 "The Perfume of the Nady in Black"
+26 "The Man Who Was Thurssay"
+27 ...E, N, S?
+28 The titles of the books seem to be wrong...
+29 What can it mean?
+30 <Mill House>
+31 So far, the paintings of Issei Fujinuma
+32 have been the way to the Nightmare Worlds.
+33 I'm sure there's another one somewhere.
+34 Let's look for it.
+35 <Labyrinth House>
+36 Draw something from the hand
+37 of Ari-something, and the door of
+38 the labyrinth opens... or so they say.
+39 <Labyrinth House>
+40 Uotaro Ogi is in <Minotaur>
+41 Mitsutoshi Kamiya is in <Hades>
+42 Kazuhiro Horinouchi is in <Medusa>
+43 Madoka Mifune is in <Pandora>
+44 <Labyrinth House>
+45 "Draw the ball of thread
+46  from Ariadne's right hand, and the door
+47  of the labyrinth shall open."
+48 <Labyrinth House, Nightmare World 1>
+49 The skeleton's riddle
+50 "What can cut and crush,
+51  but cannot stab?"
+52 ...Now what could that be?
+53 <Labyrinth House, Nightmare World 1>
+54 The skeleton's riddle
+55 "What can stab,
+56  but can neither
+57  cut nor crush?"
+58 ...Now what could that be?
+59 <Labyrinth House, Nightmare World 1>
+60 The skeleton's riddle
+61 "What can pierce and shoot,
+62  and yet does not hurt?"
+63 ...Now what could that be?
+64 <Labyrinth House, Nightmare World 3>
+65 Knock "three, one, two",
+66 and open the coffin.
+67 <Labyrinth House, Nightmare World 4>
+68 Chakapoko, chakapoko...
+69 <Blue Mansion>
+70 We searched the whole island,
+71 but we didn't find Mizuki.
+72 He'd only just got to meet Yurie.
+73 Where can he have gone...?
+74 That's it! Maybe...
+75 <Clock House>
+76 Towa's birthday is the fifth of August.
+77 <Clock House, Nightmare World 1>
+78 Tread "red, yellow, blue"!
+79 <Clock House, Nightmare World 3>
+80 "Offer up on the altar what the tower
+81  stands for, and ring the bell."
+82 "When the eight bells have finished
+83  ringing, ring this bell."
+84 "Then the lord of the Nightmare appears."
+85 <Clock House, Nightmare World 3>
+86 In this Nightmare World,
+87 there are nine towers in all:
+88 the Blue Tower, and the Towers of Ice,
+89 Flame, Wind, Earth, Clocks, Dolls,
+90 Mills and Labyrinths.
+91 That's all nine.
+92 <Clock House, Nightmare World 3>
+93 In this Nightmare World, there are items
+94 that have to do with the towers' names.
+95 "A bottle of water, a burnt-out match,
+96  a bottle of air, a sandbag, a torn cloth,
+97  a board, broken glass, a burnt book"
+98 That's all eight.
+99 I don't know what they turn into.
+100 ...Now what could that be?
+101 <Labyrinth House, Nightmare World 3>
+102 Knock "three, one, two",
+103 and open the coffin.

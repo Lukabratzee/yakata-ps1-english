@@ -1,0 +1,53 @@
+1 Test the boat scene?<15>Yes/No
+2 Then test the springboard scene?<15>Yes/No
+3 Jump to the south area<15>14/16/19/No
+4 Take the soldier doll?<15>Yes/No
+5 The second Nightmare World...
+6 Let's get out of here, quickly.
+7 You're the culprit! You're the culprit! Give me back my ten little soldier dolls!
+8 Soldier dolls...
+9 You used the Soldier Doll!
+10 The barrel broke, and a doll's hand came out of it!
+11 It's the same as in the Nightmare World before. We only had to move this, didn't we?
+12 You got a Soldier Doll!
+13 Wh-what was that noise!?
+14 I think the door has closed.
+15 It must be made so that it locks when you take the soldier doll.
+16 We'd better be careful.
+17 There's a broken chest of drawers.
+18 There aren't any more boards that we could use.
+19 There's a chest of drawers that's falling to pieces.
+20 If we had some sort of tool, we could take it apart.
+21 You used the Iron Screwdriver!
+22 No good, this screwdriver doesn't fit.
+23 You used the Wooden Screwdriver!
+24 You got a Board!
+25 They say there's a wooden screwdriver and an iron screwdriver somewhere. Did you find them?
+26 You're collecting the soldier dolls, aren't you?
+27 There are doors that lock when you take a doll, so be careful.
+28 You got the Iron Screwdriver!
+29 You got Indra's Tremor!
+30 There's a springboard.
+31 Good grief. This one's broken too.
+32 There's a broken springboard.
+33 You mended the springboard with the Spring!
+34 Right. Now we can jump to that floating island.
+35 There's a broken mechanical doll. We don't need it any more.
+36 I'm sorry.
+37 There's a mechanical doll that's falling to pieces.
+38 If we had a tool, we could take it apart.
+39 You got a Spring!
+40 You got the Wooden Screwdriver!
+41 You got a Mini Solingen!
+42 There's a boat marked "Hire Boat No. 13".
+43 What, it's broken. We'll never get anywhere in it unless we mend it.
+44 There's a broken boat marked "Hire Boat No. 13".
+45 You mended the boat with the Board!
+46 Now we can get across to the other side.
+47 You got Knox's Pendant!
+48 You got Leblanc's Pendant!
+49 So this time it's one that looks just like me, eh?
+50 You've got a nerve, making fun of me.
+51 You beat the Tiger Doll!
+52 These are... parts of a doll. The right leg and the chest.
+53 You got the doll's right leg and the doll's chest!

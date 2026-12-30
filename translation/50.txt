@@ -1,0 +1,434 @@
+1 On the first day, the Plan of the Blue Mansion was<15>Taken/Not taken
+2 Chapter 8, Clock House debug<15>From the opening/Choose progress/ / 
+3 Do you want the map?<15>Yes/No
+4 Where do you want to start?<15> 1: Meeting Sayo again/ 2: To the Old Wing/ 3: Collection Room key/ 4: Teatime (A)/ 5: Nonomiya/ 6: To the Pendulum Tower/ 7: Wedding dress/ 8: The stopped clock/ 9: To the clock tower/10: Hourglasses/11: Clock tower escape (A)/12: Ending
+5 Beyond here is the <New Wing> of the Clock House.
+6 You got Sylph's Embrace!
+7 It looks as if we can get outside from here.
+8 Are we going outside?<15>Yes/No
+9 Um, Sayo, I'd like to borrow the key to the Collection Rooms.
+10 The Collection Rooms? Then please take this...
+11 You got the Collection Room Key!
+12 This one key should open all of the Collection Rooms.
+13 Have you finished everything you wanted to look at in the <Old Wing>?
+14 Please wait just a little longer until the tea is ready.
+15 Mr. Nonomiya?
+16 If he isn't in his room, perhaps he has gone out for a walk in the garden.
+17 The entrance to the clock tower? Well, that tower has never had an entrance...
+18 Isn't there a secret door or something?
+19 I couldn't say. I have never heard that there is any such thing.
+20 What do you do when the clock has to be serviced?
+21 We have a firm that comes in regularly.
+22 When they do, they use some very large equipment, and someone goes in through the window at the top.
+23 I see.
+24 The clock tower has never had an entrance...
+25 We leave the servicing of the clock to a firm.
+26 When I think of Miss Towa, I can hardly bear it, either.
+27 To think that the <Pendulum Tower> could move... I was astonished.
+28 Please make yourselves at home.
+29 Well then... I'll tell you what I've remembered. I'd like to put it all in order for myself, too.
+30 It may take a while... Will you listen?
+31 Of course.
+32 I'll listen too.
+33 The first master of this Clock House was Michinori Koga... He was my father.
+34 Though I say that, he wasn't my real father. He and my real father were cousins...
+35 My parents died when I was barely old enough to understand. After that, I was adopted into the Koga family...
+36 And I was brought here, to the Clock House. A long time ago... when I was still small...
+37 My father... Michinori Koga had a beautiful wife and an only daughter. His wife's name was Tokiyo, and his daughter's name was Towa...
+38 He loved the two of them more than anything.
+39 But Tokiyo... A few years after she gave birth to her daughter, she died, still young.
+40 There was someone who had prophesied Tokiyo's death long before. That she would die while she was still young and beautiful...
+41 That was Mr. Nonomiya. He was an old friend of Michinori's, and also a fortune-teller in whom he'd put his trust for many years.
+42 Just as Mr. Nonomiya had prophesied, Tokiyo died. Michinori wept and grieved bitterly. But then...
+43 a few years later, Mr. Nonomiya made another ominous prophecy.
+44 Towa will die without ever seeing her sixteenth birthday... That was the prophecy.
+45 I can't imagine what a shock it must have been to my father... to Michinori.
+46 It is a fate that cannot be escaped, Mr. Nonomiya said. Not unless you can control the flow of time itself...
+47 Was there no way he could protect his daughter from that fate? Michinori thought about it, and thought about it, and then...
+48 he built this Clock House.
+49 He wished to rule over time. To make time do just as he pleased...
+50 If he could do that, he could protect Towa. He could keep her alive, even for all eternity.
+51 That was the delusion that took hold of him. Even though nobody could ever do such a thing...
+52 I think he must have been mad.
+53 And when he adopted me and brought me to this mansion... it was for the very same purpose.
+54 To protect Towa... to protect my sister, that is your mission. I grew up being told that, over and over again.
+55 But then, in time...
+56 it was found that Towa... that my sister was suffering from a grave illness.
+57 Modern medicine could hardly do anything for it... She had only a few years left. It was doubtful whether she'd even live to be sixteen...
+58 And in the end... Towa... my sister died. Just before her sixteenth birthday.
+59 Michinori's wish didn't come true. And I couldn't fulfil my mission.
+60 A little while after Towa's death, Michinori died too, as if he were following her. That was four years ago...
+61 ...I think that's about all I've remembered so far.
+62 Is there something that you still can't remember?
+63 I have a feeling that there's still something hidden in the fog, something I can't see clearly...
+64 Something very serious... Something very...
+65 ...Oh, I don't know.
+66 That fortune-teller, Mr. Nonomiya, where is he now?
+67 If I remember rightly... I think he should still be living here.
+68 You got the Dark Whisper!
+69 Master <0c01>?
+70 If it isn't Master <0c01>!
+71 Oh... Um...
+72 Sayo... It's Sayo, isn't it?
+73 What is the matter? Asking me if that is my name...
+74 Oh... Yes. Of course it is.
+75 When did you get back? You went out, and we never heard a word from you. I was worried.
+76 I'm sorry. There were all sorts of reasons...
+77 I am so glad that you are safe.
+78 Um... Never mind that, Sayo. This house... the Clock House, isn't there something strange going on in it?
+79 Yes, there is. After you went out, Master <0c01>, for some reason it became impossible to leave the grounds...
+80 The telephone doesn't work, and there is nothing on the television. It is as if we had been completely cut off from the outside world...
+81 I thought so.
+82 But if you were able to come in, Master <0c01>, then...
+83 I don't think it'll work. I'm sure of it.
+84 Haven't any strange monsters turned up?
+85 Oh, yes. They say that there are some, how shall I put it, creepy things about in the <Old Wing>.
+86 I haven't seen them myself, but Tadokoro told me so.
+87 Tadokoro? ...Oh, Mr. Tadokoro, who works here.
+88 And so we locked the door to the <Old Wing>...
+89 There aren't any here... in the <New Wing>, are there?
+90 Then you don't need to worry too much. We know what those things are.
+91 It's all right. I'm sure that we can do something about it...
+92 We? ...Oh, you have guests with you. Please forgive me, I didn't notice.
+93 Let me introduce them. This is Yurie.
+94 I'm Yurie. How do you do?
+95 Welcome.
+96 And this is Maya.
+97 ...A doll? What on earth...?
+98 Maya is a special doll.
+99 And then... Oh, <0c01> doesn't need any introduction.
+100 To put an end to this, we'll have to look around all over the mansion. Is that all right?
+101 That is... Yes, of course. You are the owner of this Clock House, Master <0c01>.
+102 I'm the owner of this mansion?
+103 ...Oh, yes. That's right, I am.
+104 I am to be your guardian until you come of age, Master <0c01>... But why do you ask such a thing now?
+105 You're right. I'm a bit out of sorts.
+106 Where's the key to the <Old Wing>? Can I borrow it?
+107 I have the key here... Are you going to the <Old Wing>? Then please, do be very careful.
+108 There's no need to worry. Whatever monsters turn up, we'll be all right.
+109 If you say so...
+110 You got the Key to the Old Wing of the Clock House!
+111 Then I shall go and make tea for you all. If there is anything you need, please come to the kitchen.
+112 Who was she?
+113 Her name's Sayo, and she's in charge of this mansion...
+114 And she's your guardian, too, <0c01>?
+115 ...Yes. She's worked for the Koga family for a long time...
+116 ...Oh, but I still can't remember it properly.
+117 You're the owner of this house, <0c01>?
+118 Then the one who built this mansion, Michinori Koga, is...
+119 Michinori Koga is my...
+120 my father... I think.
+121 The fortune-teller?
+122 I saw him in the garden just now.
+123 Oh, Mr. Tadokoro...
+124 Did you see Mr. Nonomiya?
+125 Oh, the fortune-teller was in the garden just now.
+126 ^<Nonomiya's Room>
+127 Have you been to the <Pendulum Room> yet?
+128 So you have remembered. The truth of Towa's death.
+129 A poor girl, she was. You, too, must not blame yourself more than you ought.
+130 On the fifth of August, it would have been her sixteenth birthday.
+131 The fifth of August...
+132 ...Hmm. Michinori, that fellow. A mighty device he thought up.
+133 ^<Tadokoro's Room>
+134 How to get into the clock tower?
+135 There's no entrance on the ground, so the only way is through the window at the top...
+136 About Miss Towa? That was really... I don't know what to say...
+137 Well, that gave me a start. To think that the tower would move.
+138 ^<Sayo's Room>
+139 You got the Plan of the Clock House!
+140 It's locked. Beyond here is the <Old Wing> of the Clock House...
+141 You used the Key to the Old Wing of the Clock House!
+142 I think it's saying that there's something in this room.
+143 <0c01>, I think there's still something else here.
+144 Amazing. It really is full of clocks...
+145 Anyway, let's look at whatever catches our eye. Then I think I'll be able to remember more.
+146 Try to remember, <0c01>.
+147 What's the matter, <0c02>?
+148 <0c01>, let's have a look round. It may help you to get your memory back.
+149 How is it? Has your memory come back?
+150 Oh, yes. I've remembered all sorts of things...
+151 But the most important part is still in the fog...
+152 You don't look too well.
+153 ...I'm all right.
+154 I'd like to have a look round all of the Collection Rooms. Will you come with me?
+155 Yes, of course we will.
+156 Why did Michinori Koga collect so many clocks in this mansion?
+157 Well... because he liked clocks?
+158 No, it wasn't just that. There must have been some other, deeper reason...
+159 ...Oh, it's no good. I can't quite remember.
+160 This painting... This person is...
+161 ...Michinori Koga? That's right. This is Michinori Koga.
+162 The man who asked Seiji Nakamura to design this mansion. The first master of the Clock House. And...
+163 And he is my father... The one who brought me up...
+164 Let's look around some more.
+165 It's a portrait of Michinori Koga. My father... The one who brought me up...
+166 What a splendid clock.
+167 Michinori Koga... My father was the chairman of Koga Precision Clocks.
+168 He retired, shut himself away in this mansion, and then...
+169 ...he died. Four years ago, of an illness...
+170 And I became the heir to his estate...
+171 Michinori Koga... My father died four years ago, of an illness.
+172 There are all sorts of clocks here. There are a lot of books about clocks, too.
+173 Why did Michinori Koga collect so many clocks in this mansion?
+174 ...Towa.
+175 ...Towa? ...The name means "eternity"...
+176 ...It's written "eternity", and it's read "Towa". Koga... Towa. Oh...
+177 ...Towa Koga. My... My sister...
+178 ..."She will die without ever seeing her sixteenth birthday"...
+179 Oh, this... These words are what drove my father mad...
+180 The prophecy came true... Tokiyo died... And then...
+181 ...That's right. And then, once again, the fortune-teller made an ominous prophecy...
+182 ...The fortune-teller's ominous prophecy.
+183 Tokiyo will die while she is still young and beautiful. It is a fate that cannot be escaped. ...Not unless you can control the flow of time itself.
+184 To control the flow of time... He was seized by that impossible wish, and in the end...
+185 That's why my father built this mansion... And why he collected such a lot of clocks...
+186 Michinori Koga... My father wished to control the flow of time. To make time do just as he pleased. And so...
+187 To control the flow of time. The flow of time...
+188 ...That's right. This is it.
+189 ..."Not unless you can control the flow of time itself"...
+190 ...Oh, what are these words?
+191 All these clocks... Machines that mark the time. Machines that know the time.
+192 Time... The time...
+193 ...I had to protect her. That was my mission. That's what I was told.
+194 That was the reason why I was taken in by the Koga family.
+195 ...When I was small, I was taken in, and came to live in this mansion.
+196 Michinori Koga wasn't my real father.
+197 All these clocks, clocks, clocks... What on earth did Michinori Koga... did my father...
+198 ^<Collection Room I>
+199 ...I remember.
+200 I remember now. I... I...
+201 <0c01>, you're as white as a sheet.
+202 You are. Are you all right?
+203 And you've been muttering to yourself all this time.
+204 Let's go back to the <New Wing> for now. All right? I think you ought to rest for a while.
+205 You can tell us there what you've remembered, and take your time over it. All right? Let's do that.
+206 Yes, let's, <0c01>. It's time for a little rest.
+207 ...You're right. And Sayo must have the tea ready for us...
+208 I see. So there's something in this room as well.
+209 A pipe. It's been used for a long time...
+210 Somehow it bothers me.
+211 This is the pipe that Michinori Koga... that my father always used.
+212 When I first met him, the smoke of this pipe got in my eyes, and I hated it...
+213 When I first met him... Did I say that?
+214 I... That's right, he brought me here, to this mansion. When I was still small... He took me in...
+215 Let's go and look at that dressing table again.
+216 This is the pipe that Michinori Koga... that my father always used.
+217 When I was still small, he took me in, and I came to this mansion...
+218 ^<Collection Room II>
+219 This seems to be a living room.
+220 There's a sabre on display.
+221 Maybe we can use this as a weapon, too.
+222 You got Michinori's Sabre!
+223 I'm sure it'll come in useful in the Nightmare.
+224 We still have to go on fighting. To protect the real world...
+225 ...To protect. That's right, I...
+226 I... had to protect her. That was my mission. That's what I was told...
+227 And yet... And yet I...
+228 ^<Collection Room III>
+229 You got the Healing Song!
+230 ^<Collection Room IV>
+231 ^<Collection Room V>
+232 You got the Staff of Exorcism!
+233 This seems to be a bedroom.
+234 There's a crystal ball here.
+235 This looks like... the kind that you use for telling fortunes...
+236 ...Oh, that's right. There was a fortune-teller living in this Clock House.
+237 Nono... Nonomiya. That was his name.
+238 Michinori Koga... My father had relied on him for a long time...
+239 And one day, that fortune-teller made a very ominous prophecy...
+240 There was a fortune-teller living in this Clock House, by the name of Nonomiya.
+241 One day, he made a very ominous prophecy...
+242 This is Collection Room I.
+243 I think Sayo probably has the key...
+244 You used the Collection Room Key!
+245 This is Collection Room II.
+246 This is Collection Room III.
+247 This is Collection Room IV.
+248 This is Collection Room V.
+249 ^<Collection Room XII>
+250 You got an Ultra HP!
+251 ^<Collection Room XI>
+252 ^<Collection Room X>
+253 You got the Panorama Shoes!
+254 ^<Collection Room IX>
+255 You got Simenon's Earring!
+256 ^<Collection Room VIII>
+257 ^<Collection Room VII>
+258 ^<Collection Room VI>
+259 You got the Gold-Bug Apron!
+260 This seems to be a storeroom.
+261 There's an old dressing table, in a place like this.
+262 Something... The memory of someone very dear...
+263 Oh, it's no good. I can't remember.
+264 <0c01>, are you all right? I don't think you should push yourself too hard.
+265 Yes. But...
+266 Wouldn't it be better if we came back here later?
+267 It seems to be a very important memory for you, <0c01>... I think it'd be better if we found something to bring it back first.
+268 ...You're right. Let's look around some more.
+269 I wonder if this... was used by Tokiyo Koga.
+270 ...A long time ago, she died, still young.
+271 ...That's right. It was long before I came here. And...
+272 ...the one who had prophesied it long before was the fortune-teller, Mr. Nonomiya.
+273 Tokiyo will die while she is still young and beautiful. It is a fate that cannot be escaped... And...
+274 And then...
+275 Tokiyo Koga died young. Just as the fortune-teller had prophesied...
+276 You got the Galaxy Phial!
+277 Because he liked clocks?
+278 This is Collection Room XII.
+279 This is Collection Room XI.
+280 This is Collection Room X.
+281 This is Collection Room IX.
+282 This is Collection Room VIII.
+283 This is Collection Room VII.
+284 This is Collection Room VI.
+285 Why is this tower called the <Pendulum Tower>?
+286 If you look at it from the sky, the <Old Wing> of the Clock House is shaped like a huge pendulum clock.
+287 The twelve Collection Rooms are the face of the clock, and this tower is the pendulum... That's why it's the <Pendulum Tower>.
+288 And at the very top of this tower is the <Pendulum Room>?
+289 Yes...
+290 ...That's right. The <Pendulum Room> was where my sister... where Towa lived. And it was there...
+291 there that... What was it that happened there?
+292 There's something written on the wall...
+293 When the great pendulum moves, the <Path of Time> shall open. The key is the day when Towa was born.
+294 What can it mean?
+295 "The day when Towa was born"... Couldn't that be the birthday of Towa, your sister who died?
+296 My sister's birthday... I think it was the fifth of August.
+297 I'll make a note of it, just in case.
+298 Yurie made a note of Towa's birthday!
+299 You got Leblanc's Earring!
+300 This is the <Pendulum Room>. My sister used to live here...
+301 Oh yes, we have to put the Pendulum Tower back where it was.
+302 You put the Pendulum Tower back where it was.
+303 My sister used to play so well.
+304 It's a beautiful clock. It's still going, even now.
+305 This is the only clock that's stopped...
+306 It does bother me.
+307 All the other clocks are going, so why is this the only one that's stopped?
+308 I thought there was some trick to it...
+309 It's wrong.
+310 Mr. Nonomiya might know something about it.
+311 Wh... What's that?
+312 An earthquake?
+313 No, this is...
+314 Put the Pendulum Tower back?<15>Yes/No
+315 You put the Pendulum Tower back.
+316 Move the Pendulum Tower?<15>Yes/No
+317 You moved the Pendulum Tower.
+318 The Pendulum Tower is back where it was.
+319 <0c01>, let's go back to the New Wing.
+320 The clock tower's coming this way?
+321 N-no! We're the ones who are moving. This <Pendulum Tower> is moving towards the clock tower.
+322 When the great pendulum moves... So this is what those words on the wall meant.
+323 If this window opens...
+324 The Pendulum Tower is moving away!
+325 ...Shall we go back?
+326 The Last Mansion... We have to do something about it.
+327 ^<Towa's Bedroom>
+328 My sister's bed...
+329 ...It's my sister's wedding dress.
+330 <0c01>...
+331 This is... a wedding dress.
+332 It's a wedding dress. What's it doing in a place like this?
+333 It's terribly stained, though...
+334 ...That was it. My sister... didn't die of her illness. My sister...
+335 With her own hands, she took her own...
+336 ...I remember now. All of it.
+337 Just as Mr. Nonomiya said, my sister...
+338 dreamed of wearing a wedding dress at sixteen, the same age as Tokiyo had been. But then...
+339 My sister's illness was serious. She was hardly likely to live to be sixteen... That was the doctor's verdict.
+340 Of course my father kept it from her, but...
+341 one day, by some chance, my sister... found out.
+342 That she couldn't live to be sixteen... The shock drove her out of her mind, and she...
+343 This wedding dress... Tokiyo had left it to her. She put on this dress, and in this room...
+344 Before my very eyes...
+345 I tried to stop her. But... I couldn't.
+346 It was my mission to protect my sister. It was for that that I'd come to this Clock House, and yet...
+347 I couldn't do a thing. Not a thing...
+348 You mustn't. You mustn't put all the blame on yourself like that.
+349 That's right.
+350 However much you regret it, the past won't change. So...
+351 Souichi said it too. That there's no use dragging the past around with you.
+352 Isn't that right?
+353 Isn't it?
+354 Compared with what Souichi has carried on his shoulders, this is nothing much, is it?
+355 However much I regret it, the past won't change... The dead don't come back to life. ...That's how it is.
+356 I can see the clock tower...
+357 It's about as tall as this tower, isn't it?
+358 Let's go to the clock tower. I'm sure the way into the Nightmare World is in there...
+359 Let's go.
+360 ...The clock tower has collapsed.
+361 You got the Shading Bangle!
+362 There are rows and rows of machines.
+363 They're on quite a scale. I wonder what they're for.
+364 There are rows and rows of machines. I wonder if they're what moves the tower.
+365 <1705><TEST>/Now on floor 2<1707>
+366 <1705><TEST>/Now on floor 3<1707>
+367 <1705><TEST>/Now on floor 4<1707>
+368 <1705><TEST>/Now on floor 5<1707>
+369 <1705><TEST>/Now on floor 6<1707>
+370 <1705><TEST>/Now on floor 7<1707>
+371 <1705><TEST>/Now on floor 8<1707>
+372 <1705><TEST>/Now on floor 9<1707>
+373 <1705><TEST>/Now on floor 10<1707>
+374 What's the matter, <0c01>?
+375 You've found something, haven't you? Now what...
+376 Why, it's a photograph. Was this lying there?
+377 There are two men in it, side by side. The one on the left is Michinori Koga... my father. The one on the right is...
+378 Seiji Nakamura... isn't it?
+379 You remember the photograph that we found in the Doll House? He looks like the same man as in that one...
+380 Yes, he certainly does.
+381 And the background is the same as in that photo... It's the Blue Mansion, as it used to be.
+382 Hmm. So my father had been to Tsunojima too, a long time ago...
+383 You got Michinori's Photograph!
+384 ^<Clock Tower, Top Floor>
+385 What is it?
+386 Watch out! We have to get out of here, quickly!
+387 ^<Clock Tower, Ground Floor>
+388 This is... an hourglass.
+389 The sand has all run down to the bottom.
+390 It's an hourglass. The sand has all run down to the bottom.
+391 Twelve hourglasses...
+392 What marks the time is sand...
+393 What turns back the sand is man...
+394 So this means...
+395 What turns back the sand is man.
+396 So this means...
+397 What will you do?<15>Take it away/Turn it over
+398 You took the hourglass away!
+399 Put the hourglass back?<15>Yes/No
+400 You put the hourglass back!
+401 What will you do?<15>Break it/Turn it over
+402 Do you really want to break it?<15>Break it/Don't
+403 The <Path of Time> has been closed.
+404 You turned over all of the hourglasses!
+405 Wh-what's this...?
+406 Is this... the <Path of Time>?
+407 <1705><TEST>
+408 Time leap begins
+409 Time leap ends
+410 Entered Nightmare World 1
+411 Cleared Nightmare World 1
+412 Entered Nightmare World 2
+413 Cleared Nightmare World 2
+414 Entered Nightmare World 3
+415 Cleared Nightmare World 3
+416 Entered Nightmare World 4
+417 Cleared Nightmare World 4<1707>
+418 There's something written here...
+419 There's something written here. What does it say?
+420 "What destroys man is time./What revives man is time./What marks the time is sand./What turns back the sand is man."
+421 What destroys man is time./What revives man is time./What marks the time is sand./What turns back the sand is man.
+422 If I remember rightly, this leads on to the <Pendulum Tower>...
+423 Beyond this door is the <Pendulum Tower>.
+424 You used the Key to the Pendulum Tower!
+425 This seems to be a hall.
+426 It's a chessboard.
+427 ...That's right. Michinori Koga... My father was fond of chess.
+428 He used to make me play with him now and then.
+429 This photograph...
+430 The man is Michinori Koga... It's a photo of my father when he was young. And this woman...
+431 ...Tokiyo... ...Tokiyo, that was her name...
+432 ...This is Tokiyo. Written like the word for "age", and read "Tokiyo". She was Michinori Koga's wife. But...
+433 But she isn't my mother.
+434 The man is Michinori Koga... It's a photo of my father when he was young. The woman is his wife Tokiyo.

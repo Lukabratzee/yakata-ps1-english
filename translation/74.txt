@@ -1,0 +1,5 @@
+1 Turn on the television?<15>Yes/No
+2 Which tune?<15>Labyrinth House 1/Labyrinth House 2
+3 Four-panel comic by Masahiko Kikuni
+4 There's a book called "The Killer". Read it?<15>Yes/No
+5 There's a book called "The Killer II". Read it?<15>Yes/No

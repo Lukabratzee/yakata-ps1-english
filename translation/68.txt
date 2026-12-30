@@ -1,0 +1,7 @@
+1 Doll House Nightmare World debug<15>Enter Nightmare World 1/Boss of Nightmare World 1/Enter Nightmare World 2/Boss of Nightmare World 2/Enter Nightmare World 3/Boss of Nightmare World 3/Enter Nightmare World 4/Boss of Nightmare World 4/Last boss/ 
+2 Leave the Nightmare World?<15>Yes/No
+3 What's this? Why does it look just like me?
+4 You beat the Ranko Doll!
+5 Where the Ranko Doll vanished, something appeared!
+6 These are... parts of a doll. The right arm and the left leg.
+7 You got the doll's right arm and the doll's left leg!

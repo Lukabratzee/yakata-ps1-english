@@ -1,0 +1,209 @@
+1 Where do you want to start?<15>From the beginning/The last supper/Back in the room/Stand-in doll eaten/The three rooms searched/Arima beaten/Orochi and Tamami beaten
+2 Let's go to the storeroom and get some food to take with us.
+3 You have been to the Clock House? I see.
+4 You must be quite exhausted. Tonight, too, please have a good, long rest.
+5 The Clock House?
+6 I see. The Clock House.
+7 So now it's time for the finishing touches.
+8 Is this doggy a new friend of yours?
+9 A doggy that lived in the Clock House? My, is that so? Well, well...
+10 Heh, heh, heh...
+11 Ah, is that so? So the Clock House is over and done with at last. Then my work, too, will soon be...
+12 Oh, no, it's nothing. Nothing at all.
+13 Well now, I must go and make the dinner.
+14 Oh, where might you all be going?
+15 This is most awkward. Unless you let yourselves be caught quietly, the plan will be upset.
+16 The plan... So you really were up to something, the whole lot of you.
+17 It is just as you say. It is all for the completion of the Last Mansion, and the release of the Great Nightmare...
+18 The <Nightmare Project>, one might call it.
+19 It was in order to carry it out that Miss Chiori invited you all to this island.
+20 When Miss Chiori was so suddenly killed, I must admit that even we were thrown into confusion...
+21 But by now, Miss Chiori should be about to come back to life completely.
+22 Come back to life?
+23 That is correct.
+24 What on earth do you...
+25 You were all very much surprised when Miss Chiori's body vanished from that room...
+26 But there was no need for surprise. Miss Chiori had come back to life, and slipped out by herself. Through that secret passage...
+27 But how did she open the door? The music box was the key, and it shouldn't have been in the room.
+28 Miss Chiori is the mistress of this Blue Mansion. She knows the house better than anyone.
+29 It would be no trouble at all for her to reproduce the melody of that music box by herself...
+30 Do you understand now?
+31 This mansion... This Blue Mansion that was rebuilt two years ago is itself the Last Mansion.
+32 Dear, dear. Have you only just noticed?
+33 Let us end our talk here.
+34 Now then, all of you, be good enough to become the sacrifice that will complete this house as the Last Mansion!
+35 You beat Kinugawa!
+36 You beat Beppu!
+37 Oh, the mansion's...
+38 It's dangerous. Come on, outside, quickly!
+39 B-but where can we go!?
+40 <0c01>, where are you going?
+41 Let's take shelter in the Decagon House for now!
+42 Outside, quickly!
+43 It's late, and besides, I'd better not go outside by myself.
+44 Let's wait in the dining room. I think dinner will be ready soon.
+45 <0c02> is starving.
+46 Fatten the pig before you eat it, as they say. Yes indeed, how very true.
+47 Well then, please enjoy your meal.
+48 Enjoy your meal.
+49 Listen, Yurie, about what I was saying before...
+50 Maybe this mansion is...
+51 Have you finished your meal already? Then I'll bring you some tea.
+52 Please help yourselves.
+53 Here you are.
+54 You must all be tired. Would you not like to retire for tonight?
+55 Please do not hesitate to go to bed.
+56 Come now, please, do go to bed.
+57 ...All right.
+58 Come now, quickly.
+59 Please wait just a little longer until your meal is ready.
+60 Please wait just a little longer. I'm putting all of my skill into this last meal...
+61 I believe your meal should be ready before long... Please eat heartily, and then have a good, long rest.
+62 It's locked. I suppose everybody's asleep.
+63 This is awful... What a creepy tune.
+64 What shall we take with us?
+65 Well, well, everybody. What are you doing here, so early in the morning?
+66 Oh... Um, well...
+67 We were feeling a bit hungry, and...
+68 Oh? Weren't you supposed to have been eaten?
+69 How in the world did you manage to escape...?
+70 Oh well, never mind. I shall just have to cook you myself.
+71 Mind you, it's the mansion that will be eating. And you're the ingredients...
+72 You beat Arima!
+73 I knew it... The people in this mansion are under the control of the Nightmare.
+74 We can't waste any time. We have to escape from here, quickly.
+75 <0c01>, it's the long way round if we go out this way.
+76 Yurie's right.
+77 Wait. What's that?
+78 Look, here. There's a cup with an unusual shape...
+79 There's a cup on the table.
+80 A coffee cup. It certainly has an unusual shape...
+81 Please wait. Look, there's a cup with an unusual shape...
+82 You got the Longevity Charm!
+83 Now then, please do go to bed.
+84 Maya, will you stay with Yurie tonight?
+85 All right.
+86 <0c01>, you too. All right?
+87 ...Whine.
+88 Will you be all right by yourself, <0c01>?
+89 ...Yes. There's something I'd like to think over by myself, too.
+90 Good night, then.
+91 I have to go and wake up Yurie and Maya.
+92 Oh my. Where are you off to, so early in the morning?
+93 ...!!
+94 Um... Well, just for a little walk.
+95 My, my, is that so? But you must be getting quite tired of walking round this island by now, aren't you?
+96 We're going to take you to a much nicer place now.
+97 That's right. To a very, very nice place.
+98 To the lovely world of the Nightmare.
+99 You beat Orochi!
+100 You beat Tamami!
+101 You must be tired. Please go to your room soon and rest.
+102 Sleep in peace, please.
+103 Lovely dreams to you, please.
+104 How did you like the last supper?
+105 I can hear breathing inside... Yurie and Maya seem to be fast asleep.
+106 Yurie! Maya!
+107 Wake up! Yurie!
+108 I have to get to Yurie and Maya, quickly...
+109 We haven't searched Mizuki's room yet.
+110 We haven't searched Mizuki's and Miruko's rooms yet.
+111 We haven't searched Mizuki's and Souichi's rooms yet.
+112 We haven't searched Miruko's room yet.
+113 We haven't searched Miruko's and Souichi's rooms yet.
+114 We haven't searched Souichi's room yet.
+115 We have to search the rooms of the three who disappeared.
+116 <0c01>, the storeroom is in the basement.
+117 <0c01>, we have to escape, quickly!
+118 <0c01>, the storeroom isn't that way.
+119 There's nothing wrong with the walls or the ceiling.
+120 But in my room, that doll was dragged into the wall. I saw it...
+121 Don't you feel anything, Maya?
+122 ...No, I don't.
+123 What are we to do?
+124 Let's search the other rooms as well.
+125 Oh, it's already getting light outside.
+126 The people of the house may be getting up soon...
+127 Let's get away from this mansion. To the Decagon House, for now. We can make a plan there...
+128 Wouldn't it be better to go to the storeroom first and get some food to take with us? We may be in for a long siege.
+129 Don't you feel anything, <0c01>?
+130 ...Whiiine.
+131 I'll just have to think it over once more, from the very beginning.
+132 Oh, somehow I'm terribly sleepy.
+133 Mizuki, Miruko, Souichi, and me... Chiori Nakamura called the four of us together here. And according to her...
+134 the mansions that her father, Seiji Nakamura, designed are "Nightmare amplifiers".
+135 But Chiori died before she could tell us everything. And after that...
+136 we learned from the database on the computer that there's such a thing as the Last Mansion.
+137 The Last Mansion, which Seiji Nakamura designed in the last years of his life. The ultimate Nightmare amplifier...
+138 The energy of the Nightmare, absorbed and amplified across the country, goes to the Last Mansion through the Nightmare Tablets.
+139 The Last Mansion feeds on that energy, growing towards completion.
+140 When the Great Nightmare is released from the completed Last Mansion, the real world will lose its present form entirely...
+141 We went through the Paths and flew to four mansions, fought against the Nightmare in each of them, and recovered the Nightmare Tablets.
+142 We believed that by doing that, we could prevent the completion of the Last Mansion.
+143 What Chiori told us, and what was in the database... I don't think that all of it was a lie. But...
+144 it wasn't all the truth, either. Somewhere in it, we were definitely being deceived...
+145 ...And then that time leap in the Clock House, that nobody had expected. My consciousness flew across time and space, to that night...
+146 And that sight, that I happened to see there...
+147 This is what Chiori said. "As the four mansions are conquered, the Nightmare Power of those with ties to each of them will grow."
+148 And it was certainly just as she said.
+149 In the Mill House it was Mizuki, in the Labyrinth House Miruko, in the Doll House Souichi, and in the Clock House it was me...
+150 And Chiori also said this.
+151 "When they have grown to the full, we shall take in their Power, and extract the energy that we need to complete the Last Mansion."
+152 ...Fatten the pig before you eat it, eh?
+153 That dreadful shape that I glimpsed in the mirror then... Was that what she really was?
+154 I have to do something about it. That's what I thought... And I used my own body of that night, went to that room, and then...
+155 And then I... killed her. But was there no meaning in it at all, in the end?
+156 Mizuki, Miruko, Souichi... Where have the three of them vanished to?
+157 Souichi suspected the servants of this mansion. There's certainly something fishy about them.
+158 They could all be Chiori's agents, and it could be they who hid the body... You can look at it that way.
+159 But was it really they who took the three of them away? Was that a part of what Chiori had been plotting, too?
+160 And because Chiori has been killed, they're carrying out her plan in her place. Is that what's going on?
+161 ...This Blue Mansion.
+162 It's different now from what it was before it burned down two years ago. It wasn't rebuilt exactly as it had been...
+163 Could it be that... No, it must be. This mansion is...
+164 This... mansion... is...
+165 ...Oh, it's the middle of the night. I must have fallen asleep.
+166 What shall I do?<15>Get up/Just go back to sleep
+167 What will you do?<15>Go to sleep now/Stay up a while
+168 The stand-in doll that Souichi made for me...
+169 Going by the order, I'm the one who's in danger tonight. Shall I try using this doll?
+170 You laid the Stand-In Doll in the bed!
+171 Ohh!?
+172 ...So this is what happened.
+173 It wasn't the servants of the mansion who took the three of them away. It was the mansion itself.
+174 So all of them went into the walls of this mansion, just like that doll now...?
+175 But even so, the walls and the ceiling just now... It was as if they were alive.
+176 Is that hideous sight what this mansion really is?
+177 I'd better wake up Yurie and Maya, and get out of here quickly.
+178 You can't hear Mizuki's <voice>?
+179 ...It's no good. There's nothing...
+180 Sorry to burst in like this.
+181 Let's get out of here. We'd better.
+182 You're as white as a sheet. What on earth happened?
+183 I was attacked by the house just now.
+184 By the house?
+185 The stand-in doll that Souichi gave me saved my life.
+186 The whole room came alive, and tentacles reached out... and dragged the doll into the wall.
+187 This Blue Mansion is being eaten away by the Nightmare, too. I'm sure that Mizuki, and Miruko, and Souichi have all...
+188 It's true. And so, I'm sure that this Blue Mansion is...
+189 What's the matter, Maya?
+190 The Tablets... The Nightmare Tablets...
+191 The Nightmare Tablets are glowing.
+192 You're right. They're glowing. Why...?
+193 Each of these has the same shape as a part of the emblem of the Last Mansion, doesn't it?
+194 Yes. As if they'd originally been one piece, and it had broken apart...
+195 Let's lay out the four of them. Let's lay them out properly.
+196 Right.
+197 What on earth...
+198 On the surface, there's something...
+199 ...It's this mansion. It's the same as the plan of this mansion...
+200 The emblem of the Last Mansion, and the plan of this mansion... Oh, so that was it after all.
+201 This Blue Mansion... This mansion that was rebuilt two years ago is itself...
+202 the Last Mansion!
+203 This mansion is the Last Mansion...
+204 In that case, I suppose that all of the servants are agents of the Nightmare, too.
+205 Let's escape, quickly.
+206 What about Mizuki and the others? Aren't we going to save them?
+207 You're right. I'm sure they're all in the walls of their own rooms...
+208 Take it with you?<15>Take it/Leave it
+209 You got the Pimpernel Bangle!

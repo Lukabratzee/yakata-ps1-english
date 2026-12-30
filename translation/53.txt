@@ -1,0 +1,71 @@
+1 So this time it's me...
+2 Pardon? What do you mean?
+3 Well... since we came to the Clock House, I seem to have been growing faster than the rest of you...
+4 You certainly have, now that you mention it.
+5 <0c01> keeps getting stronger and stronger.
+6 There's nothing wrong with getting stronger, but then this must mean...
+7 There's a gigantic clock.
+8 There are some numbers missing from the face. VIII, I and III...
+9 That's it. "The needle is hollow!" The hand of a clock is a needle, too. It can only mean this clock.
+10 It's the hand of a big clock.
+11 It certainly looks as if there's nothing special about it...
+12 Huh? It makes a funny sort of sound.
+13 Right, let's knock on it once more.
+14 A key fell down!
+15 You got the Treasure Chest Key!
+16 VIII, I, III... Now the clock face should be complete.
+17 ...So that's how it works.
+18 Now for the showdown.
+19 You beat the Marine Chimera!
+20 The treasure chest is locked.
+21 You got the Number I!
+22 You used the Treasure Chest Key!
+23 You got the Dimension Charm!
+24 It says, "The House in Goblin Wood".
+25 You used the Goblin Wood Key!
+26 The hole in the rock face has been plugged.
+27 There's a hole in the rock face.
+28 It seems that the sluice gate will open if we plug this.
+29 You used the Crystal Plug!
+30 You plugged the hole in the rock face with the Crystal Plug.
+31 It's a well. There doesn't seem to be much water in it. I can't see the surface.
+32 I think there's something shining at the bottom.
+33 If the water rose, it might float up, and then we'd find out what it is.
+34 Is there some device somewhere to control the amount of water?
+35 It's a well. The number III is floating on the water.
+36 You got the Number III!
+37 You got the Crystal Plug!
+38 Did you find the number VIII? I think I saw it inside one of the houses.
+39 "The needle is hollow!", eh? Come to think of it, there was a big clock in the north. I wonder if it means that.
+40 Did you meet Mr. Merrivale yet? He's in the north, waiting for somebody.
+41 You got Lane's Shoes!
+42 There's a fat man here.
+43 Well, well. Good day.
+44 Good day... Um, who are you?
+45 You may call me Merrivale, let us say.
+46 Mr. Merrivale, what are you doing in a place like this?
+47 Much the same as you. I'm looking for a way to get out of here.
+48 I know, I got hold of this. I'll give it to you.
+49 You received the Goblin Wood Key!
+50 I'm on my way to the House of God. You do your best, too.
+51 It looks as if he'd been waiting for us to come.
+52 You got the Bizarre Bun!
+53 You got the Number VIII!
+54 There's something written on the scrap of paper.
+55 "Ai... creuse"...? It's too hard for me. What can it mean?
+56 Yurie, do you know?
+57 I think it's probably French... But I don't know what it means.
+58 And you, Maya?
+59 I don't know, either.
+60 And <0c01>...
+61 ...No use asking, I suppose.
+62 You got the Scrap of Paper!
+63 ^<The White Priory>
+64 Mr. Merrivale.
+65 Well, we meet again. If there's anything I can do to help, don't hesitate to say so.
+66 Do you know the words that are written on this paper?
+67 Let me see... "Aiguille creuse".
+68 What does it mean?
+69 In plain language... I suppose you might say, "The needle is hollow!"
+70 The needle is hollow... Thank you very much.
+71 Not at all. I'm only too glad to have been of help.

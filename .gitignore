@@ -1,0 +1,9 @@
+disc/
+extract/
+work/
+build/
+.venv/
+__pycache__/
+*.xdelta
+.DS_Store
+extract

@@ -1,0 +1,830 @@
+1 The great hall is just past here...
+2 Somebody's lying there.
+3 You're right. I wonder what's happened to him.
+4 I'm a caterpillaaar.
+5 Oh, it is Utayama.
+6 No, no, no. I'm not Utayama.
+7 I'm...
+8 I'm a caterpillaaar!
+9 I'm going back to primeval times!
+10 He reeks of drink.
+11 Miruko, do you know him? This drunk?
+12 ...Well, yes.
+13 He's Utayama, the famous editor from Kidansha. He was always in charge of Mr. Miyagaki.
+14 In the same line of business as you, then. Ask him what he's doing here.
+15 I don't think it's any use.
+16 He seems to have had quite a lot to drink.
+17 Once he gets like that, there's no talking to him. All you can do is wait till he sobers up.
+18 Good grief, what a nuisance of a man.
+19 Which drink will you give him?
+20 Sake
+21 Whisky
+22 Beer
+23 Utayama, look, a drink.
+24 Oh, a hair of the dog. That's thoughtful of you.
+25 Huh?
+26 This isn't beer! No, no, no. Nothing but beer will do for a hair of the dog.
+27 It's no good if it isn't beeeer.
+28 Why, this old... Shall I give him a good punch?
+29 Now, now. There's no use quarrelling with a drunk.
+30 Let's bring him some beer.
+31 Let's give him some beer.
+32 This isn't Budweiser! No, no, no. What I want right now is a Budweiseeer.
+33 No other beer will do. I want Budweiseeer.
+34 Why, this fussy old...
+35 Stop whining and drink this!
+36 Glug, glug, glug...
+37 Well? Have you come to your senses a bit?
+38 ...Where am I?
+39 ...Ah, in front of the great hall of the Labyrinth House.
+40 Oh, Miruko from Gen'eisha. What are you doing here?
+41 Oh... well, it's a long story.
+42 Ah, I see. Then, for a start, how about a drink?
+43 No, I'd better not.
+44 But tell me, Utayama...
+45 What is it? You sound so serious.
+46 I met Ikaho just now.
+47 Ah, Ikaho from Peyotra Workshop.
+48 And he told me that you know more than anyone about what happened here last year.
+49 ...Oh. Yes, perhaps I do.
+50 Won't you tell us about it?
+51 Why do you want to know? ...Oh, of course. You were a devoted fan of Mr. Miyagaki's too.
+52 Yes, I was. But that isn't the only reason.
+53 Oh? What else?
+54 The truth is, a certain person has asked us to investigate the mansions built by Seiji Nakamura.
+55 It seems that strange things have been happening lately in Seiji's mansions. We were asked to look into it.
+56 Seiji Nakamura... Mr. Miyagaki told me about him. The architect who designed this Labyrinth House.
+57 That's right. In the mansions he built, all sorts of strange things really are happening now...
+58 And I think that's why we've all been locked up in this mansion, too.
+59 And probably what happened here last year, as well...
+60 ...I see. It was certainly strange, or rather, bizarre... It was hard to believe that it really happened.
+61 Very well. I don't much like to talk about it any more...
+62 But if it helps you with your investigation, I'll tell you.
+63 Let me see... Could you come to the room where I'm staying a bit later?
+64 I'd like to have a shower first and freshen up a little.
+65 All right. Which room is it?
+66 <Dionysus>. The name of the god of wine. See you later, then.
+67 What's the matter? Weren't we going to find somebody to talk to?
+68 ...Other than the old man lying there, that is.
+69 You got Floppy 4!
+70 ^<Great Hall>
+71 Ah, you've come round.
+72 Huh? Where am I...?
+73 On the first basement floor of the Labyrinth House, Iketani.
+74 Oh, sir...
+75 It seems you fainted in a corridor on the second basement floor. These people rescued you.
+76 Oh... I see...
+77 Thank goodness you weren't badly hurt. I was very worried about you.
+78 I'm sorry. I'd found out how to get into the second basement, and got so excited...
+79 And I thought that if I went by myself, I could make sure our firm would have Mr. Miyagaki's manuscript all to itself...
+80 And did you find this phantom manuscript in the end?
+81 No. Not yet...
+82 While I was looking for it, some monster appeared out of nowhere and attacked me, and I ran for my life...
+83 It was the Nightmare.
+84 The nightmare?
+85 Yes, the Nightmare. What attacked you was a monster, a Nightmare that has taken solid form.
+86 What are you talking about? Monsters and nightmares, there's no such...
+87 There is. There really is.
+88 The Nightmares that vanished from people's sleep are gathering in this mansion. That's the kind of place this is.
+89 But...
+90 I'm not asking you to believe it. It is an awfully far-fetched story.
+91 But isn't it a fact that we're all facing a most unusual situation here?
+92 Well, yes, that's true enough...
+93 Just as you people are looking for Yotaro Miyagaki's manuscript, we too are looking for something here.
+94 Something like this.
+95 Well? Haven't you seen something like this somewhere?
+96 How about you, Iketani?
+97 No...
+98 At least, I don't think there's anything like that on this floor. I searched the whole place from top to bottom.
+99 I see. Which means...
+100 The second basement.
+101 Um... I'm sure that in this mansion too, there are already Nightmare Worlds...
+102 You can feel them, can't you, Yurie?
+103 And now, if you'll excuse me.
+104 I'm Yugawara from Dogma Books.
+105 I'm getting really tired of billiards.
+106 You've found out how to get down to the second basement?
+107 There are monsters? Come on. You're kidding.
+108 I'm Kiguni, the manga artist.
+109 I want to go home and play with Kota.
+110 I'm Hakone from Sasa Shobo.
+111 Hasn't anybody found the way into the second basement yet?
+112 You found the secret entrance? Is that true?
+113 Monsters and what have you... I still can't believe it.
+114 I am never, ever going down to the second basement again.
+115 Hm?
+116 I can hear music. Good, there seems to be somebody here.
+117 ^<Games Room>
+118 I'm Shizuka, the editor who can sing and dance.
+119 How about it? Won't you sing a song?<15>This is no time for that/I hate karaoke/Why don't you just sing?
+120 Oh, I see. You're no fun.
+121 Some other time, Shizuka.
+122 Well, well, if it isn't Miruko. Did you come to look for Mr. Miyagaki's phantom manuscript too?
+123 No, that's not it...
+124 Then what are you here for?
+125 That's what I'd like to ask you.
+126 Why did you come to the Labyrinth House, Shizuka?
+127 Why, to get hold of Yotaro Miyagaki's last work, of course... The phantom manuscript they call "the ultimate mystery".
+128 Still, I didn't think we'd have such a crowd here.
+129 A crowd... As many as that?
+130 The place is packed with people who'd go through fire and water for Mr. Miyagaki's last work.
+131 There are lots of people you know, too. Somebody from Gen'eisha came as well, right?
+132 Oh, yes. They did tell me to come along...
+133 And this manuscript, nobody's found it yet?
+134 Not a trace.
+135 In fact, it looks as if all of us have been locked up in this mansion.
+136 Oh, wait a minute. If you got in, does that mean we can get out again now?
+137 I'm sorry to say I don't think so. We didn't come here in the ordinary way.
+138 Not in the ordinary way? Then how?
+139 We jumped through space... But you won't believe me, I suppose.
+140 Normally I'd laugh in your face, but, well...
+141 There's been nothing but strange things ever since we came to this mansion.
+142 We can't get out of the grounds, the telephone doesn't work.
+143 There's no cook here, and yet there's always a meal on the table before you know it...
+144 And what's more, there should be a second basement floor here, but nobody can find the way into it.
+145 The way into the second basement?
+146 Yes. Mr. Miyagaki never let anybody go down there, but we all knew it existed, didn't we?
+147 So we've been looking for it, but we can't find it anywhere.
+148 Anyway, it looks as if we've been caught up in something that goes against all common sense.
+149 And yet you're holding... a microphone?
+150 Well... I thought it would be a long search anyway.
+151 It's always better to have something to pass the time with, isn't it? So I brought my portable karaoke along.
+152 What a pity.
+153 My name's Atami, from an editorial agency. Shizuka dragged me along to look for this phantom manuscript...
+154 And now she's dragged me into karaoke.
+155 Once she gets her hands on a microphone, she never lets go of it.
+156 But to think that we can't get out any more... What on earth is going on?
+157 You don't suppose the last great war has broken out?
+158 I'm Atami, from an editorial agency.
+159 How do you do? I'm Zeny from S-eisha. I'm Shizuka's junior.
+160 Until a few years ago, Shizuka used to say that she hated karaoke...
+161 This is already our fourth day here. What am I to do?
+162 We're about to go to press. I have to be back at the office by tomorrow...
+163 I'm Zeny from S-eisha.
+164 I have to be back at the office by tomorrow...
+165 I'm Nozomi, a literary critic.
+166 I'm one of Shizuka's karaoke friends. I heard they were going to look for "the ultimate mystery", and it sounded fun, so I tagged along.
+167 ...Yes. I'm a huge fan of Yotaro Miyagaki.
+168 Mr. Miyagaki's mysteries have, how can I put it, a strange charm, as if your whole view of the world were being shaken, don't they?
+169 Nobody else can write such amazing novels.
+170 If there's a last work by Mr. Miyagaki, one that they call "the ultimate mystery", who wouldn't want to see it?
+171 But I never thought we'd be locked up like this...
+172 There's nothing we can do, so I've resigned myself to it and joined in the karaoke.
+173 I never thought we'd be locked up like this...
+174 Kame-chan reporting! I too wish to help everyone escape from here, and request permission to join you!
+175 That's all very well, but...
+176 What shall we do?<15>Come with us/Protect Shizuka
+177 Do you mean it? Thank you very much!
+178 ...That is indeed my duty. Understood.
+179 However...
+180 Please allow me to test whether your power is the real thing.
+181 Right, leave this to me.
+182 Um, Souichi...
+183 I know. I'll go easy on him so he doesn't get hurt, don't worry.
+184 I wonder if he'll be all right...
+185 Souichi, are you all right? I did try to tell you.
+186 Are you all right, sir? Um, please accept this by way of apology.
+187 You got the Scarlet Whisper!
+188 I am very sorry. It seems I had better stay here and protect Shizuka after all.
+189 ...I thought so. Our power is for fighting the Nightmare. It has no effect on ordinary people.
+190 Ow ow... You might have said so sooner.
+191 I am Kame-chan, formerly of the Self-Defence Forces!
+192 This time I have come as Shizuka's bodyguard.
+193 You got Labyrinth House Plan 1!
+194 ^<Billiard Room>
+195 Hey. Look who it is, if it isn't Miruko.
+196 And who are they?
+197 Souichi and <0c01>, and Yurie.
+198 This is Yugawara from Dogma Books.
+199 Oh, hello. Are you all with Gen'eisha? Some of you look awfully young for that.
+200 No, they aren't.
+201 They aren't?
+202 We're not here to look for "the ultimate mystery".
+203 Then what did you come for?
+204 We are looking for something, but it isn't a manuscript... It's a Tablet.
+205 A tablet? What's that?
+206 It's a long story... Let's just leave it at that for now, all right?
+207 If you say so... So you aren't interested in finding the manuscript, Miruko?
+208 I wouldn't say that... Well, if we find it, we'll see.
+209 Tch. So you are after it, when all's said and done.
+210 And you, Yugawara? Is it all right for you to be idling around here?
+211 Sure, sure. I've already gone over every inch of this floor.
+212 I've searched everywhere and it isn't here, so the manuscript can only be on the second basement floor.
+213 But then, nobody knows how to get down to the second basement.
+214 I'll go back into battle when somebody finds out how to get down there.
+215 I'll go back into battle when somebody finds out how to get down to the second basement.
+216 I'm Kiguni, the manga artist.
+217 Hakone from Sasa Shobo asked me along, so I came...
+218 And no sooner am I here than we're locked up, just like that, and can't even get in touch with the outside... I'm really stumped.
+219 For somebody who's stumped, you're playing billiards without a care in the world.
+220 It's to take my mind off things. The truth is, I'm worried sick.
+221 The deadline for my magazine's coming up. If we don't get out of here, I'm going to miss it.
+222 But Hakone's my editor, so I'll let him take the blame.
+223 I don't care about anything any more, I just want to get out of here soon.
+224 Hello, Miruko, it's been a long time. Remember me?
+225 Um, you're the one from Sasa Shobo, who edits the mah-jong manga magazine...
+226 Hakone, of "Modern Mah-jong Original". We haven't met since that party, have we?
+227 You're wondering what a manga editor is doing here, so far from his own field?
+228 Well, yes, I certainly am.
+229 I come from fiction originally, you know. Before this magazine, I was on the staff of "Locked Room Monthly".
+230 Mr. Miyagaki was very good to me in those days.
+231 So when I got wind of this business, I couldn't sit still, and came flying here...
+232 I see, I see.
+233 Nobody's found the manuscript yet. But sooner or later, somebody's bound to discover the way into the second basement...
+234 We can't get out anyway, so I'll take my time and wait. At least there doesn't seem to be any danger of starving.
+235 This is where I sleeeep!
+236 He's hardly refuelled, and look at the state of him.
+237 What a nuisance of a man he is.
+238 I want more fueeel!
+239 Shall we bring him another drink?
+240 Hmm... I suppose so.
+241 Utayama. Here, a drink.
+242 Oh, a drink. How lovely.
+243 I'm... I'm, I'm... I'm a caterpillaaar!
+244 I'm a caterpillar. A caterpillar. I'm a caterpillaaar.
+245 There are some billiard balls.
+246 Billiards, hm?
+247 Have you ever played, Souichi?
+248 I've only dabbled in it a little.
+249 Once a billiard ball starts rolling, it just doesn't stop, does it?
+250 There are some billiard balls. This shape, and this size...
+251 Something round, about the size to fit in the palm of a hand.
+252 You got a Billiard Ball!
+253 You're Mr. Zao, the department head at Kadoyama Shoten, aren't you?
+254 Ah... and you're from Gen'eisha. The thing is, our Iketani has gone missing.
+255 He was making a fuss about having found a hint... And before anyone noticed, he was gone.
+256 What am I to do?
+257 Missing... I wonder if Shirahama and the others know anything.
+258 I'm Zao from Kadoyama Shoten.
+259 Our Iketani is missing. He was making a fuss about having found a hint... What am I to do?
+260 Hey, if it isn't Miruko. And who are they?
+261 My friends.
+262 This is my colleague Shirahama. He's my senior at Gen'eisha.
+263 Will you have some tea too? Or would you rather have something stronger?
+264 I hear that Iketani from Kadoyama Shoten has disappeared?
+265 Huh? Iketani? ...Oh yes, he did say he'd found something. Something about a statue of somebody or other.
+266 I asked, but he wouldn't tell me any more than that...
+267 I know, Akimoto from Kidansha might know something. I saw him together with Iketani.
+268 Where is Akimoto?
+269 I think he's still in the drawing room.
+270 Huh? Iketani's been found?
+271 Where was he?
+272 I'm Reika from Kadoyama Shoten. There's a mah-jong table in the games room. Won't you join us for a game later?
+273 It's about Iketani, who's gone missing. Do you know anything about it?
+274 Iketani?
+275 Now that you mention it... He said that if it isn't on this floor, it must be hidden in the second basement.
+276 Maybe he found a way down and went to the second basement all by himself...
+277 I'm Reika from Kadoyama Shoten. Let's play mah-jong later, all right?
+278 What? So Iketani had gone to the second basement after all?
+279 Let's have him join us, and all play mah-jong later.
+280 You got an HP Capsule!
+281 ^<Kitchen>
+282 There's a row of bottles of drink.<15>Take one/Leave them/Drink
+283 Hey, hey. No drinking when you're under age!
+284 Which one will you take?<15>Sake/Whisky/Beer
+285 No, one bottle of sake is enough.
+286 You got the Sake!
+287 No, one bottle of whisky is enough.
+288 You got the Whisky!
+289 No, one bottle of beer is enough.
+290 You got the Beer!
+291 You got Smelling Salts!
+292 You got Hammett's Bangle!
+293 Well, well, if it isn't Mr. Takemoto.
+294 Oho. Look who it is, Miruko from Gen'eisha.
+295 I hadn't seen you until now, but you did come after all.
+296 No, it isn't quite like that...
+297 Oh?
+298 Ah, let me introduce you. This is Mr. Takemoto, the mystery writer.
+299 Hello, hello. Takemoto's the name.
+300 Oh... How do you do?
+301 Um... How do you do?
+302 I've read you. You're the one who wrote "The Mah-jong Murders" and "The Geisha with the Tricks"...
+303 That's meee. Now that's rare, one of my readers.
+304 Are you here for that phantom manuscript too, Mr. Takemoto?
+305 How could I not be interested, when I hear of "the ultimate mystery"?
+306 If a work like that really has been written, it's only human to want to read it before anyone else does.
+307 And so I tagged along with Utayama and the others.
+308 But then there's no sign of the manuscript, and now we can't get out of the grounds any more...
+309 It's just like living in one of Mr. Miyagaki's own novels.
+310 Maybe this is all following a script that he left behind when he died...
+311 Takemoto the mystery writer, at your service.
+312 I'm not interested in the rights. I just want to read the manuscript soon.
+313 I'm Tamae from Mitsubasha. I only joined this year, so I don't know anything about anything.
+314 I only came because my boss told me to, and now look what's happened... Just my luck.
+315 I'm Tamae from Mitsubasha. I'm sick of looking for the manuscript. Maybe I'll go and play billiards.
+316 Oh, a new face. You're Miruko from Gen'eisha, right?
+317 And you're Mr. Noboribetsu from Shintorisha...
+318 Have you talked to Utayama from Kidansha yet?
+319 You talked to Utayama?
+320 That's right. After what happened last year, Utayama was terribly down.
+321 He was an ardent admirer of Mr. Miyagaki's.
+322 He tried very hard to get Mr. Miyagaki to write novels again after he laid down his pen.
+323 It must have been a dreadful shock to him. To think that Mr. Miyagaki, of all people, should do such a terrible thing...
+324 I'm Noboribetsu from Shintorisha.
+325 To think that Mr. Miyagaki, of all people, should do such a terrible thing...
+326 Well, sit down wherever you like.
+327 Now then. You were saying that strange things are happening in the mansions Seiji Nakamura designed.
+328 Yes, that's right.
+329 What kind of things, exactly?
+330 For example... in the Mill House in Okayama, the same sort of thing was happening as here.
+331 People were locked up in the grounds, and monsters appeared in the house...
+332 Monsters? Oho. It's quite unbelievable, but when I think of the situation we're in right now...
+333 Yurie here is somebody we rescued from the Mill House...
+334 Really?
+335 Yes. It's true.
+336 We have a rough idea of what's causing the things that are happening in Seiji's mansions.
+337 Oh? And what is it?
+338 It's the Nightmare.
+339 The night mail?
+340 Not the mail. The Nightmare. Night, mare.
+341 The Nightmare?
+342 Whether you believe it or not is up to you, but it's a fact that Seiji's mansions do something very troublesome.
+343 They take in people's Nightmares, and make them grow into warped shapes... That's the special function they have.
+344 Is that true?
+345 What would be the use of lying to you?
+346 In our investigation so far, we've made sure that it really is happening.
+347 It's the same here in the Labyrinth House. Something's wrong. So... we want to know more about what happened last year, too.
+348 A nightmare... Yes, that really was... like a nightmare.
+349 That Mr. Miyagaki, of all people, should kill the four that he'd always thought so highly of...
+350 I still can't believe it.
+351 Did Mr. Miyagaki really do it?
+352 Judging by the circumstances, it seems there couldn't have been any other culprit...
+353 Why did Mr. Miyagaki do such a thing?
+354 I wonder... I really don't know.
+355 That an old writer who'd written about nothing but murder for years went senile, and couldn't tell novels from reality any more.
+356 That an old writer who could no longer write was jealous of the talented young ones, and that drove him to it.
+357 That he wanted to leave his last work as a mystery writer not as a novel, but as a real crime.
+358 All sorts of people have all sorts of explanations...
+359 Didn't he leave a will or anything?
+360 He did.
+361 And did it say anything about the murders?
+362 About the murders, nothing...
+363 It seems it said that the inheritance was conditional on this Labyrinth House being kept just as it is.
+364 Apart from the inheritance, some bitter words about the mysteries of today, and that he wanted to write "the ultimate mystery"...
+365 Who is the heir?
+366 There's one distant relative, I hear. But they've been living abroad for years.
+367 So the upkeep of this mansion was left to an agent.
+368 For this search for the phantom manuscript, too, it was that agent who gave us permission and opened the mansion for us.
+369 Mr. Miyagaki killed himself here in the mansion, didn't he?
+370 Yes. They say he took poison.
+371 Which rooms were the four writers killed in?
+372 Ah, let me see, that was...
+373 Uotaro Ogi in <Minotaur>. Mitsutoshi Kamiya in <Hades>. Kazuhiro Horinouchi in <Medusa>. And Madoka Mifune in <Pandora>...
+374 Wait a moment, please. I'll make a note of it.
+375 Miruko made a note of what Utayama said!
+376 Um... Ogi was in <Minotaur>...
+377 And Kamiya in <Hades>... Huh? Is there a room by that name here?
+378 And weren't all the rooms of the Labyrinth House named after the labyrinth of Minos?
+379 I don't think <Hades> or <Pandora> has anything to do with that.
+380 That's only on the first basement floor. It seems that there are rooms with names like that in the second basement.
+381 It was in the rooms of the second basement that the four of them were killed.
+382 The second basement...
+383 Mr. Miyagaki hardly ever let guests go down there. But those four were special.
+384 You might say it was he who had brought them up as writers.
+385 I wonder why he went and killed them.
+386 I hear nobody knows how to get down to that second basement. Don't you know either, Utayama?
+387 I don't know for sure myself.
+388 It's just that Mr. Miyagaki once told me a phrase that was meant as a hint...
+389 What sort of hint?
+390 Um... It went like this, I think.
+391 "Draw the ball of thread from Ariadne's right hand, and the door of the labyrinth shall open."
+392 I don't really know what it means, though.
+393 Aha, so that's it.
+394 So the "Ari-something" that Akimoto talked about was Ariadne.
+395 Who's Ariadne?
+396 She's a character in Greek myth. The daughter of King Minos...
+397 She's the princess who gave Theseus a ball of thread, so that he wouldn't get lost when he went into the labyrinth to kill the Minotaur...
+398 There was an <Ariadne> room on this floor, wasn't there? And... of course, the statues that stand here and there in the corridors.
+399 I have a feeling that there was a statue of Ariadne among them.
+400 There was a statue of Ariadne among them.
+401 ...Phew. I've talked so much that I'm quite thirsty.
+402 Is that all? If it is, I'd like to go and refuel.
+403 Refuel?
+404 He means drink, of course.
+405 Ha ha ha... You really do like it.
+406 Well, is that all now? It is, isn't it?
+407 Then I'm off to refuel. Yoo-hoo!
+408 Hey, if it isn't Miss Miruko from Gen'eisha.
+409 When did you get to the Labyrinth House?
+410 Just now.
+411 Just now? Does that mean we can get out of here again?
+412 No, I'm afraid...
+413 I see, so we still can't get out... And who are these people?
+414 They're my friends... Souichi and <0c01>, and Yurie.
+415 This is Mr. Ikaho from Peyotra Workshop. He's a veteran editor who was in charge of Mr. Miyagaki for over twenty years.
+416 How do you do? I'm Ikaho.
+417 Twenty years is quite a long time.
+418 In a small publishing house like ours, you hardly ever get moved to another department.
+419 Still, when it comes to how long we've looked after him, I suppose Utayama from Kidansha and I are about level.
+420 I know, you must know about it, Mr. Ikaho. About what happened last year.
+421 Oh? Haven't you heard about it, Miruko?
+422 Not in any detail...
+423 I see. I don't know all that much about it myself.
+424 As you know, these last few years Mr. Miyagaki had laid down his pen and withdrawn to this Labyrinth House...
+425 Last spring, there was a party here to celebrate his sixtieth birthday. Four young writers were invited.
+426 Uotaro Ogi, Mitsutoshi Kamiya, Kazuhiro Horinouchi and Madoka Mifune... Those four.
+427 Yes. That much I do know.
+428 But by then, they say, Mr. Miyagaki's state of mind was no longer normal.
+429 Not normal... You mean he was mad?
+430 Whether he really was mad or not, I can't say. But...
+431 it is a fact that all four of the writers who gathered here were killed in this Labyrinth House.
+432 Killed!?
+433 And it seems that none of the four was killed in any ordinary way.
+434 Which rooms were they killed in?
+435 That I don't know either... If you really want to know, why not ask Utayama?
+436 Of all the people here, I think he knows the most about it.
+437 Have you seen him anywhere?
+438 He was in the great hall. But, um...
+439 Aha, I see. So he's turned into a caterpillar again.
+440 Why don't you take him a hair of the dog? He might turn back into a human being, at least a little.
+441 A hair of the dog, eh...?
+442 There might be something in the kitchen. Let's go and see.
+443 Didn't we have some drink with us?
+444 Yes. Let's go to Utayama.
+445 Why don't you take Utayama a hair of the dog? He might turn back into a human being, at least a little.
+446 I see. So the hair of the dog did the trick.
+447 Oh? You've found out how to get down to the second basement?
+448 What? There are monsters? Ha ha ha, you will have your joke.
+449 Hello, Miruko. It's been a long time. It's Akimoto from Kidansha.
+450 It seems that Iketani from Kadoyama Shoten has disappeared. Do you know anything about it?
+451 Iketani? Well, you see, I found a note here in the drawing room, a sort of hint.
+452 Iketani just happened to be with me, and he saw the note too...
+453 And all of a sudden he shouted "I've got it!" and shot out of the room.
+454 I ran after him and asked what he'd got, but he didn't even look round...
+455 "So-and-so will tell me," was all he said, and he ran off down the corridor.
+456 And what did the note say?
+457 Well... he took the note along, too. So I don't remember exactly what was written on it.
+458 You don't remember any of it?
+459 No, I do, a little. Um, I think it was...
+460 Draw something from the hand of Ari-something, and the door of the labyrinth opens... or something like that.
+461 Miruko made a note of what Akimoto said!
+462 What's "Ari-something"?
+463 Um... What was it again? Ari... Ari... Aristotle, maybe?
+464 Aristotle?
+465 Hmm. Somehow I don't think that's it.
+466 Tell us if you remember, all right?
+467 Oh yes. Mr. Ikaho is in the library. Have you met him yet?
+468 It's Akimoto from Kidansha. ...Huh? Have I remembered?
+469 Hmm... I'm sorry. I just can't remember it...
+470 Did you go to the library?
+471 Oh yes, that's it, Ariadne. "Ariadne will tell me," that's what Iketani said.
+472 I hear Iketani's been found. Well, that's good, that's good.
+473 By the way, where did our Utayama go? I wonder if he's turned into a caterpillar again.
+474 Um, you're from Gen'eisha, aren't you? I'm M-ura from Tokyo Sogensha.
+475 There's no sign of Mr. Miyagaki's last work. I dare say the phantom manuscript will turn out to be just that, a phantom.
+476 What happened last year? ...Come to think of it, Utayama from Kidansha was once talking about it when he was drunk.
+477 There were locked-room murders, and murders made to look like a scene from a story... Just like one of Mr. Miyagaki's own novels, he said...
+478 I wonder if it's true.
+479 I'm M-ura from Tokyo Sogensha.
+480 What happened last year was just like one of Mr. Miyagaki's own novels, he said...
+481 Oh, the bathroom door is open.
+482 I don't like it like that. Let's close it.
+483 Aah!
+484 Miruko, what's the matter?
+485 Everybody, come here!
+486 What is it?
+487 Never mind, just hurry!
+488 Ah! Over there!
+489 Oh, it's closing...
+490 I see. So this is where Iketani went down. That's why the bathroom door was open.
+491 Right. Let's go down.
+492 There's no doubt that there's a secret entrance here, but...
+493 Maybe we don't make it in time because our route isn't the shortest one.
+494 Hmm. I wonder.
+495 You got the Antler Sword!
+496 You got a Survival Suit!
+497 I'm Kanae. I design games.
+498 I thought it would be useful for the RPG I'm working on, so I came here...
+499 And now we're locked up like this... Sob, sob.
+500 Oh, I know. I had nothing else to do, so I've made a map of the mansion...
+501 Really!?
+502 Yes, though only of the upper floor.
+503 That's a game designer for you. We're grateful. You really are a lifesaver.
+504 Souichi hates underground dungeons, don't you?
+505 You could say that.
+506 Oh, but I don't have it here. I left it in the games room.
+507 Oh, you've got the map of the Labyrinth House. I was the one who made it, you know.
+508 Yes, though only of the upper floor. I had nothing else to do.
+509 Take care, then.
+510 I'm Kanae.
+511 Possessed. This mansion is possessed.
+512 Um, I think you are...
+513 I am Kyogoku, the critic of apparitions.
+514 A critic of apparitions? What's somebody like that doing here?
+515 I came because I felt an evil vibration. This mansion is... possessed.
+516 And thanks to that, I too have ended up being locked in.
+517 Possessed? By what?
+518 If it were possessed by an apparition, I could exorcise it, but with the Nightmare, even that is difficult.
+519 By the Nightmare...? The Labyrinth House is possessed by the Nightmare?
+520 Strictly speaking, "possessed" is not the word... The ones who can do something about this Nightmare are...
+521 ...I see. You are the ones, aren't you?
+522 Indeed. In that case, there may be hope.
+523 I am Kyogoku, the critic of apparitions.
+524 Can you not exorcise the Nightmare yet?
+525 There might be somebody here. Let's go to the great hall first.
+526 This way.
+527 There's a mask hanging on the wall.
+528 What on earth is it for?
+529 This seems to be a statue of Ariadne.
+530 So this is the statue of Ariadne.
+531 Do we have to move some part of the statue, like with the Minotaur at the front door?
+532 I wonder. How did that hint go?
+533 Ariadne's right hand...
+534 There's nothing in her right hand. She's only holding it out in front of her...
+535 It looks as if there was something lying on her palm.
+536 "Draw the ball of thread from Ariadne's right hand, and the door of the labyrinth shall open."
+537 It does look as if something would fit on this hand.
+538 Does it mean we should put a "ball of thread" on it?
+539 I wonder if there's something like that somewhere in the mansion.
+540 It needn't be an actual ball of thread. As long as it's the same shape...
+541 Something round, about the size to fit in the palm of a hand... Hmm...
+542 It's the statue of Ariadne.
+543 Put the billiard ball on her hand?<15>Yes/No
+544 The door says <Ariadne>.
+545 Many of the rooms in this mansion have names like this.
+546 They all seem to be taken from Greek myth, from the story of the labyrinth of Minos.
+547 This seems to be a statue of Daedalus.
+548 The door says <Daedalus>.
+549 This seems to be a statue of Aegeus.
+550 The door says <Aegeus>.
+551 This seems to be a statue of Pasiphae.
+552 This seems to be a statue of Eupalamus.
+553 The door says <Pasiphae>.
+554 The door says <Eupalamus>.
+555 This seems to be a statue of Dionysus.
+556 Ah, sorry to have kept you waiting. Come in, come in.
+557 The door says <Dionysus>.
+558 So this is...?
+559 Probably, yes.
+560 I see. So this is what "drawing the ball of thread" meant.
+561 There's a mask hanging on the wall. Take it down?<15>Yes/No
+562 Is this it?
+563 Yes, so it seems. This must be the switch that opens "the door of the labyrinth".
+564 ...Nothing happens.
+565 That's odd.
+566 Be quiet. Listen, there's some sort of noise.
+567 Hmm, I see. So there's a time limit.
+568 Waah, Ranko...
+569 What are you so startled about? How rude. You ought to be used to it by now.
+570 A time limit?
+571 The secret entrance that this lever opens is in some other place.
+572 After a certain time, the lever goes back, and the entrance closes. I think that's how the trick works.
+573 I see. A splendid deduction.
+574 But where is the entrance itself?
+575 That is the question. Ah, the lever's about to go all the way back.
+576 We can be sure that the entrance is somewhere we can get to in the time it takes the lever to go back.
+577 A bit less than a minute, I'd say. A place we can get to in that time... Probably inside one of the rooms.
+578 So all we can do is search them one by one?
+579 Right, right. Then first of all, let's measure the exact time.
+580 My watch has a stopwatch in it. I'll use it to time how long it takes for the lever to go back.
+581 Here we go.
+582 ...Fifty seconds.
+583 So we have to find the entrance and get inside in that time.
+584 That's about it.
+585 Pull down the lever?<15>Pull it down/Leave it
+586 There's something odd about this wall.
+587 There are marks on the floor, as if something had scraped over it.
+588 Oh, here, of all places...
+589 Now we have a short cut.
+590 Why did they have to build something so complicated? Honestly...
+591 Stop grumbling. Let's have another try.
+592 This seems to be a statue of Icarus.
+593 This seems to be a statue of Minos.
+594 The door says <Icarus>.
+595 The door says <Minos>.
+596 This seems to be a statue of Talos.
+597 The door says <Talos>.
+598 This seems to be a statue of Medea.
+599 The door says <Medea>.
+600 This seems to be a statue of Theseus.
+601 The door says <Theseus>.
+602 Now then... Hm?
+603 Aha. I'd say this is the lever that opens the secret door from this side.
+604 Push up the lever?<15>Push it up/Leave it
+605 It looks as if it doesn't close by itself when you open it from below.
+606 If we leave it like this, it'll be handy when we come back.
+607 You got Labyrinth House Plan 2!
+608 It's a bowling ball. What's something like this doing here?
+609 There's no doubt it's a bowling ball. What is it for?<15>Take it/Leave it
+610 You got a Bowling Ball!
+611 This is the <Pandora> room.
+612 It's one of the rooms where the four writers were killed, isn't it?
+613 Oh? There's a gap here, where one book is missing...
+614 Shall we put back a book that was in Mr. Miyagaki's book room?
+615 Which book will you use?<15>Uotaro Ogi's book/Madoka Mifune's book/Kazuhiro Horinouchi's book/Mitsutoshi Kamiya's book
+616 You used Madoka Mifune's book!
+617 Oh, this is...
+618 This doesn't seem to be the right book.
+619 Try to remember who the writer was that was killed in this room.
+620 It's a bookcase. It's packed with books.
+621 There's a knife made of plastic, and a small bottle.
+622 The bottle is awfully dirty...
+623 Which one will you take?<15>The knife/The small bottle
+624 Right, who needs a dirty bottle?
+625 You got a Short Sword!
+626 The bottle looks more useful than a plastic knife.
+627 You got a Strong Acid Phial!
+628 This is the <Hades> room.
+629 You used Mitsutoshi Kamiya's book!
+630 You got the Baku Flute!
+631 ^<Bedroom>
+632 ^<Sitting Room>
+633 <0c01>, you already have the note.
+634 There's a note in the drawer.
+635 Um...
+636 "Still the swaying of Libra. With all of the stars, make it level. Then the last door shall open."
+637 What does it mean, I wonder?
+638 What's "Libra"?
+639 Um, I think it's... the constellation of the Scales.
+640 The Scales... Does it have something to do with those scales in the study?
+641 You got the Mysterious Note!
+642 ^<Study>
+643 The manuscript...
+644 Aah! The manuscript!
+645 Oh, no! Mr. Miyagaki's last work... "The ultimate mystery"...
+646 What's that?
+647 It's the same shape as a part of the emblem of the Last Mansion...
+648 It's a Nightmare Tablet.
+649 You got <Nightmare Tablet 2>!
+650 ...It burned up. The manuscript... The ultimate mystery...
+651 It can't be helped. Just tell yourself that there never was such a thing.
+652 And we'd finally found it. The phantom manuscript, we'd finally...
+653 You don't know when to give up, do you?
+654 How would you know what this feels like!?
+655 Now, now, Miruko. Don't be so disappointed.
+656 Let's go back up, anyway. All right?
+657 A pair of scales. Why is there something like this here?
+658 Let's put the star-shaped items we got in the Nightmare Worlds on it.
+659 You put the stars on the scales!
+660 They don't balance.
+661 Yes. The blue star seems to be heavier.
+662 Yes. It's no good, whichever way we combine the stars.
+663 I wonder if we have to conquer all of the Nightmare Worlds first.
+664 They're balanced, but they won't stop swaying.
+665 "Still the swaying of Libra. With all of the stars, make it level"...
+666 How will you place the stars? (K is black, W white, B blue, R red)<15>KBR : WBR/KBBR : WWRR/KW : WBBRRRR/KWR : WBBRRR/KWW : BBRRRR
+667 This doesn't seem to be the right combination.
+668 They're balanced. They're level, and they've stopped swaying.
+669 "Still the swaying of Libra. With all of the stars, make it level."... I think this is what it means.
+670 "Then the last door shall open." Now, what's going to happen?
+671 Ah! Look at that...
+672 A hidden passage?
+673 ...No, it doesn't look like it.
+674 Behind the bookcase, there's another bookcase...
+675 A manuscript... Mr. Miyagaki's manuscript?
+676 "For a Splendid Downfall"? I've never seen a work with that title by Mr. Miyagaki.
+677 Which means... this is...?
+678 This is Mr. Miyagaki's phantom manuscript? Is this "the ultimate mystery"?
+679 There's nothing on the scales, but the pans are swaying.
+680 The door is locked.
+681 It's time for me to shine.
+682 Waah, all of a sudden again...
+683 Has there ever been a door that opened because you rammed it?
+684 You talk too much, woman. Just watch. A door like this...
+685 Big Bang Attaaack!
+686 I thought so.
+687 The power of the Nightmare seems to be at work on this door as well.
+688 So we can't open it by force.
+689 The key we got just now, couldn't it be for this one?
+690 There must be a key somewhere. Let's look for it.
+691 Waah, he's back to normal already.
+692 What a busy man.
+693 The key we got just now, isn't it for this one?
+694 You used the Book Room Key!
+695 ^<Book Room>
+696 Amazing. There are books everywhere... Oh, this one's by Yotaro Miyagaki. "The House of the Meditating Poet".
+697 Let's split up and search. We might find something.
+698 Did you find anything?
+699 Look at this. Just one book by Mitsutoshi Kamiya...
+700 Kamiya... One of the writers who were killed?
+701 Yes. "The Poison Fang in the Dark"... I've never read it.
+702 You got Mitsutoshi Kamiya's Book!
+703 Hey. On this shelf there's a book by Kazuhiro Horinouchi. "The Message Behind Glass", it says.
+704 You got Kazuhiro Horinouchi's Book!
+705 Here's a book called "The Deformed Wing". The author is Madoka Mifune...
+706 You got Madoka Mifune's Book!
+707 Hmm. Then I suppose there's a book by the last one, Uotaro Ogi, somewhere too.
+708 Right. Let's search some more.
+709 I've got it! Here it is. It's a book by Uotaro Ogi. "The Head of the Minotaur"...
+710 You got Uotaro Ogi's Book!
+711 One book by each of the four murdered writers...
+712 It seems to mean something.
+713 You can't find it? Try looking more carefully.
+714 It isn't here... How about over there, <0c01>?
+715 I think there must be a book by the last one, Uotaro Ogi, somewhere too.
+716 Where are you going, <0c01>? Help us look.
+717 This is the <Minotaur> room.
+718 You used Uotaro Ogi's book!
+719 You got the Windproof Ring!
+720 This is the <Medusa> room.
+721 You used Kazuhiro Horinouchi's book!
+722 You got a Mace!
+723 This seems to be a statue of Pandora.
+724 The door says <Pandora>.
+725 This seems to be a statue of Poseidon.
+726 The door says <Poseidon>.
+727 It's Iketani from Kadoyama Shoten.
+728 ...Is he dead?
+729 No, he seems to be breathing...
+730 Unngh... Just wait a moment.
+731 What's the matter with Souichi?
+732 I don't think this is a scene for a great detective or a masked wrestler.
+733 Then don't tell me...
+734 A new personality is about to make an entrance?
+735 Um, excuse me... Who are you?
+736 Me? I am the fourth personality of Souichi Akagi... The super doctor of the century, Rika Takayama.
+737 Come on, everyone, please move aside a little.
+738 ...He'll be all right. He's hurt in a number of places, but his life isn't in danger.
+739 I can't treat him here. Let's carry him upstairs, anyway.
+740 You got a Peacock Plume!
+741 This seems to be a statue of Cronus.
+742 The door says <Cronus>.
+743 This seems to be a statue of Medusa.
+744 The door says <Medusa>.
+745 This seems to be a statue of Hades.
+746 The door says <Hades>.
+747 This seems to be a statue of Zeus.
+748 This statue somehow seems to mean something, doesn't it?
+749 He's holding out both hands. I've never seen a statue of Zeus in that pose.
+750 This seems to be a statue of Zeus. He's holding out both hands.
+751 The palms are facing up. It's the same as the right hand of the statue of Ariadne.
+752 It looks as if something bigger goes here than on the statue of Ariadne.
+753 Something round again?
+754 I expect so.
+755 If it's anywhere, it'll be somewhere on this floor... I'd say.
+756 Why?
+757 It'd be a bother to carry something that big down from the floor above, wouldn't it?
+758 I see.
+759 Put the bowling ball on his hands?<15>Yes/No
+760 This seems to be a statue of Pegasus.
+761 It's the statue of Pegasus.
+762 The statue has fallen over.
+763 Oh... There's a key here.
+764 I bet it's the key to that door in the study.
+765 What is it the key to, I wonder?
+766 You got the Book Room Key!
+767 You got the ??? Key!
+768 The door says <Zeus>.
+769 Say, doesn't that statue there bother you somehow?
+770 This seems to be a statue of Perseus.
+771 The door says <Perseus>.
+772 This seems to be a statue of the Minotaur.
+773 The door says <Minotaur>.
+774 Chapter 4 Labyrinth House debug<15>From the opening/Choose how far
+775 Start from where?<15>Entered the house/Front door opened/Give Utayama a drink/Utayama's story/Move Utayama/Statue of Ariadne/Way to 2nd basement/To the 2nd basement/Rescue Iketani/Statue of Zeus/Book room (no key)/Book room (key)/Nightmare World 1/Nightmare World 2/Nightmare World 3/Nightmare World 4/Last Nightmare World/Manuscript burns
+776 Ah, Utayama. Where are the others?
+777 They found out that we can get outside again, and they've all gone already.
+778 I wanted to get out soon too, but I didn't feel right about leaving without a word to you.
+779 This must be proof that you've done your job.
+780 I just wanted to say thank you.
+781 Thank you very much.
+782 So we never did find Mr. Miyagaki's manuscript.
+783 No, the thing is...
+784 Are you going straight back to Tokyo?
+785 ...No. We still have to visit some more of Seiji Nakamura's mansions.
+786 I see. I'll keep my fingers crossed for you.
+787 Give me a call when you're back in Tokyo. We'll all go to karaoke, and we'll ask Shizuka along as well.
+788 Well, I'm off. Yoo-hoo!
+789 What was that about? You could have told him that we found the manuscript.
+790 ...It doesn't matter any more.
+791 What's this, all of a sudden?
+792 You know, I was thinking...
+793 A writer's passion to create the masterpiece of the century, to write the ultimate work...
+794 Maybe that passion is itself a tremendous Nightmare. And so...
+795 Hmph. So that's what was at the core of the Nightmare that nested in this Labyrinth House.
+796 Now then, shall we be off too?
+797 But... even if we go out through the gate, we'll end up on Tsunojima again, won't we?
+798 Yes, probably.
+799 It's no good. It won't open.
+800 It's a statue of the Minotaur.
+801 It's just the sort of trick Mr. Miyagaki would think of.
+802 Why does something like this stand beside the front door?
+803 ...Huh?
+804 This axe the Minotaur is holding...
+805 Try pulling the axe?<15>Yes/No
+806 It opened...
+807 That's a pretty elaborate trick.
+808 They say Mr. Miyagaki was fond of this kind of game.
+809 Do you think there are all sorts of tricks inside, too?
+810 Probably. Seiji Nakamura had a taste for these "mechanical tricks" as well...
+811 By the way... does this Miyagaki still live here?
+812 Well... no.
+813 He died last spring. Here in this Labyrinth House, by his own...
+814 By his own... what? You don't mean he killed himself?
+815 That's what they say.
+816 Why would he do that?
+817 They say he went mad, and that was how it ended.
+818 He went mad... and killed himself?
+819 ...I see, suicide. So he killed himself.
+820 Is something wrong, Souichi?
+821 Suicide, suicide, suicide...
+822 ...Unngh.
+823 Are you all right?
+824 ...It's nothing. I just felt a little dizzy.
+825 Suicide. I see, it was suicide...
+826 Let's go in. We have to find out what's going on in the mansion, anyway.
+827 It's a statue of the Minotaur.
+828 That's from Greek myth, isn't it?
+829 The monster that lived in the labyrinth of Minos on Crete, half man, half bull.
+830 I don't think there was anything like this here three years ago...

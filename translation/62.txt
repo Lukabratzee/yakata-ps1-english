@@ -1,0 +1,12 @@
+1 From where?<15>From the beginning/Before minor boss 1/Before minor boss 2/Before minor boss 3/Before minor boss 4/Before joining up/After joining up/Escape from the Last Mansion
+2 You beat the Aesthete (Mark II)!
+3 You beat Downfall (Mark II)!
+4 You beat Aeon (Mark II)!
+5 You beat Ruin (Mark II)!
+6 <0c01>! So you're all safe, too.
+7 As far as I can see, there's only one way out.
+8 Then this is the grand finale at last.
+9 I'm getting nervous. But... this is the last one, isn't it?
+10 I'll do my best.
+11 ...Chiori...
+12 Hey, hey, we've come this far. All that's left is to go on.

@@ -1,0 +1,10 @@
+1 He said it was in the desk drawer, but...
+2 You got Floppy 5!
+3 There's nothing in here.
+4 Maybe it isn't here after all. But...
+5 There's nothing in the drawer...
+6 The drawer is empty.
+7 ...Oh? What's this slit?
+8 ...It opened. It has a false bottom.
+9 We did it. This has to be the engine key for that boat.
+10 You got the Boat Key!

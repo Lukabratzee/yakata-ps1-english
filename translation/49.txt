@@ -1,0 +1,360 @@
+1 Test the wardrobe events?<15>Yes/No
+2 Shall we split up and have a quick look round the mansion?
+3 Maya, you come with me.
+4 We'll have a look around the basement.
+5 Welcome back. Where have you been?
+6 That is a very long way to go...
+7 Neither Master Mizuki nor Miss Miruko has been seen, I am afraid.
+8 Your meal should be ready before long.
+9 Have you finished your meal?
+10 Indeed? Now Master Souichi has disappeared, you say?
+11 Dear, dear. Whatever can be the matter?
+12 Is something wrong? You look pale.
+13 No, I'm all right. It's nothing.
+14 <0c01>, aren't we going to search the mansion?
+15 Weren't we going to Chiori's room?
+16 Let's get something to eat in the dining room.
+17 <0c01>, I don't think just the two of us should go outside.
+18 Let's look for the key. I'll help too.
+19 Oh, are you going out again? Where to?
+20 Oh, just for a little walk...
+21 Aren't you eating, Maya?
+22 I'm a doll, so I don't eat.
+23 No, of course not.
+24 Now then, what shall we do?
+25 Neither Mizuki nor Miruko has come back.
+26 As I said before, I think that their disappearance is something to do with the Nightmare as well. So...
+27 So all we can do is go on to the next mansion?
+28 That's about it.
+29 Then the problem is the key to that door in the Decagon House.
+30 So we'll have to search the whole mansion again. I'm getting rather sick of it.
+31 True enough. But we can't very well not do it. Though I must say I'm tired tonight...
+32 Souichi is tired. You'd better rest.
+33 That's right. After all you went through in the Doll House...
+34 it's only natural that you're tired.
+35 Have a good rest tonight. All right, Souichi?
+36 Yes, I'll do that.
+37 The Doll House? Kyoto? Oh, you're joking yet again.
+38 My, what a cute doll...
+39 I'm Maya. Pleased to meet you.
+40 So you have a new friend.
+41 Whaat? Yet another one has disappeared?
+42 Hmm. Whatever can have happened?
+43 <0c01>, there's a favour I'd like to ask you.
+44 What is it? You sound so serious.
+45 Won't you look after Maya tonight?
+46 Pardon?
+47 I'd like you to keep Maya in your room when you go to bed tonight.
+48 Well, I don't mind, but why...?
+49 Thanks, then.
+50 Hey, Souichi!
+51 ...Honestly, he just does as he pleases.
+52 Do you think Mizuki and Miruko are all right?
+53 I can't help worrying about them...
+54 Isn't that nice, <0c01>? You get to spend a whole night with such a cute doll.
+55 But you mustn't get any funny ideas.
+56 D-don't talk nonsense.
+57 That room... I felt something. What was it, I wonder?
+58 Maya?
+59 Oh... That's right. So I'm in your hands tonight, <0c01>.
+60 Good night, then.
+61 I have to talk with the others about what to do next.
+62 I'd better talk to Maya first.
+63 Your meal is ready.
+64 Ah, welcome back. Please wait just a little longer for dinner.
+65 Please wait just a little longer for dinner.
+66 Come, come, into the dining room. Do eat heartily again tonight.
+67 How was it? Your dinner?
+68 Ah, good morning. Please wait just a little longer for breakfast.
+69 What? Yet another one is missing?
+70 Dear, dear, what a pity. One perfectly good breakfast will go to waste.
+71 Is there something you want?
+72 No, it's nothing.
+73 Oh, and who's the new one there?
+74 I'm no good with dolls...
+75 Isn't Maya cute?
+76 Please go through to the dining room. I'll bring your meal.
+77 It's locked. I suppose she's asleep already.
+78 Maybe he swam home.
+79 What d'you want?
+80 That's odd. Did this tune always sound so creepy?
+81 It's looking more and more likely that the servants of this mansion did it.
+82 That there's a secret passage, where its door is, that the melody of the music box is the key...
+83 Nobody from outside could possibly know that. Only the ones who've lived in this mansion for a long time...
+84 If we confronted them, we might find out where everyone is...
+85 We're going to the next mansion. Souichi said so.
+86 I know, Maya.
+87 Let's not say anything to the people of the house yet. I think we'd better not provoke them.
+88 You may be right.
+89 We've got the key, so let's go to the Decagon House. And open the Path to the next mansion... to the Clock House.
+90 Where are we?
+91 This is... Oh, it's the storeroom of the Blue Mansion. So this is where it leads.
+92 The Doll House?
+93 The Dull House...? Is it very boring there?
+94 Oh, <0c01>. We didn't find anything.
+95 Anything out of the ordinary?
+96 No, not really...
+97 Hmph. Then, let me see, we'd better search that place once more.
+98 What place?
+99 Chiori Nakamura's bedroom, of course.
+100 There has to be some secret in that room. Otherwise there's no explaining the locked room and the vanished body.
+101 Let's go.
+102 Is somebody missing again?
+103 Don't you think you might be cursed?
+104 Where are you going in such a hurry?
+105 I'm worried about Yurie, too.
+106 Maybe I should go to her room first.
+107 So we have to look for the key to that room in the Decagon House.
+108 Is it somewhere in this mansion?
+109 I think so. But we must have searched every one of the rooms by now...
+110 All right, Maya.
+111 With Maya's power, we might even be able to find hidden doors.
+112 A hidden door... Is there one somewhere, I wonder?
+113 It's <0c01>...
+114 No, it's nothing... Good night, then.
+115 It's <0c01>.
+116 Oh... Thank goodness you're all right.
+117 Nothing strange happened last night?
+118 No... Why do you ask?
+119 I was just a little worried.
+120 Anyway, I'd like you to come with me. I'm going to see Souichi in his room.
+121 Has something happened to Souichi?
+122 I don't know yet, but... Just come with me, please.
+123 It's locked. I suppose Souichi's asleep already.
+124 I'd better fetch Yurie as well.
+125 Where are you going? I'm worried about Souichi.
+126 Souichi? Souichi!
+127 The door isn't locked...
+128 So it's outside after all. We'll just have to go all over the island and look for him.
+129 Souichi!
+130 ...He isn't here.
+131 Souichi's not here?
+132 Oh, no...
+133 It's exactly the same as it was with Mizuki and Miruko.
+134 Do you feel anything, Maya?
+135 ...I don't know.
+136 Souichi... I have a feeling that he's somewhere near, but...
+137 Oh, to think that even Souichi has disappeared...
+138 It seems to be the same situation as with Mizuki and Miruko. The only difference is that the door wasn't locked...
+139 What are we to do?
+140 ...We look for the key to the Decagon House, and go to the next mansion...
+141 Aren't we going to look for Souichi?
+142 No, before that, we should go to the next mansion and recover the Nightmare Tablet...
+143 And just leave Souichi? And Mizuki, and Miruko...?
+144 You see, Yurie, that's what Souichi told us to do.
+145 If the worst should happen and he disappears, there's no need to look for him. Go to the next mansion instead, and quickly... he said.
+146 Then... Souichi foresaw that he'd be the next one to disappear?
+147 He said there was a danger of it.
+148 And he said that they wouldn't get him so easily...
+149 ...But they did.
+150 Why? First Mizuki, then Miruko, and now Souichi, why is everyone...?
+151 Souichi said that all the servants of this mansion might be in it together.
+152 All of them? That can't be...
+153 And that they were probably the ones who killed Chiori, too. That they're all agents of the Nightmare...
+154 I don't know if it's true. There's no proof...
+155 ...Anyway, Souichi said that we should go to the next mansion.
+156 Recover the Nightmare Tablet, and prevent the completion of the Last Mansion. Then surely...
+157 Surely? Everyone will come back?
+158 I can't promise it...
+159 But I do think that's what we have to do. That there's no other way...
+160 We're going to do what Souichi said.
+161 We'll look for the key, and go to the next mansion. All right?
+162 ...You're right, Maya.
+163 Where in the world has Souichi gone...?
+164 Ahh, I'm exhausted. Shall I go to bed now?<15>Go to sleep now/Look back on the day
+165 Phew... I really am exhausted. Aren't you, Maya?
+166 I'm a doll, so I never get tired.
+167 Hmm. Is that how it works?
+168 But I do sleep. I'm going to sleep now.
+169 Good night, Maya.
+170 Good night.
+171 Shall I go to bed too?<15>Go to sleep now/Look back on the day
+172 The next morning, it was Miruko who had disappeared. We searched everywhere, but we didn't find her...
+173 Souichi's fifth personality appeared... The magician, Tenku Shinoda...
+174 In the end, just the three of us flew to the next mansion, the Doll House.
+175 The Doll House was the house where Souichi had spent his childhood.
+176 With Maya, the doll that Souichi had made, joining us, we entered the Nightmare Worlds of the Doll House...
+177 ...And there Souichi's past came to light.
+178 The battle with his last personality, <Ruin>...
+179 We beat <Ruin>, and Souichi became one.
+180 We got the third Nightmare Tablet, and then came back to this island once again...
+181 ...There's still a mountain of things I don't understand.
+182 Where have Mizuki and Miruko gone? Who carried the body out of that locked room, and how?
+183 And I... My memory... ............ ............
+184 ............ ............
+185 ...Who is it?
+186 It's me. Souichi.
+187 What's the matter? In the middle of the night...
+188 Were you asleep already? Sorry.
+189 What's the matter?
+190 There's something I'd like to talk to you about.
+191 I see.
+192 Maya's fast asleep.
+193 Um... Souichi, what did you want to talk about?
+194 I thought I'd give you this.
+195 What's this...? Somehow it looks a bit like me...
+196 It does. I made this doll in your likeness. Inside it there's a hair that I pinched from your head.
+197 Y-you don't mean to put a curse on me and kill me, Souichi...?
+198 Are you an idiot? Why would I want to do a thing like that?
+199 Well, no, I suppose not...
+200 But then what is this doll for?
+201 It's a stand-in doll.
+202 Huh? What's that?
+203 A doll that takes a person's place when that person's in danger.
+204 Wow. Did you make it, Souichi?
+205 Yes. It took me longer than I thought, but I finally finished one, just the one.
+206 Well, think of it as a charm, and keep it with you.
+207 You got the Stand-In Doll!
+208 But... why are you giving me something like this, all of a sudden?
+209 I have my reasons. To tell the truth, maybe I'm the first one who needs it...
+210 ...Well, I'll manage somehow without a doll.
+211 What do you mean by that?
+212 Listen. Think back carefully over what's happened so far.
+213 Mizuki disappeared after we came back from the Mill House.
+214 Miruko disappeared after we came back from the Labyrinth House...
+215 Each of them was the "one with ties" to that mansion.
+216 I don't know if that's the reason, but in the Mill House it was Mizuki, and in the Labyrinth House Miruko, who'd grown far more than the rest of us.
+217 Then who's next?
+218 We've beaten the Nightmare of the Doll House and come back here. If somebody else is going to disappear now...
+219 it'll be me.
+220 B-but...
+221 Hey, hey, don't look so tragic.
+222 I'll be all right. I know that I'm the one who's in danger this time. That's the difference between me and those two.
+223 But... then their disappearance does have to do with the Nightmare?
+224 Probably. And at the same time, I suspect the servants of this mansion.
+225 You mean Arima and Beppu?
+226 Yes. Those two, and the butler and the maids as well...
+227 All of them?
+228 It's nothing new, but whichever way you look at it, there's something wrong with them.
+229 Their mistress has been killed, they're locked up on this island... And in spite of it all, they're far too calm.
+230 Well, that's certainly true.
+231 I'm wondering whether it wasn't they who killed Chiori, too, all of them together.
+232 Whaat? That can't... But why?
+233 I can't say for certain, but suppose... that they're all agents of the Nightmare?
+234 It wouldn't be strange if they went after Chiori, who was trying to prevent the completion of the Last Mansion.
+235 And why Mizuki and Miruko?
+236 Those two had grown so much that it would be dangerous to leave them be. That's what they decided, and...
+237 Then you don't mean they've been...
+238 I can't say. I'd like to think that they've been abducted, and are being held somewhere on this island.
+239 Mind you, there's no proof at all that that lot are behind everything. It's no more than a guess. And so...
+240 for now, I think there's nothing for it but to wait. For them to try something on me tonight. And then...
+241 You mustn't, Souichi. It's dangerous.
+242 Don't worry. I'm not like Mizuki or Miruko. I have the abilities of five people in one... you know.
+243 But there's always an "if". If I should disappear...
+244 then, going by the order, you'll probably be the next one they're after.
+245 So I'm giving you this doll, just to be on the safe side.
+246 Listen.
+247 If... if the worst should happen and I disappear, there's no need to look for me.
+248 What?
+249 Even if you did, you wouldn't find me so easily. We've seen that from the others. It'd be a waste of time.
+250 So don't look for me, look for the key to the Decagon House first. And open the Path to the next mansion.
+251 There's one more Nightmare Tablet. Recover it, and prevent the completion of the Last Mansion. Then surely...
+252 Do you understand? If you've got time to look for me, look for the key. And fly to the Clock House.
+253 All right?
+254 ...I understand. But...
+255 I'll be all right. It's only if the worst should happen. They won't get me so easily.
+256 Well then, I'd better get back to my room. They'll be disappointed if they come and I'm not there.
+257 Um, I'll come with you...
+258 It's enough for one of us to walk on thin ice. That's why I left Maya with you, too. I'm counting on you.
+259 See you, then. Let's meet again in the morning.
+260 ...Maya. The man who made you... is a strong man.
+261 I'm sure he'll be all right. I'm sure of it...
+262 ...It's morning.
+263 Good morning, <0c01>. Did you sleep well?
+264 Yes, more or less.
+265 Souichi was here last night, wasn't he?
+266 Huh? O-oh... You noticed?
+267 I'm worried about Souichi.
+268 Let's go and see. Hurry, <0c01>.
+269 I think we'd better search this room together with Souichi.
+270 The body's still gone.
+271 If it had come back now, that would only have made things more complicated.
+272 Anyway, let's search the whole room once more.
+273 Listen, <0c01>.
+274 What is it?
+275 I'd like to have another look at this room.
+276 I felt something yesterday. So...
+277 All right. There's no doubt that you have a mysterious power, Maya.
+278 We didn't find anything. Are we looking in the wrong way, or is it hidden so very cleverly...?
+279 It can't be helped. It must be time to eat. Let's get some food inside us for now.
+280 How is it, Maya?
+281 Wait just a little longer.
+282 <0c01>, let's search the room a little more.
+283 I can't leave Maya behind.
+284 <0c01>, Yurie, please come over here.
+285 ...Oh?
+286 What's the matter, Maya?
+287 ...I can feel something. Just now, something...
+288 ...Oh, now there's nothing... Maybe I only imagined it.
+289 Hmm...
+290 There doesn't seem to be anything odd about it. But then, what did Maya feel just now...?
+291 There is something fishy here. In here, there's something...
+292 In this wardrobe? Can you see something?
+293 ...It's a sound.
+294 A sound?
+295 ...I can hear a sound. ...A sound... of something... ...Music... A melody...
+296 What kind of music do you hear?
+297 It goes like this...
+298 Oh, this melody...
+299 I have a feeling I've heard it somewhere before...
+300 Do you know it, Yurie?
+301 No. It's the first time I've heard this melody...
+302 Maya, what on earth is...
+303 What was that sound just now?
+304 It came from inside the wardrobe.
+305 ...It closed again.
+306 Maya, that melody just now, once more, please...
+307 Ah, I thought so.
+308 So that melody is the key that opens the door.
+309 So there really was a secret passage. Which means...
+310 Oh, it's closing again.
+311 It's made so that it closes by itself after a while.
+312 Even when you look at it like this, you'd never know that there's a way out here.
+313 It's made very cleverly.
+314 That solves the mystery of the locked-room murder.
+315 The killer escaped from here through that passage.
+316 And the body that vanished?
+317 Yes. They came in through there, and secretly carried the body out.
+318 Let's go in.
+319 Into that hole just now. Let's go in.
+320 You're right. We have to find out where it leads.
+321 We have to find out where the passage in the wardrobe leads.
+322 Then, Maya, will you sing it once more?
+323 All right.
+324 Right, let's go down.
+325 If I use that music box...
+326 Oh? What's this switch?
+327 I see. So from this side, you can open it with this switch.
+328 Don't we have to find out where it leads?
+329 What's this? It looks like a solid sort of box...
+330 ...It's stained. Is this... blood?
+331 Which means... this box was the weapon used in the murder.
+332 So the killer did escape through here.
+333 And threw the weapon away on the way...
+334 That box, couldn't it be a music box?
+335 A music box? ...Oh, you're right.
+336 It seems to have run down. Let's wind it up.
+337 That was...
+338 The same tune that Maya sang just now...
+339 This is the music I heard.
+340 I see. Now it all fits.
+341 This music box was originally in that bedroom. First, it was used as the weapon in the murder.
+342 After the crime, the killer played this music box, opened the door of the passage, and came down here...
+343 ...Oh...
+344 What's the matter?
+345 ...Oh, no, it's...
+346 It's nothing.
+347 The key that was lying there... It was probably in this music box.
+348 Look, there's a little drawer in the side of the box, isn't there? It must have been in there...
+349 And when the killer threw the music box away here, the key fell out.
+350 I think we should take this music box along. We can use it when we want to open the door of this passage from inside the room.
+351 You got the Music Box!
+352 It looks like a key to the Decagon House.
+353 Yes. It has the same emblem as that door... There's no doubt that it's this key.
+354 You got Decagon Key 4!
+355 But why is the key lying in a place like this?
+356 Maybe this key was in this music box.
+357 Look, there was a little drawer in the side of the box, wasn't there? It must have been in there...
+358 There's a switch.
+359 ...Huh? Something like a shutter has come down, and it won't open.
+360 We can't get up there unless we press the switch.

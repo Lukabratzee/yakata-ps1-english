@@ -1,0 +1,150 @@
+# Text of the program (part 0) and of its packed parts (4-11): address, English. Codes in <..>; {n} = go on at column n (4 pixels each); / = new line.
+= 0
+80018000 Wrong disc.
+80018018 Please change to disc 1.
+8001803c Please change to disc 2.
+80018060 Please change to disc 3.
+80018084 Checking the disc...
+80018194 Left/Right: long hand<0d>Up/Down: short hand<0d>Confirm: done
+8001830c -/A/C
+80018318 Field/Fight
+80018324 {3}Item{33}Diff.{45}<03>ＤＭＧ<01> <03>ＡＭＲ
+80018354 {3}Item{33}Price{42}<03>ＤＭＧ　<03>ＡＭＲ
+80018384 {3}Item{33}Price{42}Equips
+8001840c Magic{28}<02>ＮＰ{34}Area
+8001842c Item{27}No
+8001846c {3}Equipped{33}Can be equipped
+80018494 -/A/At/Df/C
+800184a4 O/A/Df/C
+800184b4 O/A/At
+800184c0 Magic{26}NP{37}Type{46}Area
+800184e8 {3}Item{33}Price{42}<03>ＤＭＧ　<03>ＡＭＲ
+80018518 Item{24}Def.{36}No{42}Part{51}Type
+80018540 Item{24}Attack{36}No{51}Type
+80018568 Item{36}No
+80018584 Buy/Sell/Trade
+80018594 Items/Arms/Gear/Key
+800185ac Set everything back to default?/Is that OK?
+800185e0 Whose magic will you use?
+800185fc Is this party all right?
+80018620 Trade it in?
+80018634 Discard how many?
+80018648 Equip it now?
+80018684 Yes/No
+800186b4 Discarding %s.
+800186c4 There are no items to use.
+800186f8 <01> %s{19}＋<03>%3d
+80018708 <01> Level up
+80018718 <01> %s{13}－<05>%5d
+80018728 <01> %s{13}＋<05>%5d
+80018754 To trade
+80018760 There are no items.
+80018778 No.{9}<02>%2d<01> <01>／<01> <02>%2d/Total{9}<06>%6d<02>ｆｎ
+800187a0 %s{26}Sell{37}<05>%5d/%s{26}Buy{37}<05>%5d/{26}Diff.{34}%s{37}<05>%5d
+8001889c EXP gained
+800188a8 Total EXP
+800188b4 To next level
+800188cc Level up!
+800188dc Learned %s
+800188e8 Items found
+800188f8 %s{24}×<02>%2d
+80018934 Miruko's Notes
+80018980 There is no magic to use.
+8001899c Taking it off.
+80018854 Level
+80018fcc Level<01> 
+80018444 abc ABC{15}Next{22}Back{29}End
+80018a18 Window colour
+80018a2c Volume
+80018a38 Solid/Clear
+80018a48 Stereo/Mono
+80018a6c <06>ＳＥＬＥＣＴ: default
+80018a8c %s{10}<02>%2d<02>  <03>%3d<01> <03>%3d<01> <04>　ＬＶ：<04>ＤＭＧ：<04>ＡＭＲ：
+80018adc Nothing comes of it.
+80018b5c %s{34}<03>%3d
+80018b6c %s{24}<04>%4d<04>%4d<01> 　　<01> 　%s
+80018b88 %s{24}<04>%4d<04>%4d　　　<02>  %s
+80018ba4 %s{27}<02>%2d
+80018bb0 %s{26}<03>%3d　<02>  %s　　%s
+80018bcc %s{26}<03>%3d<02>  %s
+80018be0 {3}%s{29}<05>%5d　<03>ーーー　<03>ーーー
+80018c00 {3}%s{29}<05>%5d　<03>%3d　<03>%3d
+80018c1c {3}%s{29}<05>%5d　%s
+80018c34 {3}%s{29}%s<05>%5d　<03>ーーー<01> <03>ーーー
+80018c58 {3}%s{29}%s<05>%5d　<03>%3d<01> <03>%3d
+80018c74 %s{24}×<02>%2d
+80018c80 {9}- Remove -
+80018c94 {11}%s
+80018fd8 Total EXP<01> 
+80018fe4 To next level 
+80019050 %s learned %s<0d>
+80019060 You got %s
+8008a68c O/A
+8008a6f4 Bin
+8008a70c To buy
+8008a714 To sell
+8008a774 None
+8008a7b0 Done
+8008a7d8 Voice
+8006e86c Fir
+8006e870 Wnd
+8006e874 Lgt
+8006e878 Ear
+8006e87c Wat
+8006cf84 Captain
+8006e1dc EXP
+8006e1e8 Money
+8006e1f4 EXP
+8006e3f8 <06>ＳＥＬＥＣＴ: equipment
+8006e42c {8}Not usable
+8006e918 N. Crystal a
+8006e92a N. Crystal b
+8006e93c N. Crystal c
+8006e94e N. Crystal d
+8006e960 N. Crystal e
+8006e972 N. Crystal f
+8006e984 N. Crystal g
+= 5
+80095a1c Saving failed.
+80095a34 The data is damaged.
+80095a4c The Memory Card could not be formatted.
+80095a74 Please insert the Memory Card again.
+80095ac4 Checking...
+80095ad0 Loading...
+80095adc Saving...
+80095ae8 Formatting
+80095af4 Overwrite it?
+80095b08 There are not enough free blocks to save.
+80095b34 The Memory Card is not formatted./Format it now?
+80095b70 The Memory Card is damaged.
+80095ca4 There is no Memory Card in slot 1./Please insert a Memory Card.
+8009c7ec Yes/No
+8009c7fc Never take out the Memory Card now.
+8009c83c SC<11><01>ＹＡＫＡＴＡ　１　Ｔｓｕｎｏｊｉｍａ　　：　　：　　　（　　）
+8009ca3c SC<11><01>ＹＡＫＡＴＡ　２　Ｔｈｅ　Ｍｉｌｌ　　　：　　：　　　（　　）
+8009cc3c SC<11><01>ＹＡＫＡＴＡ　３　Ｒｅｔｕｒｎ　　　　　：　　：　　　（　　）
+8009ce3c SC<11><01>ＹＡＫＡＴＡ　４　Ｌａｂｙｒｉｎｔｈ　　：　　：　　　（　　）
+8009d03c SC<11><01>ＹＡＫＡＴＡ　５　Ｓｕｓｐｉｃｉｏｎ　　：　　：　　　（　　）
+8009d23c SC<11><01>ＹＡＫＡＴＡ　６　Ｔｈｅ　Ｄｏｌｌｓ　　：　　：　　　（　　）
+8009d43c SC<11><01>ＹＡＫＡＴＡ　７　Ｓｅｃｒｅｔｓ　　　　：　　：　　　（　　）
+8009d63c SC<11><01>ＹＡＫＡＴＡ　８　Ｔｈｅ　Ｃｌｏｃｋ　　：　　：　　　（　　）
+8009d83c SC<11><01>ＹＡＫＡＴＡ　９　Ｔｈｅ　Ｌａｓｔ　　　：　　：　　　（　　）
+8009da3c SC<11><01>ＹＡＫＡＴＡ　Ｔｒｅａｓｕｒｅｓ　　　　：　　：　　　（　　）
+= 7
+80097acc Start battle
+80097af0 Flag dump
+80097b04 All at LV 46
+80097b18 Play film
+80097b38 Play EV film
+80097b4c View EV picture
+80097b60 View CMV
+80097b88 Play SEQ
+80097a80 <1601>It's empty.
+= 8
+80095b88 Ambushed!
+80095b98 First strike!
+80095bc4 Revive
+80095c24 Not yet
+80095c30 Retreat successful
+80095c44 Retreat failed
+80095c58 Cannot retreat

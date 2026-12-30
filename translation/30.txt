@@ -1,0 +1,86 @@
+1 Here we are.
+2 Yes. If what Miss Yurie said is true, this is the last Nightmare World.
+3 I do hope it's the last.
+4 There, there. Just leave it to me.
+5 I'm counting on you.
+6 I am the apothecary.
+7 It seems there is nothing more I can make for you.
+8 If you bring me ingredients, I shall make you medicines.
+9 Oh, what a pity. You do not seem to have anything with you.
+10 If you had something of value, I could have been of service.
+11 Something of value?
+12 Yes. Parts of animals' bodies, snakes and the like make good ingredients.
+13 Oh, you have a glass eye. With that, I believe I can be of service.
+14 You gave the Glass Eye to the apothecary.
+15 This is what came of it. Please take it.
+16 You got an Orb of Light!
+17 Right, with this we should be able to drive off evil things.
+18 Oh, you have a viper. With that, I believe I can be of service.
+19 You gave the Viper to the apothecary.
+20 You got a Tonic!
+21 There's a dog.
+22 He's a bit more fit to be seen now, ain't he?
+23 That's a funny sort of dog. It has a glass eye, and its hair's grown all over the place.
+24 It certainly is a rather sorry sight. Shall we do something about it?
+25 What a bother... Can't we just leave it?
+26 We can't. Don't you feel sorry for it?
+27 ...Oh, all right.
+28 We have a razor, don't we?
+29 Right, let's use that.
+30 Right, let's look for something to cut its hair with.
+31 We'll give you a trim, so wait just a little longer.
+32 Well then, let's get him cleaned up.
+33 You trimmed the dog's hair with the Razor!
+34 There we are. Doesn't that feel better?
+35 The Andalusian Dog dropped its glass eye!
+36 Oh. Is this its way of saying thank you?
+37 Then let's accept it.
+38 You got the Glass Eye!
+39 I want a French doll. Do you have one, mister?
+40 I'm sorry, but we don't have one.
+41 I think there's one somewhere. I'd be so happy if you went and found it for me.
+42 Here you are.
+43 You gave the French Doll to the girl.
+44 Thank you, mister. Oh, I'll give you this to say thanks.
+45 You received an Old Hand Mirror!
+46 There's a viper.
+47 I'd like to catch it... but it's too dangerous with bare hands.
+48 Right, I put on the leather gloves, and...
+49 You caught the Viper!
+50 You got the Razor!
+51 You got a Super Skateboard!
+52 Hello. Did you meet the apothecary yet? He's over in the west.
+53 He can make all sorts of things. Isn't that amazing?
+54 There's a picture of a woman with blood on her lips.
+55 Urgh! Wh-what's this...? It's no good. The moment I saw that picture, my body went all funny...
+56 Y-you too, Mizuki? All of a sudden my legs won't move...
+57 <0c01>, we'd better get away from here right now.
+58 Y-yes!
+59 Phew, that's better at last.
+60 It looks as if we can't go any further unless we do something about that picture.
+61 Couldn't we use the Orb of Light?
+62 I mustn't get too close to the portrait...
+63 <0c01>, use the Orb of Light.
+64 You used the Orb of Light!
+65 Right, the portrait's vanished. Now we should be able to get through the door.
+66 <0c01>, we don't have anything to use on it yet. Get back.
+67 This picture... It looks just like me.
+68 Urgh! Wh-what's this...? It's no good. The moment I saw that picture, my body went all funny again...
+69 Me too. It's as if all my strength were being sucked out of me...
+70 <0c01>, get away from here right now.
+71 You're right. It felt as if the life were being sucked out of my whole body.
+72 We can't go any further unless we do something about that picture.
+73 Wouldn't the medicine we had the apothecary make come in handy?
+74 You drank the Tonic!
+75 Good luck, <0c01>.
+76 Don't. If you get that close, it'll suck the strength out of you again.
+77 You got the Leather Gloves!
+78 Owww! The portrait shot an arrow at me.
+79 Mizuki, are you all right!? You're bleeding.
+80 Aah, that was nasty. There's no gettin' through here the ordinary way.
+81 It's no good, the portrait shoots arrows at us. There's no gettin' through here the ordinary way.
+82 Let's look for something we can use as a shield.
+83 Did it! With the hand mirror I bounced every one of them arrows back.
+84 You got the French Doll!
+85 You beat the Tremendous Scream!
+86 You got Gear 4!

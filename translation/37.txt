@@ -1,0 +1,78 @@
+1 ^<Ground Floor>
+2 Direct elevator to the <Emperor's Room>
+3 Did you get the Bronze Lamp? They say that if you have it, you can see things that can't be seen.
+4 Direct elevator to the <Coffin Room>
+5 You got the Pimpernel Pendant!
+6 You got a Small Key!
+7 Direct elevator to the <Lamp Room>
+8 Ah! The room is...!!
+9 It's moving down! <0c01>, what did you do!?
+10 I-I only touched it a little...
+11 It's all right, don't worry.
+12 The whole room is probably an elevator.
+13 The third one...
+14 Please be careful. The power of the Nightmare is getting stronger and stronger.
+15 ...It stopped?
+16 Yes. It seems it was just as Souichi said.
+17 ^<Basement 1>
+18 ^<Emperor's Room>
+19 There's a snuffbox.
+20 There's a slip of paper inside.
+21 Let me see... "Knock three, one, two, and open the coffin."
+22 You don't need to look at the slip of paper, I've made a proper note of it.
+23 You used the Small Key!
+24 There's a slip of paper inside.
+25 Miruko made a note of what was on the slip of paper!
+26 Hold on. Let's search the room.
+27 ^<Lamp Room>
+28 You got the Bronze Lamp!
+29 ^<Coffin Room>
+30 This coffin doesn't seem to open.
+31 There's a coffin.
+32 It won't open. But what is it doing here?
+33 There's a coffin marked "The First Coffin".
+34 Knock on the lid?<15>Yes/No
+35 The coffin is empty.
+36 There's a coffin marked "The Second Coffin".
+37 The coffin opened!
+38 You got the Little Guillotine!
+39 There's a coffin marked "The Third Coffin".
+40 Nothing happens.
+41 Maybe there's an order to knock in?
+42 So it's no good unless we knock in the right order.
+43 Let's try it again.
+44 You got the Judas Key!
+45 There's something scribbled on the wall.
+46 "People vanish into the wall. If only you could see it properly..."
+47 What does it mean, I wonder?
+48 So the wall was a hidden door.
+49 The Bronze Lamp lit up!
+50 To think that the lamp lights up all by itself...
+51 Ah! The wall is a hidden door!
+52 You're right. Without the Bronze Lamp, we'd have missed it.
+53 ^<Hotel To Wake the Dead: Lobby>
+54 It has Souichi's signature in it.
+55 It's such a scrawl that you can hardly make it out.
+56 There's a guest book on the counter.
+57 "Please sign here." Right...
+58 ...Hm? That's strange. I can't write in it with an ordinary pen.
+59 Let me try.
+60 ...You're right. What sort of pen do we need to write in it?
+61 You signed with the Peacock Quill!
+62 Oh. When I signed it, that door there seems to have unlocked.
+63 Oh!
+64 Look, there's a window here. Couldn't we get in through this?
+65 ^<Christ Window>
+66 ^<Judas Window>
+67 You used the Judas Key!
+68 ^<Archangel Window>
+69 You beat Captain Cut-Throat!
+70 It's a star-shaped item. There are three this time too.
+71 It's a star-shaped item. There are three this time too. The size is different for each colour.
+72 You got one red star, one blue star and one white star!
+73 There's a peacock feather lying here.
+74 A peacock feather... If we cut the tip, it would make a nice quill pen.
+75 I've got it. The guest book in that hotel just now, couldn't we sign it with a quill pen?
+76 We don't have anything that would cut it nicely.
+77 You cut the peacock feather with the Little Guillotine.
+78 You got the Peacock Quill!

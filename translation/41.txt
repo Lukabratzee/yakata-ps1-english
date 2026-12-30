@@ -1,0 +1,511 @@
+1 Start from where?<15>Back at Blue Mansion/Gather in dining room/Talk to Kinugawa/Search outside/Back after moving boat/Dinner (A)/To Chiori's room/Tea time (A)/Own room/Breakfast (A)/Go upstairs/After Kinugawa/Searched Miruko's room/Big cloth/Tenku appears (A)/Miruko's room
+2 Shall we split up and look for Mizuki once more?
+3 I'll try the ground floor.
+4 Me too. I'll have a look around the servants' rooms.
+5 I'll search Mizuki's room once more.
+6 Right. Then let's meet in the dining room later.
+7 Welcome back. Dinner should be ready before long.
+8 Please go through to the dining room.
+9 Ah, welcome back. Where have you been?
+10 The Labyrinth House, you say? Surely not...
+11 Master Mizuki? No, I have not seen him.
+12 I've got a favour to ask you.
+13 As you know, Mizuki hasn't been seen all this time.
+14 It struck me that he might have collapsed in one of the locked rooms.
+15 I want to search every room. Could you lend me the master key?
+16 Well, sir. But...
+17 Surely Master Mizuki could not have got into a locked room in the first place?
+18 Would it not be a waste of time to search them?
+19 If we can make sure that he isn't there, that's enough.
+20 It just bothers us that there are still rooms in this mansion that we haven't searched...
+21 I see. In that case...
+22 However, I should like to go round with you, if I may.
+23 You mean you don't entirely trust us?
+24 No, that is not what I...
+25 Well, it's only natural. There's been a murder, and nobody knows who did it. That's how things stand.
+26 I am much obliged for your understanding. ...Then please come this way.
+27 You are going to search outside?
+28 Please be careful.
+29 Have you finished your meal?
+30 I wish you a good night's rest.
+31 Good morning, Master <0c01>. I trust you slept well?
+32 Your breakfast will be ready at once.
+33 Have you finished your meal already?
+34 Miss Miruko? Let me see... I have not seen her this morning.
+35 The Doll House in Kyoto?
+36 If I remember correctly, that too is a building designed by the late Mr. Seiji.
+37 Dolls? ...Not interested.
+38 Wait, wait. There ought to be some rooms we haven't searched yet.
+39 Going to move the boat.<15>Talked to Arima in ch. 3, saw boat/Talked only/Neither/Say it was moved
+40 <1704><TEST>/Moved the boat and came back.<1707>
+41 <1704><TEST>/Opened the door to the Doll House.<1707>
+42 This is the last of the rooms.
+43 Mr. Kinugawa unlocked the door.
+44 No, first we have to search the mansion.
+45 Hey, hey, dinner's ready, so let's eat.
+46 Wait, <0c01>. Let's go to Chiori's bedroom.
+47 Let's go to the dining room. I'm sure everyone's there.
+48 I'll go to Miruko's room as well.
+49 I have to hurry and take the master key to Souichi and Yurie.
+50 I have to hurry back to Souichi and Yurie.
+51 Aren't we going to search the mansion?
+52 Let's go to the room with the big box.
+53 I'd better not go outside.
+54 One moment, please.
+55 I still have work to do, so I cannot accompany you outside.
+56 <0c01>, I think there are some rooms we haven't searched yet.
+57 If I remember rightly...
+58 there were locked doors next to the drawing room, and over by the servants' rooms.
+59 there was a locked door next to the drawing room.
+60 one of the servants' rooms was locked.
+61 Oh. Come to think of it, I believe the room diagonally across from mine was, too.
+62 There was one among the guest rooms on the south side of the first floor as well.
+63 There's nothing unusual...
+64 He isn't here either...
+65 There was still a room we hadn't checked, wasn't there? Do you remember which?<15>Yes/No
+66 There were locked doors near the front door, and at the servants' rooms, I think.
+67 There was a locked door near the front door, I think.
+68 I have a feeling that there was still one left somewhere... Where was it?
+69 So it's outside after all. We'll just have to go all over the island and look for him.
+70 Are you satisfied now? Then please excuse me.
+71 ^<Cloakroom>
+72 There's something in the pocket of these clothes.
+73 You got a Mini Passau!
+74 It might come in handy. Let's take it.
+75 Oh, there's a woman's coat. The one who could wear this is...
+76 I'll pass. Such a childish design isn't to my taste.
+77 ...Miruko, I don't think that's really the point.
+78 Then why don't you wear it, Yurie?
+79 Huh...? I-I don't really...
+80 Hm? There's something in the pocket.
+81 It might come in handy. While we're at it, let's at least take this along.
+82 The Labyrinth House? The Tango Peninsula? Oh, you're joking again.
+83 Master Mizuki? Oh, so you still haven't found him.
+84 That's a tasty-looking pork cutlet. Let's see...
+85 ...So we didn't find Mizuki after all.
+86 We've searched and searched, and he isn't here... Where can he have gone?
+87 It's strange.
+88 Knowing him, I have a feeling that he'll just pop up again sooner or later...
+89 Now then, what do we do after this? Go on looking for Mizuki, or look for the key to the next room in the Decagon House...?
+90 There's still one room we haven't searched.
+91 Huh? Where?
+92 The murder scene... Chiori's bedroom.
+93 We haven't looked in there, have we?
+94 The door of that room was sealed with packing tape.
+95 If there's nothing wrong with the tape, it means that nobody's been inside...
+96 It can't do any harm to look.
+97 Right. Then let's go there later.
+98 Well, everyone. Have you finished your meal? How did you like it?
+99 Today I served one of the black pigs we keep in the back garden.
+100 Plenty of feed and a moderate amount of exercise... That's the basis of raising a tasty pig.
+101 Fatten the pig before you eat it, as they say. Yes indeed, how very true.
+102 Then please make yourselves at home.
+103 Hmm. So he might be the one who killed Chiori.
+104 He doesn't really look like it.
+105 He talks about nothing but cooking... But it is delicious, I must say.
+106 Now... then.
+107 There are so many problems to think about, it's quite a bother.
+108 Who killed Chiori Nakamura? How was the locked room made? And...
+109 Now Chiori's body has vanished from that locked room. Who carried the body out, and how?
+110 About the mystery of the locked room, Ranko, you said just now that you had an idea...
+111 Don't you see it yet? What I'm thinking of?<15>No/Yes
+112 Then, let me see, first you should read through that database again. The entry on Seiji Nakamura.
+113 And then think back to what happened in the two mansions we've conquered so far. I'm sure you'll guess it then.
+114 You must have got it by now. There's only one possibility, after all.
+115 And where is the key to the next room in the Decagon House? That's a big problem too.
+116 Oh, that's...
+117 I was hoping it might be in one of the locked rooms, but we didn't find it.
+118 At any rate, one thing is certain. Mizuki was nowhere to be found in the mansion.
+119 If we're going to search outside again, we'd better wait until it gets light tomorrow. What do you think, Miruko?
+120 Well, yes. It's late already, and to be honest, I'd like to rest a little...
+121 Mm. I must admit I'm tired too. How about you, Yurie?
+122 Oh... yes. If there were time to sleep, even just a little...
+123 And <0c01>?
+124 Yes, you're right. I'd like to as well...
+125 Then let's call it a day. We'll get going again tomorrow morning.
+126 Is that all right with everyone?
+127 Good night, then.
+128 I'll have another look at the bedroom before I go to bed.
+129 Good night, <0c01>.
+130 Good night.
+131 Hey, you're up.
+132 Good morning.
+133 By the way, <0c01>, how's your memory doing?
+134 Oh, well...
+135 You haven't remembered anything new?
+136 No, nothing...
+137 I see. Well, don't try to rush it.
+138 Um... Isn't Miruko up yet?
+139 Hm? No. It's unusual for her to oversleep.
+140 After what happened in the Labyrinth House, she did look pretty worn out, but...
+141 Maybe she's disappeared, like Mizuki.
+142 ...Oh, no, I'm only joking, joking.
+143 I hope that's all it is... But we can't rule it out.
+144 I'll go and see how she is.
+145 I'm coming too.
+146 Are you going out?
+147 They say there are strange monsters in the forest. Please be careful.
+148 Oh, you're in such a hurry. What on earth is the matter?
+149 What? The master key? Mr. Kinugawa should have it.
+150 At this hour, I think he'll be in his room.
+151 He lost the master key? Mr. Kinugawa can be surprisingly careless.
+152 He isn't anywhere.
+153 That leaves Miruko and Yurie. Could you go and find them?
+154 That leaves Miruko. Could you go and find her?
+155 That leaves Yurie. Could you go and find her?
+156 Shall we go and look outside?
+157 Yes. But before that...
+158 there are still some rooms in this mansion that we can't get into because they're locked.
+159 Let's search those as well.
+160 You're right. Then let's borrow the master key from Mr. Kinugawa...
+161 He isn't anywhere.
+162 That leaves Souichi and Yurie. Could you go and find them?
+163 That leaves Souichi. Could you go and find him?
+164 That leaves Yurie. Could you go and find her?
+165 I suppose so. But before that...
+166 there are still some rooms in this mansion that we can't get into because they're locked, aren't there?
+167 We have to search those as well.
+168 He isn't anywhere.
+169 That leaves Souichi and Miruko. Could you go and find them?
+170 That leaves Souichi. Could you go and find him?
+171 That leaves Miruko. Could you go and find her?
+172 Yes. But before that...
+173 there are still some rooms in this mansion that we can't get into because they're locked.
+174 I think we'd better search those as well.
+175 Huh? Rika. When did you change?
+176 Just a moment ago.
+177 Why? Nobody's hurt or ill.
+178 It seems that the personalities have begun to change over more often than before.
+179 At this rate... it may only be a matter of time before the fifth one appears.
+180 The fifth? There's yet another personality!?
+181 There is indeed.
+182 Just how many personalities does Souichi have?
+183 One hundred and eight in all.
+184 Whaaat?
+185 I'm only joking.
+186 Oh... Please don't scare me like that.
+187 Now, if you'll excuse me, I shall go and look for Miruko a little longer.
+188 <0c01>, what shall we do?
+189 It's about that stuffed baku in the room upstairs... It bothers me, somehow.
+190 Won't you have some tea after your meal?
+191 I'll have some later.
+192 Well? Did you find him?
+193 No, nowhere...
+194 ...I see. I'll go on looking a little longer.
+195 Ah, welcome back. Are you hungry?
+196 Just between you and me, the servants in this mansion don't care in the least what their food tastes like.
+197 When you're not here, there's no point in my putting my heart into it...
+198 Master Mizuki? No, I haven't seen him.
+199 Oh, going for a walk? Very good. Do come back with a hearty appetite.
+200 Tonight, too, I'll be giving it everything I've got.
+201 Ah, everyone. The meal has just this moment got ready. Come, come, into the dining room.
+202 Were you satisfied with the Blue Mansion's famous black pork?
+203 Thanks for the meal. It was good.
+204 Ah, good morning. Breakfast is ready. Please go through to the dining room.
+205 How was it? Your breakfast?
+206 What about lunch? Shall I make you some? Or...
+207 Pardon? The master key? Please ask Kinugawa.
+208 What? Miss Miruko isn't up yet? You don't mean to say that yesterday's black pork disagreed with her?
+209 Miss Miruko has disappeared? That is a nuisance.
+210 To think that I've lost another of the guests who enjoy my cooking...
+211 The Doll House? Now what sort of house might that be, I wonder.
+212 Good morning. The others are already in the dining room.
+213 May I clear the table in the dining room?
+214 I'm no good with dolls. I mean... aren't they sort of creepy?
+215 The Doll House? I don't know anything about it.
+216 Well? Was she there?
+217 Hmm. Where can she have gone?
+218 Oh, Souichi. You're back to normal!
+219 Um, I mean...
+220 It's nothing. Right, Yurie?
+221 By the way, look at this cloth.
+222 What do you think it's for?
+223 I wonder...
+224 I have a feeling that it has something to do with the big box in the room upstairs.
+225 The room upstairs? A big box?
+226 You know, the room where the big stuffed baku was. The stuffed baku is gone, and there's a big box instead...
+227 And what's more, the box is wrapped round and round with chains.
+228 Maybe the stuffed baku is inside it.
+229 Unnngh...
+230 A stuffed baku in a box. Wrapped round and round with chains...
+231 It bothers me. I just can't get it out of my head.
+232 Let's go to that room, anyway.
+233 Don't know anything.
+234 Hadn't we better search the room, just in case...?
+235 And there was still a room we hadn't checked, wasn't there? Do you remember which?<15>Yes/No
+236 There's a big cloth.
+237 What could it be for...? Oh, now that I think of it, that big box in the room just now...
+238 It's just about the right size to cover that box with.
+239 It's a big cloth.
+240 That big box in the room just now... It's just about the right size to cover it with.
+241 What will you do?<15>Take it/Leave it/Burn it
+242 You got the Big Cloth!
+243 Never mind that, this is just the moment. Souichi, do you have a match or a lighter?
+244 What do you want with something like that?
+245 Well, you see, this cloth...
+246 I was thinking it would burn nicely if I set fire to it.
+247 Are you an idiot?
+248 Who goes around burning things in other people's houses?
+249 Ha ha... I'm only joking, joking.
+250 Don't make silly jokes at a time like this.
+251 But this cloth... What is it for?
+252 Let's take that cloth along. I have a feeling that it'll be of use.
+253 What on earth is it used for?
+254 Miss Miruko isn't here? Maybe she went for a morning walk?
+255 Miss Miruko? Well...
+256 The Labyrinth House? ...Don't know it.
+257 Mizuki? ...Don't know.
+258 Is something the matter?
+259 I'd like to borrow the master key, please.
+260 Well, sir. But that is...
+261 Miruko isn't up yet. However often we call, there's no answer, and the door is locked.
+262 So, the master key... I'll bring it right back.
+263 No, no. Of course, it is not that I would refuse to lend it to you.
+264 Then...
+265 But I cannot lend it to you.
+266 What do you mean?
+267 The fact is... the master key is missing.
+268 After we went round unlocking the rooms yesterday, I lost it.
+269 Where in the world it can have got to... I am the one to blame.
+270 Then how are we going to get into the room...?
+271 If you absolutely must, I do not mind if you break down the door.
+272 The master key is missing.
+273 Play the piano?<15>Yes/No
+274 It sounds sort of creepy. Is this how the tune went?
+275 ...Food's ready.
+276 There's a cup on the table.
+277 A polygonal cup...
+278 Come to think of it, there were lots of cups like this in the cupboard at the Decagon House.
+279 This cup... It has eleven sides in all.
+280 An eleven-sided cup...
+281 An eleven-sided cup... Eleven sides...
+282 Could this be from the Decagon House...?
+283 Why is there just one cup with a shape like this?
+284 Does it have some meaning?
+285 You got the Eleven-Sided Cup!
+286 It's an eleven-sided cup.
+287 An eleven-sided cup... Does it have some meaning?
+288 Oh, you're back. Please go through to the dining room.
+289 Are you going out somewhere today, too?
+290 Did something happen?
+291 The master key? Please talk to Mr. Kinugawa about that.
+292 Miss Miruko isn't up yet?
+293 I see. Then it seems that everything is going smoothly.
+294 ...What? Oh, no, it's nothing.
+295 Good morning. Please have your breakfast in the dining room.
+296 It's locked. Is Miruko still asleep, I wonder?
+297 Your meal is ready. Please gather in the dining room.
+298 Oh. Have you finished your meal already?
+299 How is she?
+300 I've been calling her for a while, but there's no answer. The door's locked.
+301 Then don't tell me she really...
+302 We don't know yet.
+303 Let's go in and make sure.
+304 But if we go in without asking, and she's only asleep, that woman will knock my block off.
+305 I don't think this is the time to worry about that.
+306 Hmm... Well, you've got a point.
+307 I'll go and borrow the master key from Mr. Kinugawa.
+308 Yes, please do.
+309 Hurry and borrow the master key.
+310 Please hurry and borrow the master key.
+311 You took your time. Now, the key.
+312 The thing is...
+313 it seems that Mr. Kinugawa has lost the master key.
+314 What?
+315 At this moment, of all times? Hmm...
+316 And there's the business of the boat key, too. It smells a bit fishy.
+317 You don't mean that Mr. Kinugawa is lying as well?
+318 It's quite possible.
+319 He said he doesn't mind if we break down the door, though.
+320 Hm? I see. We may break down the door, may we? Break down... the door... Unngh...
+321 I think Thunder Tiger's about to appear.
+322 It looks like it.
+323 Right, right. Leave this to me.
+324 Super Final Atomic Thunder Attaaack!
+325 He did it!
+326 I think this is the first time ever that Thunder Tiger's broken down a door by ramming it.
+327 That's the box in question.
+328 Hmph. It's wrapped round and round with chains, all right.
+329 And the stuffed baku's locked up in here? Unnngh...
+330 This box...
+331 Wrapped round and round with chains...
+332 The kind of thing used in an escape act...
+333 ...Unnngh, just wait a moment.
+334 Don't tell me... Is this the fifth one?
+335 I wonder who it is this time.
+336 No idea... But in this situation, it's probably...
+337 Ladies and gentlemen, thank you for waiting.
+338 Are you... the fifth?
+339 I am. The fifth personality of Souichi Akagi, that is who I am. The magician of the century, Tenku Shinoda.
+340 I am delighted to make your acquaintance.
+341 So it was this box that brought you out?
+342 Precisely so.
+343 This box wrapped in chains... Inside it, it would seem, a stuffed baku is held captive.
+344 Does it not look as if there were some grave secret here?
+345 A grave secret? What kind?
+346 That is what we are now about to find out.
+347 With the help of this.
+348 Well? The stuffed animal that was in this room, is this not it?
+349 Y-yes, it is. No doubt about it. But how on earth...?
+350 To make possible what seems impossible. That is what magic is.
+351 Hmm, I wonder.
+352 Even for magic, I think that was a bit of a stretch... Oh well.
+353 Now, now...
+354 Hm? This is...
+355 Et voila!
+356 Um... Tenku, what was that just now?
+357 A little entertainment. Did you like it?
+358 Ah, so this is it.
+359 It's the same as one of the emblems on the doors of the Decagon House...!
+360 There's no doubt about it. I'm sure this is the key to the door that leads to the next mansion...
+361 You got Decagon Key 3!
+362 It seems that I have been of service. And now, I shall take my leave...
+363 That's odd. The stuffed baku was supposed to be here...
+364 It's changed into a big box.
+365 There's a big box.
+366 I'm sure the stuffed baku was here.
+367 It's changed into a big box. And the box is wrapped round and round with chains. It's almost like...
+368 It's almost like...
+369 something a magician uses in an escape act.
+370 An escape act... Come to think of it, there was a cloth in one of the servants' rooms that might go with it.
+371 It's changed into a big box. And the box is wrapped round and round with chains.
+372 Does it have something to do with this big cloth?
+373 It's a big stuffed baku. Is it to Chiori's taste, I wonder?
+374 It looks like an ordinary stuffed animal to me...
+375 ...Yes.
+376 Ranko may be waiting for us. Shall we go to the dining room?
+377 Oh, Souichi. That was splendid magic.
+378 Magic? What are you talking about?
+379 Now, now... Anyway, look, we found the key for the Decagon House.
+380 Hm? ...Oho. This key certainly is...
+381 Right. Let's go to the Decagon House at once.
+382 Um... You mean, just leave Miruko?
+383 We searched and searched, and never found Mizuki. Probably it'll be the same with Miruko...
+384 Of course I'm worried about where they've gone, but when I think of the Last Mansion, we can't take our time either.
+385 And besides... I have a notion that their disappearance is also something that happened because of the Nightmare.
+386 So now that we've got the key, I think the quickest way to solve this is to go on to the next mansion.
+387 ...You may be right.
+388 The Labyrinth House? There's no such mansion on this island.
+389 Master Mizuki? Well. Where in the world can he have gone?
+390 Oh. Come to think of it, the room next door to this one was, too, I believe.
+391 It's Souichi's room. But there's nobody here...
+392 She isn't here either. Where on earth has Miruko gone?
+393 Not again. Is it Ranko this time?
+394 I thought so.
+395 Well, well, it seems that I'm needed once again.
+396 The sheets and blankets are in disorder. And it's still warm, if only faintly...
+397 This is... Miruko's notebook.
+398 I'll look after it for the time being.
+399 Ranko...
+400 Yes. It's the same as with Mizuki.
+401 Right. It's very likely that Miruko has disappeared as well.
+402 Just like Mizuki...?
+403 Let's search the mansion, to be on the safe side. Though I don't think we'll find her...
+404 That's... I don't think we should decide that before we've even started...
+405 I don't think the situation leaves room for optimism.
+406 Yurie, you stay together with <0c01>. You'd better not go around alone.
+407 Off you go, then. We'll meet in the dining room later. Got it?
+408 Ranko seemed a bit on edge, didn't she?
+409 It's no wonder. First Mizuki, and now even Miruko...
+410 At this rate, will we ever be able to prevent the completion of the Last Mansion?
+411 Where shall we go first?
+412 Let me see...
+413 When we had Mr. Kinugawa unlock the rooms, there was one with something in it that bothered me.
+414 All right. Then let's go and search there.
+415 The bed is still warm, if only very slightly. The sheets and blankets are in disorder, too...
+416 It's the same as it was with Mizuki.
+417 Ahh... I'm tired.<15>Go to sleep now/Look back on the day
+418 And that night too, I had a nightmare...
+419 Then Chiori Nakamura, the master of the mansion, appeared before us, with a story that was hard to believe...
+420 When morning came, Mizuki had disappeared, but...
+421 with Yurie joining us, the four of us flew to the next mansion.
+422 The mansion that the writer Yotaro Miyagaki had Seiji Nakamura build for him... The Labyrinth House.
+423 The many people who had gathered in the mansion, looking for the dead master's manuscript...
+424 There Souichi's fourth personality appeared... The super doctor, Rika Takayama.
+425 We entered the Nightmare Worlds again, fought monsters...
+426 ...and succeeded in recovering the second Nightmare Tablet.
+427 And so we came back again to this island, this mansion...
+428 Mizuki was still missing. And what's more...
+429 This whole island has now been cut off from the outside world by the power of the Nightmare. And then...
+430 the body vanished from the sealed bedroom...
+431 ...What Chiori Nakamura told us about the Nightmare was true. After the Mill House and the Labyrinth House, there is no room left for doubt.
+432 But... there's a mountain of things I don't understand.
+433 Where has Mizuki gone? Who carried the body out of that locked room, and how?
+434 Where is the Last Mansion? Is it true that we can't go home from here until we prevent its completion?
+435 Well? Did you find him?
+436 I see. Where can he have gone?
+437 Is there anything wrong with the tape...? Let's see.
+438 Nothing wrong. There's no sign that it's been peeled off or torn.
+439 Right. Just to make sure...
+440 ...Hm? What? That can't be...
+441 What's the matter?
+442 ...Take a look.
+443 Is there something in the room?
+444 Never mind, just take a look.
+445 ...Huh? Th-that's...
+446 What on earth...?
+447 It isn't... Mizuki's in there...?
+448 Miruko, what is it? What on earth is wrong?
+449 See it with your own eyes.
+450 Oh... Ohh... The body...
+451 Chiori's body was lying where you could see it from this keyhole, wasn't it?
+452 And we didn't move it after we found it, did we?
+453 And yet... the body's gone. Why...?
+454 Let's go in. A body can't just vanish. It must be some sort of...
+455 Some sort of mistake? But...
+456 First a locked-room murder, and next a vanishing corpse. Unnngh... Unngh...
+457 Is Ranko about to come out again?
+458 Has something happened?
+459 The body has disappeared from this room.
+460 S-surely not...
+461 Have a look through the keyhole.
+462 Well? It's gone, isn't it?
+463 ...Indeed. This is...
+464 We have to search the room, anyway. Come, Mr. Kinugawa, help me peel off the tape.
+465 ...It's gone. The body really has vanished.
+466 The body was lying right here, there's no doubt about it. And yet now...
+467 only the bloodstains are left.
+468 What on earth is going on?
+469 Who carried off the body? The same one who killed Chiori?
+470 Um... I don't really understand.
+471 It is quite beyond belief.
+472 Can you think of any explanation?
+473 No, none whatsoever. That such a thing should...
+474 Who would carry the body out, and what for?
+475 I could not possibly say. Oh, how dreadful, how dreadful...
+476 What do you make of this mystery, Ranko? Is there some trick to it after all?
+477 Hmm, let me see.
+478 I do have an idea, just one...
+479 Really? What is it...?
+480 This Blue Mansion, too, is a building that was originally designed by Seiji Nakamura. And so...
+481 And so?
+482 Work out the rest for yourself. You can't fail to see it.
+483 The vanishing body did surprise me, but at any rate, we've now made sure that Mizuki isn't here either...
+484 Shall we go back to the dining room and have some tea? We have to talk about what to do next.
+485 A corpse that vanishes from a locked room... Even I have never come across a case like this.
+486 There must be some trick to it.
+487 Oh? <0c01>. Does it bother you after all, that the body has vanished?
+488 Of course it does...
+489 Um, what are you doing here, Ranko?
+490 I'm looking for it.
+491 Looking for... the body?
+492 No, no.
+493 Not that. I was wondering whether there isn't an entrance to a secret passage somewhere in this room...
+494 A secret passage?
+495 Dear, dear, hadn't you got it yet? What I was thinking of?
+496 Um, well...
+497 It was right there in that database, wasn't it? About Seiji Nakamura's taste for tricks.
+498 It said that Seiji's mansions often had tricks built into them, such as hidden passages and hidden doors... Remember?
+499 And in fact there were tricks of that sort in both the Mill House and the Labyrinth House, weren't there?
+500 Yes, there were.
+501 So you think there's something like that in this room as well, Ranko?
+502 If there isn't, there's no solving the mysteries of the locked room and the vanishing body.
+503 I'm sure it's here somewhere.
+504 But I can't find anything like it anywhere.
+505 I'm sure there's a secret passage somewhere.
+506 But I can't find it.
+507 Where are you going, <0c01>?
+508 There really was no sign that the packing tape had been peeled off or torn...
+509 There's nothing wrong with it. It's firmly locked.
+510 Are you going out again?
+511 And I was just about to make some tea...

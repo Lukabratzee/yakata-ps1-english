@@ -1,0 +1,69 @@
+1 It looks as if Souichi and the others were sent to a different place. I hope they're all right.
+2 ...No, maybe we're the ones to worry about. Is this really a good team?
+3 Anyway, we'll just have to go on and see.
+4 You got the Madonna's Lullaby!
+5 You beat the Laughing Woman (Mark II)!
+6 There, it's open.
+7 <0c01>, it looks as if it's our turn now. Look for a lever, will you?
+8 All right. Please wait there.
+9 ...Huh? It won't open.
+10 And there doesn't seem to be a keyhole... How do you open it?
+11 ...!
+12 There's a lever in the room on the other side. Does that mean we have to pull it?
+13 But we can't reach it from here... What do we do now?
+14 <0c01>, please be quick about it.
+15 Yes. But please rest while you can.
+16 You beat the Tremendous Scream (Mark II)!
+17 Oh, here they are at last.
+18 Maya, you're late.
+19 Yurie, are you all right? You know, Mizuki's been worrying about you the whole time.
+20 Th-that ain't...!
+21 Oh, isn't it true?
+22 ...Well, yeah, it is.
+23 I'm sorry I made you worry. But I'm all right.
+24 Yeah. You take care, now.
+25 <0c01>. Could you pull that lever about now?
+26 All right.
+27 It must be this lever that we have to pull.
+28 The door won't budge an inch.
+29 ...Not again.
+30 <0c01>, you did it. That was a great help.
+31 I think we ought to join up again soon.
+32 There's nothing we'd like better, but...
+33 Yes. I expect we'll have to go on like this for a while.
+34 Boy, what a pain.
+35 But if we go on helping each other, as we did just now, I'm sure we'll manage somehow.
+36 I think so too.
+37 All right, <0c01>. Let's do our best, too.
+38 Souichi, it's that lever over there. Please pull it, quickly.
+39 Souichi, please be careful.
+40 Yes. You too, <0c01>.
+41 ...It won't open. So now it's our turn, is it?
+42 This must be it... Right.
+43 You beat Dali's Cocoon (Mark II)!
+44 Oh... Souichi!
+45 <0c01>, so you're all safe, too.
+46 But what are you doing in a place like that?
+47 There's a door that won't open... We had a look at it, but it seems that the lever has to be pulled from your side.
+48 A lever...? Would it be in the room next to this one?
+49 H-hold on, Souichi!
+50 What's all the panic? Is something wrong?
+51 N-no, not really. It's only that things would get complicated if Thunder Tiger came out.
+52 Oh, that. But we settled all that in the Doll House, didn't we?
+53 Oh, so we did. Sorry.
+54 Be that as it may, it looks as if we'll have to go round to it from somewhere else.
+55 I see...
+56 And what does the expert think?
+57 I agree with their analysis. It's a simple device, but an effective one.
+58 Right, then that's settled. Ain't it, Yurie?
+59 You two get on as well as ever, don't you?
+60 So there you have it. <0c01>, wait there for a while.
+61 That's fine. We can't go any further anyway.
+62 Souichi, good luck.
+63 Thanks. We'll try not to keep you waiting too long.
+64 You got Leroux's Armour!
+65 You got Agatha's Bow!
+66 You beat the Golden Venus (Mark II)!
+67 Just as I thought, it looks as if <0c01> and the others were sent to a different place.
+68 Will they be all right on their own? I hope we can join up with them somewhere...
+69 Well, it's no use thinking about it. Let's go, everyone.

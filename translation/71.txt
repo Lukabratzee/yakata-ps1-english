@@ -1,0 +1,15 @@
+1 Take a walk in another mansion?<15>Yes/No
+2 Which tune?<15>Blue Mansion 1/Blue Mansion 2/Blue Mansion 4/Chiori
+3 Thank you for finding me!
+4 Here you can walk round the six mansions that appeared in the story.
+5 But it'd be boring if you only walked around, so I've got some "extras" ready for you.
+6 There might be something hidden in ordinary chests of drawers and bookshelves, too. I'd be happy if you found lots of them.
+7 Next to me, for example...
+8 See you, then. Bye-bye.
+9 You got Light Damage a (one enemy)!
+10 Welcome to the <House of Hidden Treasures>!
+11 If you ask my dad, you can walk round the six mansions that appeared in the story.
+12 There may be some little extras, too...
+13 Come and find me in the <Blue Mansion>.
+14 Well, welcome back. Did you find any extras?
+15 Which mansion do you want to walk round?<15>Monster Book/Blue Mansion/Decagon House/Mill House/Labyrinth House/Doll House/Clock House/None

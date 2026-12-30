@@ -1,0 +1,65 @@
+1 The third Nightmare World... right?
+2 There, there, just leave it to me.
+3 I've been on top form ever since we got to the Mill House.
+4 Oho, so you've come at last.
+5 What are you, old man? That's a funny moustache you've got.
+6 You mustn't, Mizuki. Don't be so rude.
+7 Um, excuse me, sir. Could you tell us how to get out of here?
+8 Ha ha ha! Then try and catch me!
+9 Looks like it was no use talkin' to him nicely, Miruko.
+10 Well! How rude.
+11 Well, anyway, whether it's tag or hide-and-seek, we have to find that man.
+12 You got a Card!
+13 You waved the Cane, and the Card disappeared.
+14 So it ain't the real card?
+15 You already have a card.
+16 There's a warped clock.
+17 You put the ants on the clock!
+18 A door appeared!
+19 I'm glad we've found the way on, but...
+20 Why ants on a clock?
+21 You know, there was a famous picture like that. By Dali, I think.
+22 You beat Dali's Cocoon!
+23 You got Gear 3!
+24 I collect cards. Please give them to me.
+25 I'm sorry, but we don't have any cards.
+26 If you bring me the real card, I shall give you the key to the theatre.
+27 Card?
+28 Yes. There should be cards here and there in this Nightmare World. Four cards in all.
+29 ...I... see.
+30 Don't look so sad. We'll go and find them for you.
+31 Thank you very much. You can only hold one card at a time, so please be careful.
+32 Only one at a time? How absurd.
+33 A card... Um, do you mean this one?
+34 You gave the card to the red-haired woman!
+35 ...Oh, I am sorry, but this is not the real card.
+36 The red-haired woman made the card disappear.
+37 ...The Four of Hearts. Yes, this is the real card.
+38 The red-haired woman took the Four of Hearts.
+39 All right, we did it.
+40 Then please take this key.
+41 The red-haired woman gave you the Theatre Key!
+42 With that key, you can enter the theatre. It is at the far end, in the northwest.
+43 What, so this one ain't the real card?
+44 You got Marple's Bangle!
+45 There's a signboard.
+46 "The true card is hidden. With the Cane, deceptions shall vanish."
+47 You got the Cane!
+48 You waved the Cane, and the face of the card you were holding changed to the Four of Hearts.
+49 That looks like it means somethin'.
+50 You got the Four of Hearts!
+51 You waved the Cane, and the card you were holding disappeared!
+52 This Nightmare World is called <Dali's Labyrinth>.
+53 Dali? He's the one who's famous for that picture of clocks, isn't he?
+54 Did you get the Cane yet? If you have that, you can see through lies.
+55 You waved the Cane, and the face of the card changed to the Four of Hearts.
+56 The door says <Theatre>.
+57 It looks as if it won't open without a key.
+58 You used the Theatre Key!
+59 ^<Drury Lane Theatre>
+60 How's that? We found you, just like you said!
+61 Ha ha ha! I give up, I give up. I'll give you this, so please let me off.
+62 You got the Ants!
+63 He doesn't look at all as if he's given up.
+64 Well, we seem to have got what we came for, so what does it matter?
+65 I have nothing else to give you. You had better hurry on.

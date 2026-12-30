@@ -1,0 +1,83 @@
+1 Eek!
+2 Who put a skeleton in a place like this? What bad taste.
+3 Welcome.
+4 I-it talked!
+5 Answer the questions of the three heads in the garden maze. Then solve the riddle of the fourth head.
+6 Do so, and you shall be able to escape from this world.
+7 ...It seems that was a hint.
+8 Yes. So there are four riddles waiting for us.
+9 You mean there are four more of these? ...How horrid.
+10 All the riddles have been solved. Now leave this world.
+11 You got a Golden Apple!
+12 You got Sylph's Whisper!
+13 Did you solve the skeletons' riddles? They're easy if you think about it, aren't they?
+14 It's locked. The door won't open.
+15 There's a picture of a white dragon on the door.
+16 You used the White Bone Key!
+17 There's a picture of a black dragon on the door.
+18 You used the Black Bone Key!
+19 My part is done. The next head awaits you.
+20 I shall set you a riddle. Hand over what the answer points to.
+21 "What can stab, but can neither cut nor crush?"
+22 "What can stab, but can neither cut nor crush?" Now what could that be?
+23 Whatever it is, it looks as if we have to go and look for an item.
+24 Whatever it is, it looks as if we have to look for an item again.
+25 Miruko made a note of the riddle!
+26 Um, I think it might be this...
+27 You held out the Dragon's Claw!
+28 Curses, that's right. Take this with you.
+29 You got the Black Bone Key!
+30 You got the Dragon's Eye!
+31 ...An eye.
+32 You got the Dragon's Tooth!
+33 ...A tooth.
+34 My part is done. The next head awaits you.
+35 I shall set you people a riddle. Hand over what the answer points to.
+36 "What can cut and crush, but cannot stab?"
+37 "What can cut and crush, but cannot stab?" Now what could that be?
+38 You held out the Dragon's Tooth!
+39 Mm, that is right. You may take this with you.
+40 You got the White Bone Key!
+41 You got a White Apple!
+42 My part is done. The last head is waiting for you.
+43 I'll set you a riddle. Please hand over what the answer points to.
+44 "What can pierce and shoot, and yet does not hurt?"
+45 "What can pierce and shoot, and yet does not hurt?" Now what could that be?
+46 There was a tooth and a claw... so I think it's something from the dragon this time too.
+47 Whatever it is, we have to look for an item again.
+48 You held out the Dragon's Eye!
+49 Oh, that's right. I'll give you this.
+50 You got the Golden Bone Key!
+51 You got a Black Apple!
+52 You got the Dragon's Claw!
+53 ...A claw.
+54 There's a picture of a golden dragon on the door.
+55 You used the Golden Bone Key!
+56 If you wish to go on, hand over the three apples, white, black and gold, in order.
+57 Three apples... We don't have them.
+58 Let's go and look for them.
+59 In order? So we have to hand them over in some fixed order.
+60 Which apple will you hand over?<15>White Apple/Black Apple/Golden Apple
+61 Which apple will you hand over next?<15>Black Apple/Golden Apple
+62 And the last one's the Golden Apple.
+63 And the last one's the Black Apple.
+64 Which apple will you hand over next?<15>White Apple/Golden Apple
+65 And the last one's the White Apple.
+66 Which apple will you hand over next?<15>White Apple/Black Apple
+67 ...Well, how's that?
+68 This is not the right order. I cannot let you pass.
+69 Hmm, what did we get wrong?
+70 Let's think back carefully over how we got here.
+71 Quite so. The order in which you solved the riddles is the right answer.
+72 Oh... White, black, gold. So that was the right answer.
+73 Right. Now, let us pass.
+74 Very well. Then I shall open the last door.
+75 You beat the Double-Headed Devil!
+76 It's a star-shaped item. There are three this time.
+77 It's a star-shaped item. There are three this time. The size is different for each colour.
+78 You got two red stars and one white star!
+79 The second Nightmare World...
+80 I'm counting on you, Miruko.
+81 In here, Miruko's "grown" far more than any of us.
+82 Now that you mention it...
+83 In the Mill House, it was Mizuki. In the Labyrinth House, it's me... Is it because I'm the one with ties to this mansion?

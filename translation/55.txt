@@ -1,0 +1,113 @@
+1 To control time. And to revive those that have perished... If that's the core of this mansion's Nightmare, then...
+2 then it must be my dead father's... Michinori Koga's...?
+3 Or can it be...
+4 that it's my own, just as it was with Souichi in the Doll House...?
+5 It can't be!
+6 It's no use thinking about it here.
+7 We'll find out when we get there.
+8 "Set all twelve of the clocks going"... it says.
+9 The clock is going.
+10 There's a big clock.
+11 It's stopped at one o'clock.
+12 Then we only have to wind it up.
+13 It's no good. The clock's locked.
+14 Then we only have to look for the key.
+15 You opened the clock and wound it up!
+16 ...It's started. That should do it.
+17 You got the Clock Key!
+18 It's stopped at two o'clock.
+19 It doesn't seem to be locked.
+20 There's some device somewhere.
+21 There are lamps with the numbers I to XI on them.
+22 Lamp I is lit.
+23 ^<Lamp I>
+24 Lamp II is lit.
+25 ^<Lamp II>
+26 Lamp III is lit.
+27 ^<Lamp III>
+28 Lamp IV is lit.
+29 ^<Lamp IV>
+30 Lamp V is lit.
+31 ^<Lamp V>
+32 Lamp VI is lit.
+33 ^<Lamp VI>
+34 Lamp VII is lit.
+35 ^<Lamp VII>
+36 Lamp VIII is lit.
+37 ^<Lamp VIII>
+38 Lamp IX is lit.
+39 ^<Lamp IX>
+40 Lamp X is lit.
+41 ^<Lamp X>
+42 Lamp XI is lit.
+43 ^<Lamp XI>
+44 There's a button where XII should be.
+45 Let's press the button.
+46 There was a sound from a little way off.
+47 Maybe a door has opened somewhere. Let's go and see.
+48 You got Indra's Hammer!
+49 It's stopped at three o'clock.
+50 The switch is ON.
+51 There's a panel that says "Turn right".
+52 There's a switch underneath.
+53 The panel is lit.
+54 Shall we turn the switch on?<15>Yes/No
+55 You turned the switch on.
+56 No, let's leave it after all.
+57 Then I'll turn the switch on.
+58 ...It doesn't move.
+59 The panel isn't lit.
+60 It's stopped at four o'clock.
+61 It's stopped at five o'clock.
+62 It doesn't seem to open from this side.
+63 The floor's turning, and we can't get any further.
+64 It's stopped at six o'clock.
+65 Aren't the turning floors fun? I'm always playing with them, making them turn this way and that.
+66 There's a panel that says "Reverse".
+67 It's stopped at seven o'clock.
+68 It's stopped at eight o'clock.
+69 It can't be...
+70 ...Towa? Is that you, Towa?
+71 <0c01>.
+72 Oh, Towa...
+73 <0c01>, come, come over here to me.
+74 Towa...
+75 Don't let it fool you! It's not her... That's not Towa!
+76 That's right, <0c01>. The dead don't come back to life. Nobody can control time.
+77 GRROWF!!
+78 ...No. No, no!
+79 You're not my sister. You're the Nightmare!
+80 You beat Towa!
+81 ...Father?
+82 Ah, <0c01>, is it?
+83 I thought so...
+84 If one controls time, fate can be changed. If one controls time, what has perished comes back to life. If one controls time...
+85 So the core of the Nightmare was my father's...
+86 Time is now in my hands.
+87 Father... No, he isn't. It's the same as with Kiichi Fujinuma in the Mill House. There's nothing left of the person who was Michinori Koga.
+88 What we have here... This is nothing but a monster that's been swallowed up by the Nightmare of this mansion!
+89 You beat Michinori!
+90 If one controls time,
+91        fate can be changed.
+92        what has perished revives.
+93   All things are for [eternity]...
+94 [  All things are for ]eternity
+95       All things are for [evermore]...
+96 [      All things are for ]evermore
+97 You beat Aeon!
+98      Time...
+99           Ohhh...
+100 Time...
+101    The power to control time...
+102             Ohhhhh...
+103 You got <Nightmare Tablet 4>!
+104 It's a Nightmare Tablet.
+105 It's stopped at nine o'clock.
+106 It's stopped at ten o'clock.
+107 There's a panel that says "Turn left".
+108 It's stopped at eleven o'clock.
+109 It's stopped at twelve o'clock.
+110 I think the door has opened. Let's go.
+111 There's some sort of power panel.
+112 The switch is OFF.
+113 I'll turn it ON for now.

@@ -1,0 +1,38 @@
+1 So this is the Nightmare World of the Doll House.
+2 "A cursing doll, a guarding doll, two dolls are needed."
+3 Be careful. And thank you, really.
+4 You're welcome. It's only natural for friends to help each other.
+5 Where is the white-haired doll that was swallowed up along with me?
+6 It seems to want us to look for a doll.
+7 Um, is this the doll you're looking for?
+8 Oh, you've brought my grandpa. I'll tell you something good to thank you.
+9 If you pull the lever in the room at the back here, a bridge will be laid over the pond at the entrance to this world.
+10 That's good. Now we can go on.
+11 Right, let's hurry on.
+12 A straw doll is barring the way.
+13 You used the Devil Doll!
+14 The whole place is covered in what looks like filth.
+15 Urgh... This is as bad as it gets.
+16 I-it smells...
+17 I don't have a nose, so I don't mind at all.
+18 You used the Angel Doll!
+19 The air all around has become clean!
+20 Phew, that's a relief. It looks as if we can go on now.
+21 You got the Old Man Doll!
+22 Let's take him to the child doll.
+23 You got a Liberating Potion!
+24 Let's go back to the entrance.
+25 You pulled the lever in the doll's hand!
+26 A warp zone appeared!
+27 I wonder where it leads.
+28 Probably to the entrance of the Nightmare World. "Pull the lever and a bridge will be laid over the pond," that doll said.
+29 You got the Devil Doll!
+30 The Devil Doll is a doll of destruction. It smashes what's in the way.
+31 The Angel Doll is a guardian doll. It purifies places that are unclean.
+32 Say, did you find the grandpa?
+33 The doll's arm is down.
+34 There's a doll dressed as a soldier.
+35 I think this doll's arm can be moved.
+36 Move it?<15>Yes/No
+37 When you moved the doll's arm, the door on the far side opened.
+38 You got the Angel Doll!

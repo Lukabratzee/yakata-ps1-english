@@ -1,0 +1,190 @@
+# The staff roll, one line for each line of the Japanese one. "# " = small heading, "." = a dot. Readings of lesser-known names are the usual ones, not confirmed.
+# Original Story, Concept, Script and Supervision
+Yukito Ayatsuji
+# Planning, Composition and Script
+Kou Maisaka (Red Company)
+# Original Character Design
+Mami Sajima
+# Monster Design
+Mami Sajima
+Masayuki Hitaka
+# Production Management
+Yoshiyuki Matsumoto
+# Production Assistant
+Masashi Yamaguchi
+# Main Programming
+Yoshihito Miyanoshita
+# Programming
+Takeshi Ono
+Seiichiro Shiino
+# Graphics Chief
+Masao Mogi
+# Graphics
+Yoshiaki Ikeda
+Tomoyasu Iwadate
+Yui Ogawa
+Nobumitsu Kishi
+Hikaru Kobayashi
+Kenji Sakamoto
+Kazuhisa Shibasaki
+Isao Takahashi
+Yasuhiro Tanji
+Masaru Tsuchiya
+Shunichi Nagaoka
+Mitsunori Yoshida
+# Character Models
+PD Tokyo Co., Ltd.
+Hiroki Ueno
+Satoshi Furukawa
+Mr. Ishizaki
+# YAKATA Exterior CG
+Toru
+# Battle Data
+Yoshio Kurita
+# Nightmare World Production
+Masayuki Kudo
+# Scenario Support
+Hidekazu Kurihara
+# Scenario Input
+Kei Shiotani
+Kazuyasu Hirashima
+Atsushi Miyata
+# Special Thanks
+Kenji Yoshida
+Masahiro Osawa
+Kuniyoshi Sano
+Seiichi Tanaka
+Yoshihiro Ishii
+Satoshi Kuwatake
+Toyoaki Sasaki
+# Music
+Daisuke Minamizawa
+Keita Egusa (additional keyboards)
+MOMO (SE voices)
+# Music Box Arrangement
+Ayako Shimizu (Orgel Co., Ltd.)
+# Music Box Manufacture
+Sankyo Seiki Mfg. Co., Ltd.
+# Sound Design
+Koji Yoshimura (Two Five)
+Mitsugu Nakamura (Two Five)
+Ryo Kasai (Two Five)
+Hiroyuki Watanabe (Two Five)
+Noboru Iwata (Cube)
+Yoshiaki Kubodera (Cube)
+Junzo Tanigami (Cube)
+B.S.V. Music
+# Voice Editing
+Naoko Ono (Two Five)
+# House Plan Drawings
+Yoshihiro Shirakawa
+# Production Cooperation
+Shuichi Kamiyama
+# Debugging
+Shinya Abe
+Kyoichiro Inaba
+Kazumasa Iwahara
+Tetsuya Okitsu
+Koichi Kuriyama
+Takahiro Kodama
+Mitsuhiro Saito
+Masaharu Shiota
+Hideo Sugiyama
+Hiromi Tanaka
+Susumu Tamura
+Masao Tojo
+Masaki Yamaguchi
+Daisuke Yamada
+Kaori Rike
+# Animation Director
+Kunihiko Yuyama
+# Animation Storyboard
+Takaaki Ishiyama
+# Animation Unit Director
+Yukio Okazaki
+# Animation Character Design
+Keiko Shimizu
+# Chief Animator
+Toshiya Yamada
+# Art
+Kinoshita Studio
+# Colour Design
+Tatsue Ozeki
+# CG Operators
+Takaya Mizutani
+Yoshiko Chatani
+# Animation Production
+OLM, TEAM IGUCHI
+# Cast
+Akira Ishida (Yukiya Koga)
+.
+Ryotaro Okiayu (Souichi, male personalities)
+Yumi Touma (Souichi, female personalities)
+.
+Masaya Onosaka (Mizuki Kitahama)
+Yuko Mizutani (Miruko Kawaguchi)
+Marina Ono (Maya)
+Ai Maeda (Yurie Fujinuma)
+Tetsu Inada (Beppu)
+.
+Tomohisa Aso (Kinugawa, Nonomiya)
+Nobuhiko Kazama (Arima, Mori)
+Yasunori Masutani (Kuramoto, Utayama)
+Yasuhiko Kawazu (Shuzenji)
+.
+Hiroshi Kamiya (Pilot, Coast Guard Officer, Captain)
+Kenji Nojima (Mitamura)
+Shizumi Niki (Hanamaki)
+Chiaki Takahashi (Orochi)
+Yukiko Mannaka (Tamami)
+.
+Shiho Niiyama (Chiori Nakamura)
+Yusaku Yara (Seiji Nakamura)
+# Manual
+Hideho Igarashi (If Brain)
+# Package Design
+Aya Yamamoto (Blue Water)
+Yoichi Yamamoto
+# Promotional Cooperation
+Tetsuya Hirose (Tokyu Agency)
+Etsuko Senbo (Tokyu Agency)
+# Cooperation
+Oji Hiroi (Red Company)
+Masaki Kobayashi (Red Company)
+# Special Thanks To
+Naoki Akimoto
+Takemaru Abiko
+Alice Arisugawa
+Shingo Iketani
+Yoshiharu Ujo
+Hideo Uyama
+Nozomi Ohmori
+Fuyumi Ono
+Masahiko Kikuni
+Natsuhiko Kyogoku
+Taira Sanuki
+Zenta Sekiguchi
+Kenji Takemoto
+Kumiko Chizuka
+Rintaro Norizuki
+Yuka Hirano
+Tomohiro Maekawa
+Masato Matsuura
+Yutaka Maya
+Reika Miura
+Miyuki Miyabe
+Miruko Yamaguchi
+# Published by
+Haruo Ogawa (ASK)
+Shuhei Amaya (ASK)
+Hajime Tatsuta (ASK)
+Katsuhiko Kameya (ASK)
+Minoru Murayama (ASK)
+Koichiro Tamura (ASK)
+Rika Tamura (ASK)
+# Produced by
+Hideyuki Tani (TBS)
+Tetsuo Gensho (TBS)
+Koichi Ogawa (TBS)
+# Sales Cooperation
+Hayahiko Fujioka (Kadokawa Shoten)

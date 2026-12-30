@@ -1,0 +1,3 @@
+1 Listen to a record?<15>Yes/No
+2 Which tune?<15>Main theme/Decagon House/Tsunojima/Nightmare Forest/Last Nightmare World/Database/Looking back/Baku/Cruiser/Tsunojima 2/House of Hidden Treasures/Souichi's theme
+3 Themes of Souichi's personalities<15>Ranko/Thunder Tiger 1/Thunder Tiger 2/Thunder Tiger 3/Rika 1/Rika 2/Tenku/Souichi 1/Souichi 2

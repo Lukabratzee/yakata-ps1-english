@@ -1,0 +1,248 @@
+1 Start from where?<15>Back at Blue Mansion/Yurie's story/Yukiya's room/Breakfast/To Mizuki's room/Search for Mizuki/Party gathers
+2 Welcome back. Where have you been?
+3 The Mill House, you say? Surely not...
+4 Ah, I see we have a new guest.
+5 I have unlocked all the guest rooms, so please use whichever you like.
+6 Yurie, you'd better not take a room far away from ours.
+7 All right.
+8 The room across from Mizuki's was free, wasn't it? Why don't you take that one?
+9 Now then. Let's have some tea in the dining room. And there you can tell us...
+10 <1703><TEST>/Opened the door to the Labyrinth House.<1707>
+11 <1703><TEST>/The boat and the door.<1707>
+12 <1703><TEST>/There are signs the boat was used.<1707>
+13 <1703><TEST>/It was used after all.<1707>
+14 There must be some mistake. If the key to the boat had been found, we would long since have gone to the mainland for the police.
+15 Good morning. I trust you slept well?
+16 Master Mizuki is not up yet?
+17 If he does not feel well, please tell me. I shall get some medicine ready.
+18 How is Master Mizuki feeling?
+19 He is not in his room? I have not seen him at all this morning...
+20 Arima? I believe he is in the kitchen.
+21 I have not seen Master Mizuki at all this morning...
+22 A maze outside the mansion, you say? I had no idea that there was any such thing.
+23 There was a piano in the music room. I'd love to hear you play the piano, Yurie.
+24 The piano?
+25 Won't you?
+26 No, I don't mind at all.
+27 Great.
+28 Searching the mansion comes first.
+29 It's late, and it's dangerous to go outside alone.
+30 First, let's go to the dining room. Souichi and the others should be there.
+31 Aren't we going to Mizuki's room?
+32 Well then, Yurie, will you tell us your story?
+33 I am Yurie... Yurie Fujinuma. I lost my parents and was taken in by the Fujinumas, and I've lived in the Mill House ever since.
+34 My father... Kiichi Fujinuma was a strange man, but to me he was very kind...
+35 I was hardly ever allowed to go outside the mansion, but I never felt it as much of a hardship.
+36 It was... yes, about a month ago, I think, that something in the mansion changed.
+37 There was something uneasy in the air... An unearthly presence, perhaps. Something like that began to drift through the mansion.
+38 Before long, my father told me this.
+39 "Some guests are coming this year too. While they are here, you are to stay hidden. I shall tell them you have gone on a trip..."
+40 And so I came to be shut away in that room.
+41 But then Mr. Kuramoto told me that my father had disappeared...
+42 And at about the same time, I began to feel the presence in the mansion more and more strongly...
+43 And then, suddenly, the door of that room would not open any more.
+44 And that's when you realised that it was all because of the Nightmare?
+45 ...Yes. I seem to have the ability to sense the presence of the Nightmare...
+46 It was as if a bud that had been growing little by little had suddenly begun to grow faster and faster, and burst into flower at last.
+47 I see. "Nightmare amplifier" is a good name for it. Yurie, do you know of a man called Seiji Nakamura?
+48 Seiji Nakamura... I've heard the name.
+49 He's the one who designed the Mill House. And this Blue Mansion, and the Decagon House just now, too.
+50 And besides those, he seems to have built eccentric mansions all over the place.
+51 Then... the same thing that happened in the Mill House could happen in the others as well...?
+52 I think it's very likely.
+53 And the energy of the amplified Nightmare is being sent to the Last Mansion, so the story goes.
+54 The Last Mansion...?
+55 You can look at the database on the computer for the details.
+56 In any case, it seems that something dreadful will happen if the Last Mansion is completed.
+57 Chiori Nakamura... the only daughter of the late Seiji. She was the one who called us to this island.
+58 She was going to ask us to use our Power to prevent the completion of the Last Mansion.
+59 Yes. But then... somebody killed her.
+60 Right. Somebody killed her.
+61 And it was a locked-room murder, at that.
+62 A locked-room murder...
+63 ...That's right. It was a locked-room murder. ...But who? ...And how?
+64 So you could say that we're acting on her last wishes.
+65 To prevent the completion of the Last Mansion...
+66 ...So that's how it is.
+67 ...Um, isn't there some way I could help you all?
+68 Huh? Do you mean it? We couldn't ask for anythin' better. Right, everybody?
+69 It's true enough... Like us, Yurie does seem to have the Power to see nightmares.
+70 If you'd work with us, it would be a great help.
+71 All right! That's settled.
+72 You look happy, Mizuki.
+73 By the way... what shall we do now?
+74 We have to open the other doors in the Decagon House, don't we?
+75 And finding the keys for them is our next job.
+76 But I must say I'm tired. We've hardly had any rest.
+77 Shouldn't we get a good night's sleep first, and get our strength back?
+78 You're right. I'm sure Yurie's worn out too.
+79 You're all bein' mighty careful.
+80 There, there, everybody. I've grown more than any of you, an' I'll beat whatever monster comes along. So you can take it easy.
+81 And on that note, for tonight we'll have dinner and a bath and call it a day.
+82 How did it go?
+83 I can't find him anywhere.
+84 Nobody's seen him, and there's no sign that he's been walking about in the mansion...
+85 Oh, Souichi. When did you change back?
+86 Change back from what?
+87 Oh, no, nothing... More to the point, what shall we do?
+88 If he isn't in the mansion, all we can do is look for him outside.
+89 I suppose so. Though I don't think it's likely that he went out on his own...
+90 He was boasting of how much he's grown, after all. I just hope he hasn't done anything rash.
+91 Hey, you're up rather early today. That leaves only Mizuki.
+92 I wonder if Mizuki's still asleep. With Yurie here, I thought he'd be the very first to get up.
+93 Mizuki must be tired. I think we'd better let him rest a little longer.
+94 Hey, where are you going? It's almost breakfast time. Sit down and wait here.
+95 Mizuki's late.
+96 He is. ...I wonder if he's not feeling well.
+97 ...He's late.
+98 Shall I go and see how he is?
+99 Let's go. It'd be bad if he were lying there with a fever.
+100 Um, I'm coming too.
+101 Oh, then so am I...
+102 Tea in the dining room? Certainly. Go right ahead.
+103 The key to the boat? I haven't heard anything about it.
+104 Have you finished your meal? May I clear the table?
+105 Hello, everyone. Tonight's menu is built around fish from local waters.
+106 I caught the fish myself, so I can vouch for how fresh it is.
+107 Please look forward to it.
+108 The boat? I'm afraid I have no idea what you mean...
+109 Oh, busy, busy.
+110 Ah, good morning.
+111 This morning's menu is scrambled eggs, crisp fried bacon, and a salad of cured ham and vegetables.
+112 Don't worry. We still have plenty of food.
+113 How was your breakfast?
+114 Master Mizuki? I'm afraid I haven't seen him. But tell me, how was your breakfast?
+115 How was your breakfast?
+116 A maze? Where on earth is there such a thing?
+117 I have low blood pressure. So I'm no good at working in the morning...
+118 Oh, I really am no good in the morning. Maybe Master Mizuki has low blood pressure too?
+119 It's Mr. Kinugawa's room. He seems to be asleep already.
+120 It's Tamami's room. She seems to be asleep already.
+121 It's Orochi's room. She seems to be asleep already.
+122 It's Mr. Arima's room. He seems to be asleep already.
+123 It's Mr. Beppu's room. He seems to be asleep already.
+124 Master Mizuki isn't here? Maybe he went for a morning walk?
+125 A maze? I don't know anything about it.
+126 I'm no good with mazes. I get lost in no time.
+127 ^<Kinugawa's Room>
+128 Amazing. They're perfectly in tune.
+129 Well, they could even hear each other's <voices>, after all.
+130 I don't even feel like teasing them.
+131 It has an automatic playing device.
+132 Set it going?<15>Yes/No
+133 It's a sad melody. But there's something a little odd about it...
+134 A maze? ...Don't know.
+135 I've been calling to him all this time, but there's no response at all.
+136 In the Mill House, Mizuki was the only one who answered when I called...
+137 Um, is that some sort of telepathic ability?
+138 Well... I wonder.
+139 The Mill House? There's nothing like that on this island.
+140 .........
+141 Don't know.
+142 To the Mill House in Okayama? Oh, you're joking...
+143 The key to the boat? No, I don't know anything...
+144 Everyone is already in the dining room.
+145 Master Mizuki? Oh, the one who talks in dialect. Well... I haven't seen him.
+146 What? He's disappeared?
+147 I see. How awful.
+148 What? Where Tamami is?
+149 At this hour, I think she'll be cleaning over by the servants' rooms.
+150 Did you find the one who talks in dialect?
+151 He's nowhere to be found.
+152 I know, let's meet in the dining room later.
+153 It's Souichi's room. He seems to be asleep already.
+154 It's Mizuki's room. He seems to be asleep already.
+155 It's Miruko's room. She seems to be asleep already.
+156 It's Yurie's room. She seems to be asleep already.
+157 It's locked. Is Mizuki still asleep, I wonder?
+158 Mizuki, are you there? Mizuki!
+159 ...That's odd. There's no answer.
+160 Hey, Mizuki, aren't you there?
+161 Mizuki? Are you still asleep?
+162 Mizuki, are you all right? Aren't you feeling well?
+163 ...Hmm. No answer even when Yurie calls? That's strange.
+164 Shall we go in?
+165 It won't open. It's locked.
+166 It won't open? I see. So it won't open.
+167 Right, right. Leave it to me.
+168 Hey, hey. If you go around breaking down doors, Mr. Kinugawa will be angry with us.
+169 That's right. There should be a master key, so if we borrow that...
+170 What? How boring.
+171 Um... What was that just now?
+172 Hm? Did something happen?
+173 It's a kind of illness. You'd better not take too much notice.
+174 Is somebody ill?
+175 Right, I see. Then I'll go and borrow the master key from old Kinugawa. You wait here.
+176 I've got it. The master key.
+177 I think I saw Beppu go in over by Chiori's room just now... Did you ask him about Mizuki?
+178 Mizuki isn't here.
+179 You got Simenon's Bangle!
+180 You got the Panorama Bangle!
+181 ^<Souichi's Room>
+182 ^<Miruko's Room>
+183 And that night, just as always, I had a nightmare again...
+184 Let me put in order what's happened so far.
+185 ...When I came to, I had been washed up on the shore of Tsunojima. And I'd lost my memory...
+186 From the letter I was carrying, I found out that my name is <0c01> Koga...
+187 ...The three guests I met in the Blue Mansion on Tsunojima.
+188 Souichi Akagi. Miruko Kawaguchi. Mizuki Kitahama.
+189 They said that they, like me, had been invited by the master of the mansion, Chiori Nakamura.
+190 Then Chiori Nakamura appeared before us, with a story that was hard to believe...
+191 The mansions designed by her father, Seiji Nakamura, are Nightmare amplifiers, she said...
+192 Because of them, the real world is now in danger of coming to an end, she said.
+193 And to prevent that, we were needed, who have the Power to see nightmares, she said...
+194 But before she...
+195 before she could tell us everything, somebody killed her.
+196 In her bedroom, a locked room...
+197 In the commotion when the body was found, Souichi's second personality appeared... The great detective Ranko Edogawa.
+198 She had the door of the murder scene taped up, and sealed the room...
+199 ...In the database on the computer, we learned the secret that Chiori had been about to tell us.
+200 About Seiji Nakamura's mansions across the country. And... about the dreadful Last Mansion...
+201 We went to the other mansion that stands on the island, the Decagon House.
+202 There Souichi's third personality appeared... The masked wrestler Thunder Tiger.
+203 When we opened one of the locked doors in the Decagon House, there was a Path that led to the Mill House...
+204 The mansion that Kiichi Fujinuma had Seiji Nakamura build for him... The Mill House.
+205 We entered the Nightmare Worlds, fought monsters...
+206 and got the Nightmare Tablet, which is said to have been sending energy to the Last Mansion, wherever that stands.
+207 ...Yurie Fujinuma, the beautiful girl we rescued from a hidden room in the Mill House. Mizuki says he met her once, long ago...
+208 And we came back to Tsunojima, bringing Yurie with us.
+209 ...Now I can't help but believe what Chiori Nakamura told us about the Nightmare.
+210 But... there's still so much I don't understand.
+211 Who killed Chiori? How did the killer escape from that locked room?
+212 Where is the Last Mansion? Can't we go home from here until we prevent its completion?
+213 And when in the world will I get my memory back?
+214 What will you do?<15>Go to sleep now/Stay up a little longer
+215 Hmm. Somebody has slept in the bed, all right.
+216 Waah!
+217 Now it's Ranko? Honestly, you do pop up without warning.
+218 I don't come out because I want to. When there's a suspicious case, I react all by myself. It can't be helped, can it?
+219 U-um... What is going on?
+220 Souichi has a multiple personality, and even his body changes to match.
+221 It's a bit unusual, but he won't do you any harm, so don't worry.
+222 Now that's a fine way to put it. I'm not a wild beast in a zoo, you know.
+223 ...Oh well. Anyway, look at the state of this bed.
+224 The sheets and blankets are in disorder. And it's still warm, if only faintly...
+225 I expect Mizuki was sleeping in this bed until about daybreak.
+226 Then... where did he go after that?
+227 For a morning walk?
+228 It's a little hard to imagine that he went out alone without telling anyone.
+229 If he'd asked Yurie to go with him, now that I'd understand.
+230 U-um...
+231 Then he must be somewhere in the mansion.
+232 He must be.
+233 There's nothing else for it. Let's split up and look for him.
+234 So before we look for the key to the next Path, we have to look for Mizuki. What a lot of trouble he is.
+235 I'll start looking around here.
+236 Then I'll try the south side of the first floor, by the sunroom.
+237 Yurie, you take the ground floor, please.
+238 All right. I'll go and look around the music room.
+239 Oh, and <0c01>, ask the people of the house about Mizuki, too.
+240 ^<Mizuki's Room>
+241 Just as Ranko said, the bed is still warm, if only very slightly.
+242 The sheets and blankets are in disorder... So Mizuki was sleeping here.
+243 He got up before we did, and left the room.
+244 Where can he have gone?
+245 There doesn't seem to be anything unusual.
+246 ^<Yurie's Room>
+247 The door has been sealed with packing tape. There's nothing suspicious.
+248 Mizuki? ... Don't know.

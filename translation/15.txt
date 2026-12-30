@@ -1,0 +1,64 @@
+1 <1601>Which data do you want to see?<15>Battle tips/Save points/Nightmare Crystals/Joint magic/Baku Crystals/Baku Map/Party formation/None
+2 <1601>You can do more damage by attacking a monster from the side or from behind./Use the "Move" command to get round it.
+3 <1601>However, when you are too close to the monster, you cannot get all the way behind it in a single move.
+4 <1601>The "Defend" command reduces the damage that you take from enemies. If you choose it twice in a row, it has an even greater effect.
+5 <1601>Inside the mansions, you can save only in the places where the mark of an open book floats in the air. In some of them you can also rest (all HP and NP are restored).
+6 <1601>In the Nightmare Worlds, you can save only in the places with a green or blue hexagon mark.
+7 <1601>At a green point you can both rest (all HP and NP are restored) and save, but at a blue point you can only save.
+8 <1601>These are items that you find in the Nightmare Worlds. There are eight kinds, a to g and z./By combining them at a Fusion Point, you can make all sorts of items.
+9 <1601>These are special attack spells that can only be learned by fusing Nightmare Crystals. They can be used only when two or three characters in the party have learned the same spell./In spite of these limits, they are a good deal more powerful than ordinary magic.
+10 <1601>In the Nightmare Worlds, there are Baku Crystals to serve as landmarks./A crystal is blue at first, but each time a character touches it, it changes from blue to yellow to red. If you touch it when it is red, it goes back to blue.
+11 <1601>Once you get the Baku Map, you can display a map in the Nightmare Worlds, too./To display the map, choose the "Map" command, or press the SELECT button.
+12 <1601>The meaning of each mark is shown at the top left of the map. You can turn this on and off with the circle button./The crystals on the map change colour along with the real ones in the Nightmare World.
+13 <1601>When there are five or more people in the party, you can use the "Party" command to change the order and choose the active members./Only the first four can take part in battle.
+14 <1601>Which one shall I read?<15>1: Seiji Nakamura/2: The Blue Mansion/3: The Decagon House/4: The Power of Nightmare/5: Function of the Mansions/6: The Mill House/7: The Labyrinth House/8: The Doll House/9: The Clock House/10: The Nightmare Forest/11: The Last Mansion/None
+15 <1601>1: Seiji Nakamura
+16 <1601>An architect who was called a singular genius. Known for having built eccentric mansions, each with a design all its own, across the country. It is said that the buildings he designed often had some kind of trick built into them, such as hidden rooms and secret passages.
+17 <1601>He lived in the Blue Mansion on Tsunojima with his wife Kazue and his only daughter Chiori, but burned to death two years ago when the mansion caught fire. His wife Kazue died in the same fire. Chiori escaped.
+18 <1601>2: The Blue Mansion
+19 <1601>The popular name of Seiji Nakamura's residence on Tsunojima, an island off the east coast of Kyushu. A Western-style mansion, designed and built by Seiji himself twenty years ago, with "blue" as the motif of the whole. Burned to the ground two years ago in an accidental fire. Later rebuilt exactly as it was before by Chiori Nakamura, who had escaped.
+20 <1601>3: The Decagon House
+21 <1601>The annex to Seiji Nakamura's residence on Tsunojima. Like the Blue Mansion, it is a Western-style house designed by Seiji himself. As its name suggests, the whole building is a regular decagon when seen from the sky. This building now holds within it a space that transcends the laws of reality. When one with ties to it, and with the Power, opens the door, there a Path shall be born.
+22 <1601>4: The Power of Nightmare
+23 <1601>The source of Reality is people's Illusion, and the source of the Nightmare, too, is people's Illusion. The essence of the Nightmare is the Power to be free of a fixed Reality. It is a Power that every person has.
+24 <1601>The Power to resist Reality, the Power to make reality nothing, and even the Power to alter reality... Often, however, these are kept locked up inside people by the pressure of institutions that seek to stabilise Reality as an unshakable thing.
+25 <1601>5: Function of the Mansions
+26 <1601>Some of the mansions Seiji Nakamura designed have the function of taking in people's Nightmares as Power. The Nightmares taken in are amplified by the mansion, at times greatly distorted... and in time another space will be formed, one that might be called the Nightmare World.
+27 <1601>The mansions believed to have this function to a marked degree are the following four./The Mill House/The Labyrinth House/The Doll House/The Clock House
+28 <1601>6: The Mill House
+29 <1601>Stands in the mountains of Okayama Prefecture. Designed by Seiji Nakamura at the request of Kiichi Fujinuma, son of the visionary painter Issei Fujinuma. Its name comes from the enormous triple waterwheel built onto the building.
+30 <1601>7: The Labyrinth House
+31 <1601>Stands near the tip of the Tango Peninsula. Designed by Seiji Nakamura at the request of the mystery writer Yotaro Miyagaki. Its name comes from the complicated maze built inside the building.
+32 <1601>8: The Doll House
+33 <1601>Stands on the outskirts of Kyoto City. Designed by Seiji Nakamura at the request of the doll maker Koyo Hiryu. Its name comes from the many dolls placed all over the building.
+34 <1601>9: The Clock House
+35 <1601>Stands on the outskirts of Kamakura City. Designed by Seiji Nakamura at the request of Michinori Koga, chairman of Koga Precision Clocks. Its name comes from the shape of the building, which looks like an enormous pendulum clock when seen from the sky, from the clock tower built beside it, and from the many antique clocks collected inside.
+36 <1601>10: The Nightmare Forest
+37 <1601>If the influence of the Nightmare goes on growing, the forest of Tsunojima can be expected to turn half into the Nightmare World. Nightmares of every kind will take the shape of monsters and appear in the forest. In time, even the Legendary Killer may come to haunt it.
+38 <1601>11: The Last Mansion
+39 <1601>The Last Mansion is a mansion designed by Seiji Nakamura in the last years of his life. It is said to be the ultimate Nightmare amplifier, but the details are unknown. The energy of the Nightmare, absorbed and amplified in mansions across the country, is said to be sent to the Last Mansion through the Nightmare Tablets.
+40 <1601>The Last Mansion feeds on that energy, growing towards completion. When the Great Nightmare is released from the completed Last Mansion, the real world will lose its present form entirely.
+41 Instructions
+42 If the elevator is out of order, inspect the control room in the basement.
+43 (How to enter the control room) When the white lovers embrace in the courtyard, "Love" shall open the door.
+44 (How to inspect) Turn the switches OFF once, and then turn them ON.
+45 "Still the swaying of Libra. With all of the stars, make it level. Then the last door shall open."
+46 <1601>Floppy 2
+47 <1601>"The Secret of the Nightmare Forests"
+48 <1601>In the two Nightmare Forests on Tsunojima, all of the monsters up to the level that fits your progress in the game will appear at random./Use this to raise your levels, or to complete the Monster Book.
+49 <1601>"How to Conquer the Labyrinth House"
+50 <1601>Welcome to the Labyrinth House, said to be the hardest part of this game./Once you set foot in it, you are sure to think, "I'd never, ever want to live in a house like this!"
+51 <1601>The maze in the house is very complicated, but it is built so that if you keep your right hand or your left hand on the wall, you will get round to every room. When you have the plan, you can also call up the map with the SELECT button. To reach the place you want, go by the red mark that shows where you are, and by the compass.
+52 <1601>"How to Conquer the Killer"
+53 <1601>The Killer who sometimes appears in the two Nightmare Forests is next to impossible to beat in a fair fight. To retreat is probably the wise thing to do, but if you equip a certain item, it may have a surprising effect...?/But even if you do manage to beat the Killer, after that there is still...!
+54 <1601>"How Many Do You Know?"
+55 <1601>Scattered throughout this game are a great many ideas, large and small, taken from mystery stories of all ages and countries./Now, how many of them will you recognise?
+56 <1601>Which data do you want to see?
+57 Hard disk
+58 Floppy 1
+59 Floppy 2
+60 Floppy 3
+61 Floppy 4
+62 Floppy 5
+63 Floppy 6
+64 None

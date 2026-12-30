@@ -1,0 +1,636 @@
+1 Progress flag<15>From the start/Sawako, Rintaro/After event A/Upstairs + all mannequins seen/After Maya joins/Candle lit/Coffin/After freeing nightmare/Free
+2 Rika is<15>With us, after Maya event/With us, before Maya event/Not here
+3 Choose area<15>Don't choose/Door to Japanese house/Upstairs passage/Kitchen/Storehouse/Japanese house passage/Cherry tree/Buds/Mostly out/Flowers/Full bloom/Lounge
+4 Woof.
+5 Woof, woof.
+6 Neither of them speaks human language any more.
+7 So the influence of the Nightmare is gone.
+8 But Maya is still...
+9 Oh well. We've got a new friend.
+10 Meooow...
+11 Meow.
+12 So we're going back to Tsunojima again.
+13 I expect so. But there's only one mansion left...
+14 The Clock House...
+15 Let's go, <0c01>.
+16 ...Oh, yes.
+17 <0c01>, we can't go outside until we've found the Nightmare Tablet.
+18 That cherry tree is...
+19 Why, Souichi! If it isn't Souichi!
+20 Did you only just get here? Is your business in Kyushu finished?
+21 Hello... Mother.
+22 It isn't exactly finished. How can I put it...?
+23 But how did you get in here? Nobody can go in or out of this house any more.
+24 I'll explain it all later... We can, well, get in. We just can't get out...
+25 We? ...Oh, you've brought some friends with you.
+26 Let me introduce them. This is <0c01>, and
+27 this is Yurie.
+28 Um, hello.
+29 How do you do? I'm Yurie.
+30 Thank you for being so good to Souichi. I'm his mother, Sawako.
+31 Well, this is a rare thing. Souichi, bringing friends home with him.
+32 Now, now, we can't stand around talking in a place like this. Please, come this way.
+33 This is room <1-D>.
+34 This is room <1-C>.
+35 This is room <1-B>.
+36 This is the <Lounge>.
+37 This is the <Caretakers' Room>.
+38 We know Mr. Akagi... I mean, Mr. Souichi Hiryu.
+39 Souichi Hiryu? Ah, the new landlord...
+40 I'm Kuratani. I do research in biology at graduate school, and now I can't get out any more. It's a real problem.
+41 The telephone doesn't work, either, and on top of that they say there are strange monsters in the house over there...
+42 Monsters, I ask you. I can't believe in anything so unscientific.
+43 Is this everyone who lives in the Ryokuei Apartments?
+44 So it seems.
+45 What shall we do now?
+46 Hmm. With Souichi the way he is... I suppose we'll just have to search the house over there by ourselves.
+47 Who might you be?
+48 Hiryu... Ah, the landlord.
+49 Then can we go outside again now, I wonder?
+50 No, not yet, I'm afraid...
+51 I see. That is a nuisance. Like this, I can't go to my massage jobs.
+52 What a nuisance, what a nuisance...
+53 I have to go and get the shovel soon.
+54 There are boards nailed firmly across it. It seems to be locked, too.
+55 This is just when we need Thunder Tiger.
+56 You used the Nail Puller!
+57 Phew... The boards are off at last.
+58 You used the Doll House Key!
+59 Meow.
+60 Thank you for opening it, meow.
+61 To think there was a trick like that in this mannequin.
+62 Yes. So that's why they've been put all over the house.
+63 It's a mannequin. Why is something like this standing in a place like this?
+64 What a strange mannequin. It has no face... And besides, the hips are missing.
+65 <0c01>, shall we go back? I'm worried about Souichi.
+66 There were mannequins like this in other places too, weren't there?
+67 I wonder if we ought to look at all of them.
+68 I wonder if Souichi's father made this doll too.
+69 It's creepy, isn't it?
+70 Souichi's mother or the caretakers might know something about it.
+71 It has no face, but nothing seems to be missing. It bothers me, though.
+72 It's a mannequin with no face. Nothing seems to be missing, but...
+73 Oh? This is...
+74 It looks as if it comes off.
+75 What's this?
+76 It looks like... a candlestick.
+77 A candlestick... You put a candle here?
+78 Look, there are some traces where wax has dripped...
+79 I've put in the candle, but there's nothing to light it with.
+80 There's not much use in just a match.
+81 Let's light the candle and see.
+82 Hello. I'm Takemaru, woof.
+83 Did you look at the cherry tree in the courtyard yet? There's something fishy about that tree, woof.
+84 I have to hurry and borrow a shovel from the caretaker.
+85 I have to go and get the shovel.
+86 We can go outside again. The people from the apartments were so happy, they all rushed out...
+87 I wonder why everything's suddenly back to normal?
+88 Well, I wonder why.
+89 What are you going to do now, Souichi?
+90 I'm going out again for a while. There's something I still have to finish.
+91 ...I see.
+92 This is your house now, so you can come home whenever you like.
+93 I know. When I've got this trouble out of the way, I'll come home, I promise.
+94 Take care, Souichi.
+95 I will. See you.
+96 Oh, young Master Souichi. What a fine man you've grown into.
+97 My, young Master Souichi, you look ever so much better... I'm so glad.
+98 You got Golem's Wrath!
+99 ^<Caretakers' Room>
+100 And who might you be?
+101 Oh my, friends of young Master Souichi's?
+102 Is the young master here?
+103 Yes. He was with us until just now, but he suddenly said he felt ill...
+104 Oh my, that's terrible.
+105 So we still can't go outside. Honestly, what on earth's going on?
+106 What, the mannequins? The master made those. There are two of them in the house over there, too.
+107 Mind how you go.
+108 How was it in the house over there? You saw the nasty monsters, I'll bet.
+109 Oh, young Master Souichi. How you've grown...
+110 Mind the monsters.
+111 A shovel? There are some in the storeroom upstairs, just take them.
+112 Oh yes, that room's locked, isn't it? Here, take this with you.
+113 You received the Storeroom Key!
+114 You're friends of young Master Souichi's? How did you get into this house?
+115 Can we go outside again?
+116 We can't...? Honestly, what on earth's going on?
+117 ...What is it?
+118 I hear there are monsters in the house over there?
+119 Well, yes... Ever since Mrs. Sawako got here, some nasty things have been turning up there.
+120 And so we made it so that none of the doors that lead there can be opened...
+121 We'd like to go over there. Couldn't you lend us the key?
+122 What? I think you'd better not.
+123 We'll be all right. We have the Power to fight those monsters.
+124 Please.
+125 ...Well, if you put it like that...
+126 You got the Doll House Key!
+127 And this, too. Here, a nail puller. You'll need it to get the boards off.
+128 You got the Nail Puller!
+129 Yes, that's right. Ever since Mrs. Sawako got here, some nasty things have been turning up there.
+130 I wonder what's the matter with the young master.
+131 My, young Master Souichi. Are you feeling better now?
+132 A shovel? There are some in the storeroom upstairs, so please help yourselves.
+133 You got the Plan of the Doll House!
+134 You got Gaia's Ring!
+135 ^<Lounge>
+136 ...A dog.
+137 Oh... This is...
+138 <0c01>? What's the matter?
+139 ...Oh, no... I'm all right.
+140 But this dog, does it belong to somebody, I wonder? Or...
+141 Woof!
+142 I'm Takemaru the dog, woof. I strayed in from outside, and now I can't get out any more, woof.
+143 Waah! The dog... talked?
+144 Maybe this is the influence of the Nightmare too.
+145 Be careful, woof. There are some scary things around, woof.
+146 Scary things... You mean the monsters of the Nightmare?
+147 That's right, woof.
+148 Now, Souichi, please explain it all to us. If you don't, we'll never know what's what...
+149 All right, all right. Don't be in such a rush.
+150 As you already know, my old man... Koyo Hiryu was a doll maker they called a genius.
+151 That storehouse just now is where my old man had always had his workshop. And...
+152 the truth is, I used to... When I was very small, my old man taught me, and I made dolls too.
+153 Whaaat!? You, Souichi?
+154 Hey, hey, what's that? You needn't be so surprised about it.
+155 No, I mean... making dolls is a very delicate thing, isn't it? I just thought it was a bit unexpected.
+156 Delicate, eh...? I don't think you'll find many people as delicate as I am.
+157 Hmm, I wonder...
+158 Never mind. Let me go on.
+159 So anyway, I started making dolls, but before a year was out, I was made to stop.
+160 My old man told me never to make dolls again...
+161 Why would your father do that?
+162 He was jealous.
+163 Jealous?
+164 What do you mean?
+165 He was jealous of my talent.
+166 My old man saw that his own son had a greater talent than he had himself. And he couldn't stand it.
+167 So he forbade me to make dolls. On the face of it, he gave me all sorts of other reasons...
+168 But as a child, I had no way of knowing what was really in his mind.
+169 I was suddenly told to stop, and it was quite a shock.
+170 It was after that that my mum got me into a children's theatre company.
+171 By your mum, you don't mean Sawako?
+172 No. I mean my real mother. Her name was Towako...
+173 She was an actress, and the world knew her by her stage name, Ayame Josaki...
+174 Ayame Josaki? Isn't that...
+175 The legendary actress who died so young?
+176 She was your mother, Souichi?
+177 She was a beautiful, gentle mother...
+178 ...And so I joined the company and started acting...
+179 But on the other hand, I still couldn't let go of making dolls. So after a while...
+180 I started making a doll in secret, behind my old man's back. And what came of it...
+181 was Maya here. It took me about two years to finish her.
+182 I was born when Souichi was ten years old.
+183 Oh yes, that's right.
+184 At the age of ten, I'd caught up with my old man. As you can see, Maya is a superb doll. Isn't she?
+185 Yes, she certainly is...
+186 I think she's a wonderful doll.
+187 Thank you.
+188 But then... my old man found out about Maya.
+189 He was mad with rage, and took Maya away from me... And he threw me out of this house.
+190 I was sent to live with my Aunt Sawako in Shizuoka. And from then on, I was never called back to this house...
+191 I expect my old man was badly shaken when he saw the doll I had made.
+192 They say he threw himself into making dolls even more than before. As if he were possessed by something...
+193 And then my mum fell ill. But there was nothing in his head except making dolls.
+194 My mum had... a serious illness, with no hope of recovery. And yet he...
+195 he never once went to see her in hospital, they say.
+196 Even as she lay there in her bed, wasting away day by day, she went on worrying about him...
+197 In the end... my mum died in the hospital. My old man wasn't there even in her last hour.
+198 That's the kind of man he was, Koyo Hiryu. A genius of a doll maker, my foot. A genius...
+199 I saw him at my mum's funeral, and never met him again.
+200 Many years went by. I'd almost forgotten about him, and about this house. And then...
+201 You got word that your father had died.
+202 Right. And so Mother... my Aunt Sawako and I were going to move back to this house together...
+203 And just at that point came that letter from Chiori Nakamura.
+204 I couldn't make up my mind for quite a while, but what it said in that letter bothered me, so...
+205 I had Aunt Sawako go to Kyoto ahead of me, and I set out for Tsunojima.
+206 That's about it, in short. Will that do?
+207 I think I understand it now. But... then the Nightmare that nests in this Doll House is...
+208 The core of the Nightmare is probably what was in Koyo Hiryu's mind. That man's abnormal passion to make a perfect doll...
+209 It's much the same as with Yotaro Miyagaki in the Labyrinth House.
+210 Souichi...
+211 Don't worry about it. I don't have the slightest bit of affection for my old man. So...
+212 there's no need to hesitate. We'll march into the Nightmare World and smash its boss. And that'll be that.
+213 Right, Maya?
+214 Souichi, you're...
+215 You're still trying to look away.
+216 The reality that you see is the reality that you want. What you don't try to see, you can't see. You only see what you wish to see.
+217 ...That's what reality is, for each of us.
+218 Hey, Maya. What are you talking about?
+219 I won't say any more than this. It's no good unless Souichi finds out for himself.
+220 What are you trying to say, Maya?
+221 I'm always by your side, Souichi. I want you to remember that.
+222 I'm always by your side. To help you, Souichi, solve your problem for yourself.
+223 What do you mean, Maya? Hey, Maya?
+224 She's gone quiet.
+225 I wonder what she was trying to say.
+226 Well now... She said something about me having to solve the problem myself.
+227 Fine. Then I'll solve it, with my own two hands.
+228 Come on, let's go. We have to do something about the Nightmares in this house.
+229 We're going to look for the way into the Nightmare World, aren't we?
+230 Right. Come on, let's go.
+231 I'm Takemaru the dog, woof.
+232 There are monsters about, woof. Be careful, woof.
+233 You got a Super HP!
+234 You got Indra's Cry!
+235 There's something fishy about that place. Have a look at it.
+236 Oh... There's a hidden cupboard here. There's something in it.
+237 You got Knox's Bangle!
+238 There's nothing left in there.
+239 The cherry tree is in full bloom.
+240 What's going on? The cherry tree is in full bloom.
+241 This is what they mean by "blooming out of season". How can that be?
+242 Oh... Look, please. The ground there, I think it's raised a little...
+243 The cherry tree is in full bloom. And the ground under the tree is raised a little.
+244 There's something fishy about this place.
+245 What's the matter, Maya? What do you say is there?
+246 Dig here.
+247 <0c01>, could you go to the old caretaker and borrow a shovel or something?
+248 All right.
+249 I wonder what's there.
+250 Go and borrow a shovel from the old caretaker.
+251 I wonder what's in it. Shall we have a look?
+252 I wonder what's inside.
+253 Hey, where are you going?
+254 Well then... shall we open it?
+255 One, two, three!
+256 It's empty...
+257 There are white lines drawn in it. It's almost like...
+258 the outline of a person. Now what...?
+259 So there's nothing... But then, what are these white lines?
+260 It's empty.
+261 The coffin is empty.
+262 There are white lines drawn on the bottom. They look like the outline of a person...
+263 You laid out the parts of the doll inside the white lines!
+264 ^<Yufuin's Room>
+265 Hm, I sense someone. Is it you, Mrs. Sawako? I've only just given you a massage.
+266 What a nuisance. Like this, I can't go to my massage jobs.
+267 Oh, there seem to be more of you now. I may not be able to see, but I can sense it.
+268 Is there anyone among you with stiff shoulders? If you like, I'll give you a massage.
+269 Have a massage?<15>Yes/No
+270 I see. If ever you want one, please come any time.
+271 I see.
+272 Whom shall I massage?<15><0c01>/Souichi/Yurie/Maya
+273 Then please lie down over there.
+274 Mm-hm. You're rather stiff. There... we go.
+275 ...That felt good.
+276 You're a doll, and yet a massage feels good?
+277 Yes. It feels good.
+278 That's a strange thing.
+279 Oh, and who are you?
+280 We know Mr. Souichi Akagi...
+281 Souichi Akagi?
+282 Um, well, I mean Mr. Souichi Hiryu.
+283 Ah, the landlord...
+284 The landlord?
+285 He owns these apartments, doesn't he? Mr. Souichi Hiryu.
+286 The last owner died last month, you know.
+287 And afterwards the caretaker said, "His son's coming back to inherit it"... That's Mr. Souichi, isn't it?
+288 Yes...
+289 Oh, I haven't introduced myself. I'm Rintaro. I live upstairs here, in room <2-E>.
+290 I'm a writer, in my own small way. People call me "the anguished author".
+291 If the owner's here, that's just as well. I think I'll ask him to let me change rooms.
+292 My room faces an unlucky direction, you see, and I can't get on with my manuscript.
+293 I see. Your manuscript.
+294 Um... Rintaro, doesn't it bother you that you've been locked up in this house?
+295 Locked up?
+296 Nobody can go in or out of this house any more.
+297 Hmm...
+298 So the editors have resorted to force at last.
+299 I haven't been writing, so I suppose the editors have sealed off the whole building. That must be it.
+300 They can lock me in, they can whip me, but if I can't write, I can't write.
+301 My anguish is deep. ...And now, excuse me.
+302 This is room <1-F>.
+303 This is room <1-E>.
+304 This seems to be the door that leads outside.
+305 It won't open.
+306 ^<Sawako's Room>
+307 Now, now, please sit down.
+308 Why are you in this room? The Hiryus used to live over there, in the Japanese house...
+309 The thing is... there are things there. And so...
+310 There are... what?
+311 You may not believe me, but there are some sort of creepy monsters...
+312 And so we couldn't live there any more, and there were a few empty rooms in the apartments here, so I took this one...
+313 After I'd seen you off in Shizuoka, Souichi, I came here just as we'd planned.
+314 And no sooner had I got here than none of us could leave the grounds any more...
+315 I have no idea what's going on...
+316 Hmm. There are monsters, and nobody can get out... There's no mistaking it.
+317 And is that why the front door over there was boarded up?
+318 Yes, that's right. The door in the hallway that leads there has been done the same way.
+319 I didn't feel safe with just a lock, so I asked Mr. Teramachi to nail boards across it.
+320 Teramachi... Oh, the old caretaker.
+321 Anyway, we'll have to take off those boards later and go over there.
+322 It's dangerous, Souichi.
+323 Don't worry. We're used to this sort of thing by now.
+324 ...Oh yes, I must make you some tea. How thoughtless of me.
+325 What does this mean, Souichi?
+326 There's no doubt that this is the Doll House, is there?
+327 We came flying here from the Decagon House, so there can't be any mistake. This is the Doll House.
+328 But I never thought...
+329 You knew this house already, didn't you, Souichi?
+330 I should say I did. This is... the house I used to live in, long ago.
+331 Whaat?
+332 In those days, nobody called this house the Doll House.
+333 That's why it didn't ring a bell, even when we read that database.
+334 The doll maker Koyo Hiryu, though... I knew right away who that was.
+335 I thought that the Doll House must be some other building, one that he'd built to show the dolls he had made...
+336 That was my vague idea of it, but it seems I was wrong. This... This house is the Doll House.
+337 Um... This Koyo Hiryu, what is he to you, Souichi?
+338 ...He's my old man.
+339 Your father?
+340 But you have a different surname...
+341 Didn't I tell you? "Souichi Akagi" is my stage name. My real name is Souichi Hiryu.
+342 Koyo Hiryu was... a doll maker they called a genius. He died about a month ago, though.
+343 ...I see.
+344 Your mother said something about having only just come here from Shizuoka...
+345 I left this house when I was a child. I've lived in Shizuoka with Mother... with her, ever since.
+346 She's the one who brought me up. She's my real mother's younger sister... my aunt, that is.
+347 Then your real mother is...?
+348 She... My mum's name was Towako...
+349 ...She's dead. She died a long, long time ago... when I was still small.
+350 ...Um, how old were you when you left this house, Souichi?
+351 Let me see... I think I was here until just before I went to middle school.
+352 In those days I was still a child actor... And then...
+353 Hm...?
+354 What's the matter?
+355 No... Sorry. It's nothing.
+356 Well, anyway, there seems to be no doubt that this Doll House, too, is being eaten away by the Nightmare.
+357 So there's a Nightmare World here, and somewhere in it there's a Nightmare Tablet.
+358 Yes. And I suppose the question is, what's the core of this mansion's Nightmare?
+359 Unngh...
+360 What's wrong?
+361 ...Hm? O-oh...
+362 I'm sorry, but let me have a rest on my own for a while.
+363 I wonder what's the matter with Souichi.
+364 Oh, where's Souichi?
+365 He said he wanted to rest for a while, and went out. He didn't look too well.
+366 My... I hope he's all right. I'll go and see how he is.
+367 Oh, Rika. What happened to Souichi?
+368 He said that he didn't feel well, and withdrew.
+369 When somebody isn't well, it's a doctor's turn, and so I came out... But there wasn't really much sense in it.
+370 No, there certainly wasn't.
+371 Well then, shall we go?
+372 Pardon? Where are we going?
+373 To find the way into the Nightmare World, of course. And then the Nightmare Tablet...
+374 That is what we came here for, isn't it?
+375 It is... Oh, but this is awkward.
+376 What's the matter?
+377 The thing is, we found a strange doll in the storehouse over there.
+378 A strange doll?
+379 It talks. And it asked us to bring Souichi...
+380 Let us go.
+381 Huh? But...
+382 Let us go to that doll, in any case.
+383 Oh, Souichi. Are you feeling better now?
+384 Sorry, Mother. I'm all right now.
+385 You've come back to this house after such a long time, and I expect you've remembered all sorts of painful things.
+386 It was all so long ago. You mustn't brood over it too much.
+387 He hasn't said a word all this time.
+388 Are you all right, Souichi? Don't you feel well?
+389 What, the mannequins? They're the work of Souichi's father. There are eight of them in all, here and there in the house.
+390 Young Master Souichi, what's the matter with you?
+391 Souichi?
+392 He said not to worry, and went out just now... I wonder if he really is all right.
+393 ^<Kuratani's Room>
+394 Waah! The doll talked!
+395 I've got an experiment half finished. I want to get to the laboratory soon...
+396 What am I to do? When will we be able to get out?
+397 I'm Kuratani. I do research in biology at graduate school...
+398 I can't get out any more. It's a real problem.
+399 By the way...
+400 Which do you like better, dogs or cats?<15>Dogs/Cats
+401 Dogs.
+402 I see, so you like dogs too. As a matter of fact, so do I.
+403 Yes. I don't really know why... Somehow, I just had that feeling.
+404 In that case, I'll give you this.
+405 You got a Copper Horns!
+406 Is it all right? Isn't this something precious to you...?
+407 It's hard to keep a pet when you live in an apartment. I'd be happy for you to have it.
+408 Cats.
+409 I see, so you like cats. I prefer dogs, myself.
+410 You got the Panorama Hat!
+411 It's the door to the storehouse.
+412 You used the Storehouse Key!
+413 It's the door to the storehouse. But it's locked.
+414 What a strange mannequin. It has no face... And besides, the belly is missing.
+415 You got the Matches!
+416 Now we can put a candle on that mannequin.
+417 Yes. Let's go to the mannequin.
+418 If I remember rightly... it was in the hall on the ground floor, wasn't it?
+419 But to think that Maya had an ability like this.
+420 There may be something hidden in the other rooms as well.
+421 I'm Pote, meow.
+422 Did you look at the empty glass case yet? There's something fishy about that case, meow.
+423 This seems to be... the front door.
+424 <0c01>, we haven't found the Nightmare Tablet yet.
+425 There's something fishy about this case.
+426 But it's empty...
+427 I can see it. It's not empty.
+428 That's all very well, but...
+429 I'll make it so that everyone can see it.
+430 There's a big glass case standing here.
+431 I wonder what it is.
+432 This doll looks a lot like Rika.
+433 Who's Rika?
+434 This is the way in.
+435 This doll looks a lot like Tenku.
+436 Who's Tenku?
+437 It's crammed with all sorts of things.
+438 A mop and a bucket, candles, a torch...
+439 Take something along?<15>Yes/No
+440 Which one?<15>Mop/Bucket/Candle/Rope
+441 <0c01>, I don't think we need any more mops...
+442 You got the Mop!
+443 <0c01>, we don't need two of them, do we?
+444 <0c01>, I don't think we need any more buckets...
+445 You got the Bucket!
+446 We don't need any more...
+447 You got a Candle!
+448 <0c01>, I can't carry any more.
+449 You got the Rope!
+450 ^<Storehouse>
+451 Amazing... It's full of dolls. This must have been the workshop of Souichi's father.
+452 It's a doll. Did Koyo Hiryu make all of these?
+453 It's a doll. How wonderfully delicate... It looks almost alive.
+454 It really does. As if it might start moving any moment.
+455 Just now, this doll...
+456 I thought I saw this doll move... Maybe it's just my imagination.
+457 I thought I saw it move, too...
+458 ............ ...ichi. ...Bring me... ...Souichi...
+459 The doll talked! Is this the influence of the Nightmare too?
+460 It said, "Bring me Souichi".
+461 Why...?
+462 Let's fetch Souichi, anyway.
+463 There's no doubt that this doll talked just now.
+464 I saw it too. Just now, it certainly...
+465 Rika? Please let Souichi come out, quickly.
+466 It's not so easy as that.
+467 Our personalities don't change over because we want them to.
+468 ...Souichi. I've been waiting for you.
+469 I've been waiting all this time. Hurry... hurry... Souichi...
+470 Ah... Just a moment, please.
+471 ...He's coming back. I think... Souichi is coming back...
+472 This doll was talking just now...
+473 There, it did it again...
+474 Rika? Can't you let Souichi come out?
+475 You got the Healing Echo!
+476 Please wait. Something... bothers me.
+477 You got Floppy 6!
+478 You got Hammett's Pendant!
+479 Meow!
+480 Meow!!
+481 Meow!!!
+482 Look what I found, meow.
+483 I'll give it to you, meow.
+484 You got the Storehouse Key!
+485 What a strange cat.
+486 You got Lane's Earring!
+487 This doll looks a lot like Thunder Tiger.
+488 Who's Thunder Tiger?
+489 This is the way into the Nightmare World.
+490 It's crawling with strange things, meow. But I'm not scared, meow.
+491 Takemaru's a cowardly dog, meow.
+492 What a strange mannequin. It has no face... And besides, the chest is missing.
+493 That box... There's something fishy about it.
+494 Heeey, Maya, what's the matter?
+495 ...Maya?
+496 I wonder what's the matter with her.
+497 What's this box?
+498 There are chains wrapped round it. How do we open it?
+499 I can't get out.
+500 Help me.
+501 Hmm. I don't know how to open it.
+502 Let me out, quickly. ...Souichi, help me.
+503 Wait, Maya. I'll... Hm? ...Unngh... Unnnngh...
+504 It would seem to be my turn. Now, ladies and gentlemen, watch closely.
+505 ...I'm out. Thank you.
+506 It was a pleasure. And now, I shall take my leave.
+507 There was something like this in the box.
+508 This is... a photograph.
+509 There are two men in it, side by side. Who are they, I wonder?
+510 "In front of the Blue Mansion, Tsunojima. With the architect Seiji Nakamura."
+511 So one of them is Seiji Nakamura. It seems to have been taken in front of the Blue Mansion...
+512 The Blue Mansion before it burned down.
+513 And the other one is...
+514 It's my old man.
+515 It's signed "KOYO", isn't it? Koyo Hiryu... It's a photo of my old man.
+516 The one on the right is Koyo Hiryu. So the man on the left must be Seiji Nakamura.
+517 So they knew each other.
+518 That's what it means. Well, he had him design this house, so it's not so strange.
+519 You got Koyo's Photograph!
+520 "In front of the Blue Mansion, Tsunojima. With the architect Mr. Seiji Nakamura."
+521 It's a photograph. There are two men in it, side by side.
+522 It's a dubious-looking box... I don't suppose there's anything left in it.
+523 This doll looks a lot like Ranko.
+524 Who's Ranko?
+525 I'm sure this is the way into the Nightmare World.
+526 This doll?
+527 You got a Super NP!
+528 Hey, are you going to leave Maya behind?
+529 <0c01>, aren't you worried about Maya?
+530 .........! Wait.
+531 This is room <2-A>.
+532 This is room <2-B>.
+533 This is room <2-C>.
+534 This is room <2-D>.
+535 I have to go and get the shovel.
+536 Who are you lot?
+537 Hmm. You came in from outside?
+538 Yes, well...
+539 For real? Then can we get out again?
+540 We can't? Oh, that's the pits! We've got a gig coming up...
+541 A gig?
+542 Our band. It's called <Chameleon>. It's our gig.
+543 I'm Alice. I play bass in <Chameleon>.
+544 Argh, honestly... Why can't we get out?
+545 What a strange mannequin. It has no face... And besides, the right arm is missing.
+546 What a strange mannequin. It has no face... And besides, the left arm is missing.
+547 What a strange mannequin. It has no face... And besides, the left leg is missing.
+548 What a strange mannequin. It has no face... And besides, the right leg is missing.
+549 <0c01>, shall we go back? I'm worried about Souichi.
+550 You used the Storeroom Key!
+551 There are all sorts of tools here.
+552 There are some shovels.
+553 A shovel, a shovel... Here they are. Let's take two.
+554 You got the Shovels!
+555 We have to bring a shovel... Let's have a good look for one.
+556 What's going on? The buds of the cherry tree are beginning to open.
+557 ...A cat.
+558 How cute.
+559 I'm Pote the cat, meow.
+560 Waah! The cat... talked?
+561 Maybe this is the influence of the Nightmare as well.
+562 I can't get into the house over there any more, it's so boring, meow. I wish somebody would open it soon, meow.
+563 You got the Wrestler's Powder!
+564 What's going on? The cherry tree is beginning to bloom.
+565 ^<Alice's Room>
+566 There's a mini stereo. There seems to be a tape in it.
+567 Play it?<15>Play side A/Play side B/Leave it
+568 "Night of the Evil"
+569    Words: Syuichi
+570    Music: Alice
+571    Performed by Chameleon
+572 Well? Cool, isn't it?<15>It's cool/It's not all that good
+573 We're going to play it at the gig, so come and see us. ...If we ever get out of here, that is.
+574 What... You lot don't like rock?
+575 "Night of Oblivion"
+576    Words: Yukito A.
+577    Music: Daisuke M.
+578    Vocal: Yukito A.
+579 ...What's this song?
+580 It doesn't seem to be one of <Chameleon>'s...
+581 You lot have got good taste.
+582 You lot have got no taste. The times are going to leave you behind like that.
+583 I'm Alice. I play bass in the rock band <Chameleon>.
+584 We've got a gig coming up... Why can't we get out?
+585 Can't we get out yet? Maybe we'll just have to give up on the gig.
+586 You lot come and see us some day too. <Chameleon> live. We're the best.
+587 You got a Mel Putter!
+588 You liked my song, after all. You can have that.
+589 You got an Idaten Drink!
+590 Hey, you lot! You can't just take that!
+591 What's going on? The cherry tree is in bloom. And it isn't even the season for it...
+592 You got the Miniature Bow!
+593 ^<Rintaro's Room>
+594 You got the Jason Mask!
+595 The manuscript doesn't seem to be getting on at all.
+596 Ahh... I can't write, I can't write.
+597 Why is my anguish so deep?
+598 ...Hm? Are you the new landlord? I'd like to change rooms...
+599 Why is my anguish so deep?
+600 Maybe I should give up writing novels and start a rock band.
+601 ^<Miyuki's Room>
+602 I'm Miyuki.
+603 They say that the legendary actress Ayame Josaki used to live here.
+604 They say the legendary stage actress Ayame Josaki died in some sort of accident...
+605 ...What? The new landlord is Ayame Josaki's son? Really?
+606 Wow, I can't believe it. Please give me your autograph later.
+607 They say Ayame Josaki died in some sort of accident...
+608 By the way...
+609 You're really beautiful. I envy you.
+610 What, me!? O-oh, no...
+611 It's true. There's something so pure about you... I think you'd make a fine actress.
+612 Th-thank you... very much.
+613 I know, I'll give you this. I'm sure it'll look good on somebody like you.
+614 Oh, wow! Thank you very much. I'll treasure it.
+615 You got the Holy Maiden's Robe!
+616 She said that Ayame Josaki died in an accident. Why...?
+617 My mum died of an illness. She must have heard some mistaken rumour.
+618 This is room <2-E>.
+619 This is room <2-F>.
+620 Who is it? I haven't seen you before... Does that mean we can get out again?
+621 No, nobody can get out yet. We just happened...
+622 Oh, is that so? I'm Miyuki. I'm going to be an actress. And you are?
+623 Friends of the new landlord's? Then maybe you know about Ayame Josaki, too?
+624 Josaki... Who's that?
+625 You don't know her? The legendary actress, Ayame Josaki. I looked up to her so much that I wanted to be an actress too.
+626 She was famous when I was still a child... But they say she died young, in some sort of accident.
+627 And does that actress have something to do with the landlord here?
+628 It seems that Ayame Josaki used to live here. I heard that rumour, and that's why I moved in.
+629 The landlord here must have met her, mustn't he? I wanted to hear about that, too...
+630 But the last landlord was an odd person, and I never got the chance to talk to him. And the caretakers won't tell me anything...
+631 The new landlord is the last one's son, isn't he? Then maybe he...
+632 It's a big cherry tree.
+633 The light that the mannequin reflected pointed to this cherry tree...
+634 It looks like an ordinary cherry tree to me.
+635 Is there some secret to it?
+636 I don't know. Maybe we're still missing the key to the secret...

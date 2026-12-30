@@ -1,0 +1,12 @@
+1 Oh, this is...
+2 Hmph. It seems that this is the Nightmare World.
+3 It's a creepy sort of place, isn't it?
+4 Oh, our clothes have changed again.
+5 You're right. And look, the things we're carrying have changed, too.
+6 Our Nightmare Power, or whatever it is, is reacting to the power of the place, of the Nightmare World... Is that it?
+7 Watch out, everyone. I bet there's stronger ones here than in the mansion.
+8 <0c01>, is something wrong?
+9 No, it's just... I think I've got a bit of a headache.
+10 Are you all right? Maybe you've caught a cold.
+11 Well, just leave this place to me.
+12 It looks as if this door doesn't open.

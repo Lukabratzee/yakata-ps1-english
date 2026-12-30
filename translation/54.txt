@@ -1,0 +1,115 @@
+1 Don't you think that a lot of the monsters in the Clock House look like creatures that died out a long time ago?
+2 To revive what has perished... Maybe that's the core of this mansion's Nightmare. Which means...
+3 There are nine towers in all in this Nightmare World.
+4 And you know, they say there are items here and there that have to do with the names of the towers.
+5 A bottle of water, a burnt-out match, a bottle of air, a sandbag, a torn cloth, a wooden board, some broken glass and a burnt book.
+6 That's all eight. I don't know what they turn into, though.
+7 Oh, could you tell us the names of the towers, too?
+8 The Blue Tower, and the Towers of Ice, Flame, Wind, Earth, Clocks, Dolls, Mills and Labyrinths. That's all nine.
+9 I'll make a note of it.
+10 Yurie made a note of the little baku's words!
+11 There's something outside the window.
+12 So that's the one, in this Nightmare World...
+13 The sound of the nine bells... That's what called that monster here.
+14 Grrr... Woof!
+15 ^<Blue Tower, Ground Floor>
+16 Oh, there's something written on the signboard.
+17 You're right. "Welcome to Gales Valley!" ...it says.
+18 "Welcome to Gales Valley!" it says.
+19 There's a letter in the desk.
+20 "The drawer of each desk leads to a past of its own. Try putting something in."
+21 There was a letter in the desk.
+22 It looks as if we'll have to go round and look at the desks.
+23 You beat the Sky Chimera!
+24 We've been round the eight towers and rung their bells, so now we only have to ring this one, don't we?
+25 Are you ready?<15>Yes/No
+26 I'll ring the bell.
+27 There's a scrap of paper lying on the altar.
+28 "Offer up on the altar what the tower stands for, and ring the bell."
+29 "When the eight bells have finished ringing, ring this bell."
+30 "Then shall the lord of the Nightmare appear."
+31 You found a scrap of paper lying on the altar!
+32 Yurie made a note of what was on the scrap of paper!
+33 ...What do you think, Yurie?
+34 I'm sure that there are eight other towers like this one.
+35 If we go round the eight towers, ring the bells, and come back here...
+36 we can escape from this Nightmare World. Is that it?
+37 But I don't quite understand the part about "what the tower stands for"...
+38 Let's just go and see. I don't like it when we do nothing but worry.
+39 All right. Instead of thinking about it, we'll just have to act.
+40 ^<Tower of Ice, Ground Floor>
+41 There's nothing in the desk.
+42 We already have a bottle of ice.
+43 Let's put it on the altar.
+44 This is the Tower of Ice, so this ought to be the right thing to put in.
+45 You put the Bottle of Water into the desk.
+46 The item changed!
+47 You got the Bottle of Ice!
+48 You got the Sandbag!
+49 You got Golem's Silence!
+50 You've already rung the bell. I wanted to ring it too.
+51 Let's go to the next tower.
+52 We don't seem to have the item that we need to ring the bell.
+53 What a shame.
+54 You put the Bottle of Ice on the altar.
+55 That should be the bells of all eight towers. Let's go to the <Blue Tower>!
+56 ^<Tower of Flame, Ground Floor>
+57 We already have a burning match.
+58 Let's put it on the altar, quickly.
+59 This is the Tower of Flame, so this ought to be the right thing to put in.
+60 You put the Burnt-Out Match into the desk.
+61 You got the Burning Match!
+62 You got the Broken Glass!
+63 It looks like a part of something.
+64 Yes. I think it's probably part of a clock.
+65 You put the Burning Match on the altar.
+66 That should do it.
+67 Then let's go to the next tower.
+68 ^<Tower of Wind, Ground Floor>
+69 We already have a bottle of wind.
+70 This is the Tower of Wind, so this ought to be the right thing to put in.
+71 You put the Bottle of Air into the desk.
+72 You got the Bottle of Wind!
+73 You got the Bottle of Water!
+74 You put the Bottle of Wind on the altar.
+75 That's fine now.
+76 ^<Tower of Earth, Ground Floor>
+77 We already have a bag of pebbles.
+78 This is the Tower of Earth, so this ought to be the right thing to put in.
+79 You put the Sandbag into the desk.
+80 You got the Bag of Pebbles!
+81 You got the Bottle of Air!
+82 You put the Bag of Pebbles on the altar.
+83 You got the Pauper's Stone!
+84 ^<Tower of Clocks, Ground Floor>
+85 We already have a glass clock.
+86 This is the Tower of Clocks, so this ought to be the right thing to put in.
+87 You put the Broken Glass into the desk.
+88 You got the Glass Clock!
+89 You got the Burnt-Out Match!
+90 You put the Glass Clock on the altar.
+91 You got the Virtual Adventure!
+92 ^<Tower of Dolls, Ground Floor>
+93 We already have a cloth doll.
+94 This is the Tower of Dolls, so this ought to be the right thing to put in.
+95 You put the Torn Cloth into the desk.
+96 You got the Cloth Doll!
+97 You got the Burnt Book!
+98 You put the Cloth Doll on the altar.
+99 Let's go to the next tower.
+100 ^<Tower of Mills, Ground Floor>
+101 We already have a model of a mill.
+102 This is the Tower of Mills, so this ought to be the right thing to put in.
+103 You put the Wooden Board into the desk.
+104 You got the Model Mill!
+105 You got the Torn Cloth!
+106 This looks like... a scrap of a doll's clothes.
+107 I don't want a thing like that.
+108 You put the Model Mill on the altar.
+109 ^<Tower of Labyrinths, Ground Floor>
+110 We already have a book of labyrinths.
+111 This is the Tower of Labyrinths, so this ought to be the right thing to put in.
+112 You put the Burnt Book into the desk.
+113 You got the Book of Labyrinths!
+114 You got the Wooden Board!
+115 You put the Book of Labyrinths on the altar.

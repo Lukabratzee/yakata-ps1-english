@@ -1,0 +1,50 @@
+1 Is that...?
+2 Yes. I'm sure that thing is in there...
+3 It's coming out!
+4 ...We won.
+5 Chiori...
+6 Is it over at last?
+7 Well, that was a piece of cake.
+8 Shall we go home?
+9 Wait, please. There's still... There's still something...
+10 ...It's coming. It's coming!
+11  ...It is darkness.
+12  ...It is dissonance.
+13  ...It is deformity.
+14  ...It is false belief.
+15  ...It is heresy.
+16  ...It is sorcery.
+17  ...It is crime.
+18  ...It is madness.
+19  ...It is genius.
+20  ...It is thought.
+21  ...It is art.
+22  ...It is sorrow.
+23  ...It is anger.
+24  ...It is love.
+25   ...............
+26  Those who failed to become <Reality>.
+27  Those shut out from <Reality>.
+28  Those who could not enter among
+29       the elements of the <World>.
+30  Those who could not share in
+31       the common illusion/       of <Society>.
+32  Those who failed to become <History>.
+33  Those erased by <History>.
+34            ..................
+35  ...Those who were called [<Nightmare>].
+36 [ ...Those who were called ]<Nightmare>
+37  Hatred of <Reality>,
+38       and a longing close to madness...
+39  Hatred of <History>,
+40  Simmering in the dark, dark depths of chaos,
+41  for what an endless time...
+42  Now, revenge upon <Reality>.
+43  Now, let [<Nightmare>] and <Reality> trade.
+44 [ Now, let ]<Nightmare>
+45  Now, let us take <Reality> into our hands.
+46  Now is the time when we become [<Reality>]...
+47 [ Now is the time when we become ]<Reality>
+48  Now, to [<Reality>]...
+49 [ Now, to ]<Reality>
+50  Now...

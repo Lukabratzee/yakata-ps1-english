@@ -1,0 +1,20 @@
+# House plans (folder 12), one line a plan, in the order of the files: title (at most 23 letters, 120 pixels) | the labels in the order of the plan's table
+Blue Mansion Ground Fl|Servants|Servants|Servants|Servants|Servants|Servants|Servants|Servants|Breakfast Room|Music Room|Dining Room|Entrance Hall|Drawing Room
+Blue Mansion 1st Floor|Guest|Guest|Guest|Guest|Guest|Bedroom|Wardrobe|Sitting Room|Study|Library|Sunroom
+Blue Mansion Basement|Basement
+Mill House Ground Fl|Small Hall|Servants|Servants|Dining Room|Bedroom|Sitting Room|Study|Machine Room|Entrance|Big Hall
+Mill House 1st Floor|Room
+Mill House 2nd Floor|Studio
+Mill House 3rd Floor|Room
+Mill House Basement|Basement
+Labyrinth Ground Fl
+Labyrinth Basement 1|Library|Dionysus|Eupalamus|Pasiphae|Aegeus|Daedalus|Ariadne|Drawing Room|Icarus|Minos|Talos|Medea|Theseus|Billiard Room|Games Room|Great Hall|Entrance|
+Labyrinth Basement 2|Zeus|Hades|Poseidon|Pandora|Bedroom|Sitting Room|Study|Book Room|Minotaur|Perseus|Medusa|Cronus|Machine Room|Hall|Storeroom|Storeroom
+Doll House Annex|Tatami Room 1|Tatami Room 2|Sitting Room|Storehouse
+Doll House Ground Fl|Lounge|Hall|1-A|1-B|1-C|1-D|1-E|1-F
+Doll House 1st Floor|2-A|2-B|2-C|2-D|2-E|2-F
+Clock House Old Wing|Room I|Room II|Room III|Room IV|Room V|Room VI|Room VII|Room VIII|Room IX|Room X|Room XI|Room XII|Bedroom|Sitting Room|Study|Entrance Hall|Hall|Machine Room A
+Pendulum Tower|Machine Room
+Clock House New Wing|Hall|Dining Room|Entrance Hall
+Pendulum Tower|Bedroom|Sitting Room
+Clock Tower

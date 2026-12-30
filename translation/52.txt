@@ -1,0 +1,42 @@
+1 <0c01>, are you all right? Pull yourself together, please.
+2 ...Hm?
+3 Oh... Yurie.
+4 What on earth... was that just now?
+5 Was I dreaming? ...No, that's not it. That was...
+6 Where are we?
+7 I'm not sure. A pitch-black hole opened up, and we were all sucked in... And the next thing I knew, we were here.
+8 Was that... the <Path of Time>?
+9 This is a Nightmare World.
+10 It is?
+11 I'm sure it is.
+12 It feels very different from the ones before...
+13 ...Oh. <0c01>, you're...
+14 Is that what you really look like in a Nightmare World?
+15 So <0c01> has the power to see the Nightmare, too?
+16 I don't quite understand it, but that's a big help.
+17 The stone door is firmly shut.
+18 When you stepped on the stone tile, there was a sound in the distance, like something heavy moving.
+19 You got the Mysterious Incense!
+20 Have you been to the place with the red, blue and yellow tiles? If you don't know how to open the door, try asking the genie.
+21 Did you know that if you step on a stone tile, the door with the same emblem opens?
+22 You got the Witch's Flask!
+23 You got the Flint!
+24 You got the Book of Spells!
+25 "To call the genie with the magic circle, you need the Book of Spells, the Mysterious Incense and the Flint."
+26 ...it says.
+27 You used the Book of Spells!
+28 You used the Mysterious Incense!
+29 You used the Flint!
+30 ...Is it you who have summoned me?
+31 Yes. Please tell us how we can go on.
+32 M-Maya!
+33 <0c01>, let's leave this to Maya.
+34 Then, in accordance with the ancient covenant, I shall show you the way that you must take.
+35 Tread "red, yellow, blue".
+36 ...Red, yellow, blue?
+37 With this, the contract is fulfilled. Farewell.
+38 Thank you.
+39 I'll make a note of it.
+40 Maya made a note of the genie's words!
+41 You know, that's Miruko's notebook... Oh, never mind.
+42 You beat the Land Chimera!

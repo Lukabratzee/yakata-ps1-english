@@ -1,0 +1,16 @@
+1 You got the Fighter's Soul!
+2 You got a Final HP!
+3 You beat Captain Cut-Throat (Mark II)!
+4 You got Leblanc's Medal!
+5 Isn't this...?
+6 Yes. It's the same sort of device as the one before.
+7 ...It won't open.
+8 What sort of device can it be?
+9 You got the Fire Dragon Fang!
+10 You beat Dogra and Magra (Mark II)!
+11 You beat the Double-Headed Devil (Mark II)!
+12 You beat the Magician from Hell (Mark II)!
+13 You got Knox's Medal!
+14 There isn't any keyhole, either... There seems to be some device to it.
+15 ...Hmm. It would seem that the door is linked to the direction from which one enters the room.
+16 In other words, it can't be opened from this side.

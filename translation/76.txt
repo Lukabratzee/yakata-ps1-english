@@ -1,0 +1,20 @@
+1 The Decagon House Murders
+2  The [<House>] series, first book
+3 [ The ]<House>
+4       1987
+5 The Labyrinth House Murders
+6  The [<House>] series, second book
+7       1988
+8 The Mill House Murders
+9  The [<House>] series, third book
+10 The Doll House Murders
+11  The [<House>] series, fourth book
+12       1989
+13 The Clock House Murders
+14  The [<House>] series, fifth book
+15       1991
+16 Manuscript by Yukito Ayatsuji
+17 The Black Cat House Murders
+18  The [<House>] series, sixth book
+19       1992
+20 Which tune?<15>Clock House 1/Clock House 2/Yukiya/Time leap 1/Towa/Towa and Michinori/Collapse of the clock tower

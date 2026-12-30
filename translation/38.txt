@@ -1,0 +1,63 @@
+1 The fourth...
+2 Four writers were killed, and there are four books. This ought to be the last Nightmare World.
+3 Brother... Brother...
+4 What's that? I can hear a voice from somewhere...
+5 I can hear it too. It seems to be calling somebody.
+6 Let's go and see, anyway.
+7 ^<Doctor Fether's Consulting Room>
+8 You've no more business here, have you? I have important research to do. Kindly don't disturb me.
+9 For the open treatment, there's nothing like feather and tar!
+10 I am looking for chicken feathers. ...But you don't seem to have any.
+11 Honestly, what a useless lot.
+12 Good grief, what a rude old man.
+13 Oh, you do have chicken feathers. Now my research will get on.
+14 You gave the chicken feathers to the doctor!
+15 Here, I'll give you this.
+16 You received a Crowbar!
+17 ^<Doctor Tarr's Consulting Room>
+18 I am looking for tar. ...But you don't seem to have any.
+19 Honestly, what a hopeless lot.
+20 Good grief, he's just like the old man before.
+21 Oh, you do have tar. Now my research will get on.
+22 You gave the tar to the doctor!
+23 Well then, I'll tell you where to find the Chakapoko Chant.
+24 Chaka... what?
+25 Never you mind. Just search the archive. Here's the key.
+26 You received the Archive Key!
+27 There are a lot of one-way doors here, so you'd better be careful.
+28 It's too late to think "Oh no!" once you've gone through.
+29 ^<Room of the Embryo>
+30 It looks happy. I think it's laughing.
+31 Thank goodness.
+32 A baby is crying.
+33 I'd like to do something for it, but...
+34 Poor little thing...
+35 What's it doing in a place like this? Where is its mother?
+36 You need the "Chakapoko Chant"!
+37 What was that voice!? Where did it come from?
+38 I don't know... but I heard it too. "You need the Chakapoko Chant," it said.
+39 If we heard it while we were thinking of the baby... does it mean we need it for this child?
+40 Let's recite the Chakapoko Chant.
+41 Miruko recited the Chakapoko Chant!
+42 Oh, look. The baby is smiling.
+43 You're right, thank goodness... Oh, it has something in its hand.
+44 You got the Dream Key!
+45 We'll soon set the Nightmare World free, so be good and wait, all right?
+46 You got a Copycat Charm!
+47 You used the Dream Key!
+48 You beat Dogra and Magra!
+49 It's a star-shaped item. There's only one this time.
+50 It's a star-shaped item. There's only one this time. It's the biggest so far.
+51 You got a black star!
+52 ^<Storeroom>
+53 There are rows and rows of barrels.
+54 If we had some sort of tool, we could open them.
+55 I know! We've got the crowbar, so let's open one.
+56 You got the Tar!
+57 You used the Archive Key!
+58 ^<Archive>
+59 Here it is! It says "The Chakapoko Chant".
+60 Hmm, so this is it. It looks like some sort of spell.
+61 Miruko made a note of the "Chakapoko Chant"!
+62 ^<Bedroom>
+63 You got the Chicken Feathers!

@@ -1,0 +1,104 @@
+1 ...Where are we?
+2 We were sucked into the book, and...
+3 It looks as if we've ended up in the Nightmare World. So the books are the way in.
+4 A fitting way in for Mr. Miyagaki's mansion.
+5 Shall we go? I bet the Nightmare Tablet is somewhere in this Nightmare World.
+6 "The mirror maze is a maze in which, when one enters the mirror in a room with a mirror, the closed doors and the open doors are reversed."
+7 Nothing else has drifted here.
+8 There's a hole in the wall. What is it, I wonder?
+9 ...It goes a long way in. It looks a bit like a drain.
+10 There's a bottle with a letter in it.
+11 It wasn't there before, was it?
+12 No. It looks as if it's drifted here from the other world.
+13 You got a Bottle with a Letter!
+14 There are marks, as if something had been torn off.
+15 The mirror's been taken down. We won't get any further unless we do something about it.
+16 Let's look for something that will do instead.
+17 Something shiny, right?
+18 Yes. And we'll need something to fix the shiny thing in place, too. It would be bad if we couldn't come back.
+19 The mirror has been taken down.
+20 Right, we take this silver leaf and the glue, and...
+21 ...There, that'll do. It should serve as a mirror for now.
+22 You're surprisingly good with your hands, Souichi.
+23 ...The door won't open.
+24 This one doesn't look as if it'll open whatever we do.
+25 Is it... a dummy?
+26 So it seems. There are probably a lot more of them.
+27 Good grief. This world's a real bother.
+28 There's a litter bin.
+29 I don't have anything else to throw away.
+30 Let's see... "Empty bottles and empty cans go in the bin!"
+31 So this is a litter bin.
+32 "Empty bottles and empty cans go in the bin!"
+33 Throw away the empty bottle?<15>Yes/No
+34 You threw the empty bottle into the litter bin!
+35 A coin dropped out!
+36 Is this the money for the empty bottle? Let's take it.
+37 You got a Coin!
+38 What's that silver thing? It's so shiny and pretty.
+39 In this Nightmare World, you have to go back and forth between the front world and the back world.
+40 Sometimes, an item you throw away in the back world drifts to the front world.
+41 It's the "Box of the Back World". It seems to be joined to the Box of the Front World.
+42 Yes. It was just as Yurie said.
+43 There's a box. Let's see... "Box of the Back World: for bottles with letters only".
+44 We don't have a bottle with a letter just now.
+45 There's a box. "Box of the Back World: for bottles with letters only".
+46 You put the bottle with a letter into the Box of the Back World!
+47 Oh...
+48 ...It's vanished.
+49 Hey, what are you going to do about it!? Nothing's happening at all.
+50 Now this is... a result I hadn't foreseen.
+51 This is no time to put on airs!
+52 Um, I was thinking...
+53 If it's the Box of the Back World, then, just like the mirrors, couldn't it be joined to the Box of the Front World?
+54 That's Yurie for you. Right, let's go and see.
+55 There's a desk bell.
+56 Let's take it with us.
+57 You got a Desk Bell!
+58 You got a Bag of Wind!
+59 What is this, I wonder?
+60 It looks like a bag full of air. Think of it as a balloon.
+61 You used the Magician's Letter!
+62 I opened the letter.
+63 ...What's this? There's nothing written on it.
+64 What does it mean? I thought this was supposed to get us further.
+65 Wait! Something is... coming!!
+66 You beat the Magician from Hell!
+67 What is this? It's shaped like a star.
+68 It's shaped like a star. What is it, I wonder?
+69 You got one red star and one blue star!
+70 Wait. There's something lying on the floor.
+71 You got the Glue!
+72 You got an Amazoness Sword!
+73 It's the "Box of the Front World". There's nothing else in it.
+74 There's a box. Let's see... "Box of the Front World".
+75 There's a box. This is... the "Box of the Front World".
+76 There's a letter and an empty bottle in the box.
+77 You got an Empty Bottle!
+78 You got the Magician's Letter!
+79 There's something written on the envelope.
+80 Let me see... "Read this in the room with the magic circle."
+81 "The room with the magic circle"?
+82 Who knows? I expect there's a room like that somewhere.
+83 But it was joined to the Box of the Back World after all. Well done, Yurie!
+84 When you put it like that... I feel shy.
+85 We don't need anything else from the clown.
+86 And we don't have a coin, either.
+87 There's a note on the desk. Um... "Out at the moment! If you want me, give me a call!" it says.
+88 There's a note on the desk. "Out at the moment! If you want me, give me a call!"
+89 Right, then let's call him.
+90 Do you want me for something?
+91 Dear me, you don't have a coin. Sorry, but without a tip I can't help you.
+92 Well, he knows his business.
+93 Mm, you do have a coin. Won't you give it to me?
+94 You gave the coin to the clown!
+95 Thanks. Then I'll give you this for it.
+96 You got the Silver Leaf!
+97 <0c01>, it's dangerous to get too close. Do you want to get soaked again?
+98 No, I was just wondering whether there was anything else...
+99 Unfortunately, it looks as if there's only the bottle.
+100 There's a bottle with a letter floating in the middle of the pool.
+101 Hmm. It's so deep, we can't go in.
+102 You used the Bag of Wind!
+103 The bottle was swept away and disappeared somewhere.
+104 It must be somewhere in this Nightmare World. Let's look for it.

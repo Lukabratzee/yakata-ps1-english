@@ -1,0 +1,67 @@
+1 You got Hammett's Medal!
+2 Hello there. I thought we'd meet again if we waited here, and here you are.
+3 Which means...
+4 Yes. That door there won't open.
+5 ...Um, it did open just now.
+6 This is how it went the last time... Does that mean...?
+7 Be careful, everyone! There's something strange coming closer again.
+8 You beat the Rika Doll (Mark II)!
+9 You beat the Tenku Doll (Mark II)!
+10 Huh, so these weren't up to much, either.
+11 This door... is locked.
+12 ...So it's a dead end.
+13 Well, it's no use getting worked up about it. Let's wait for <0c01> and the others to come.
+14 It looks as if we'll have to part again here.
+15 It looks like it.
+16 Which means that we've still got a little way to go to the end.
+17 What? How do you know?
+18 Because everybody meets up again at the end. That's how these things usually go.
+19 I can't decide if that sounds convincing or not.
+20 Well, we'll soon find out. See you.
+21 So it doesn't open.
+22 You got Doyle's Horns!
+23 You got Poe's Dagger!
+24 You got the Panorama Gloves!
+25 There are no more shops from here on. Have you bought everything that you need?
+26 Souichi. That's good, I was sure you'd come.
+27 There are two doors further in, but they won't open.
+28 All right, let's have a look.
+29 Ready? Watch this, please.
+30 ...It really doesn't open.
+31 And that's how things are.
+32 Hmm...
+33 I see. It certainly doesn't open.
+34 <0c01>, I think <0c02> is trying to say something.
+35 I know what it is. He says, how about changing places?
+36 Changing places?
+37 Oh, so that's it. Now I see it.
+38 Oh, I see it, too.
+39 Hey, hey. Don't just sit there understanding it all, you two. Explain it to me, too.
+40 Yeah, that's right.
+41 In other words, it's like this.
+42 <0c01>, you go and stand in front of the door on the left, and Souichi, you take the door on the right.
+43 Hey, hey, Miruko. What are you having us do?
+44 Never mind, never mind. Now try and open the doors.
+45 I think it's a waste of time...
+46 Whaat!?
+47 So this is what it was.
+48 I see. So each of us has a door that only he can open.
+49 But now we can go on, can't we?
+50 Wait! There's something strange coming closer.
+51 A monster... It's coming!
+52 You beat the Ranko Doll (Mark II)!
+53 You beat the Tiger Doll (Mark II)!
+54 Huh, they weren't up to much, were they?
+55 If you can still talk like that, you must be all right.
+56 I ain't just talkin' big. I'm still itchin' to fight some more.
+57 Mizuki would like to show a certain somebody more of what he can do.
+58 Isn't that right, Yurie?
+59 M-Miruko!
+60 Tee-hee.
+61 Souichi, then we'll be...
+62 Yes. See you later.
+63 Right, then let's be off, too.
+64 So neither of the doors will open. This is just like...
+65 ...Huh? This door won't open, either.
+66 It's the door that <0c01> and the others went through. I can't open it.
+67 You got Van's Katar!

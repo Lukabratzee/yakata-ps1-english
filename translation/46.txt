@@ -1,0 +1,43 @@
+1 The fourth... Is this the last one, I wonder?
+2 "Red Toy Box"
+3 It's empty.
+4 The red doll is in it.
+5 You put the red doll into the red toy box!
+6 "Blue Toy Box"
+7 The blue doll is in it.
+8 You put the blue doll into the blue toy box!
+9 "Yellow Toy Box"
+10 The yellow doll is in it.
+11 You put the yellow doll into the yellow toy box!
+12 "Green Toy Box"
+13 We have to take them back home, or I'd feel sorry for them.
+14 You got the Red Doll!
+15 The green doll is in it.
+16 You put the green doll into the green toy box!
+17 "White Toy Box"
+18 The lid opened!
+19 There's a trumpet inside.
+20 You got the Noon Trumpet!
+21 This is the only box with its lid closed.
+22 You got the Morning Trumpet!
+23 You got the HM Bow!
+24 Let's see... "Strictly not at night"?
+25 You blew the Morning Trumpet in front of the door!
+26 The Baku Shop is closed at night.
+27 Really!?
+28 No, I was fibbing. Sorry.
+29 Oh, you. Don't scare me like that.
+30 But there's a good way to deal with that sort of thing. With the "Morning Trumpet" you can make it morning.
+31 You got the Night Trumpet!
+32 Let's see... "Open at night"?
+33 You blew the Night Trumpet in front of the door!
+34 You got the Green Doll!
+35 Let's see... "Daytime only"?
+36 You blew the Noon Trumpet in front of the door!
+37 We pulled the lever, so the warp zone ought to be working now.
+38 You got the Blue Doll!
+39 You got the Yellow Doll!
+40 So this time it is I. Well then, show me what you can do.
+41 You beat the Tenku Doll!
+42 These are... parts of a doll. The head and the hips.
+43 You got the doll's head and the doll's hips!

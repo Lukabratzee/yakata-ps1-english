@@ -1,0 +1,179 @@
+1 You got one coupon!
+2 Pink, Blue, Cube, Neoclassical. Beyond these four rooms lies what you seek.
+3 What we seek?
+4 I reckon it's the key to gettin' out of here.
+5 I see. Four rooms, hm?
+6 I hear that you saved this little one. My, my, thank you ever so much.
+7 Oh? Why, you people are carrying <Nightmare Shards>.
+8 <Nightmare Shards>?
+9 Oh, I see. You don't know how our shop works? Then let me explain.
+10 As you know, we baku are terribly fond of Nightmares.
+11 But however fond of them we are, it's very dangerous to fight monsters that have taken solid form.
+12 So we keep to collecting <Nightmare Shards>.
+13 Bring us your <Nightmare Shards>, and we'll swap them for any goods you like. And also...
+14 Our <Baku Shop> is a chain store. We're open for business all over the Nightmare Worlds.
+15 You've got coupons. Do you want to swap them?<15>Yes/No
+16 Thanks for before. There's a pitfall near that place. You didn't get caught in it, did you?
+17 Did you get into the <Neoclassical Room>? The pictures of flowers are the key to it, you know.
+18 ^<Pink Room>
+19 There's nothing else.
+20 There's a chest of drawers.
+21 ...It's no good. It won't open.
+22 You hit the chest with the hammer!
+23 You got the Scissors out of the chest!
+24 If we gave it a good whack with somethin', maybe the shock'd open it?
+25 I see. But why is there a chest of drawers in a place like this?
+26 'Cause it's the Nightmare World, I bet. Anyway, let's look for somethin' to open it with.
+27 Looks like we need some special item.
+28 A special item? Does it have to do with the picture on the door, I wonder...?
+29 You used the Guide's Mask!
+30 <Ballroom>/A ticket is required for admission.
+31 A ticket? Come to think of it, there was something called a "Book of Tickets".
+32 You used the Ball Ticket!
+33 So there was a passage here, of all places. This isn't going to be straightforward.
+34 There's a <Book of Tickets>.
+35 ...It's no good, I can't get one off. If only we had something to cut it with...
+36 We've got the scissors, so it's perfect.
+37 You cut out a ticket with the scissors!
+38 You got the Ball Ticket!
+39 ...It won't open.
+40 There's a picture of something hanging on the door.
+41 Hmm. It seems to be a picture of "a closed door".
+42 Not again. So we need an item to get through here as well?
+43 Right. Before, it was a mask, so this time I expect it's...
+44 There's a door with a "picture of a closed door" on it.
+45 You used the Picture of an Open Door!
+46 You got a Baku coupon!
+47 You got a Nightmare Crystal !
+48 You got the Guide's Mask!
+49 You got the Hammer!
+50 You got the Cube!
+51 ^<Blue Room>
+52 ...No. It won't open.
+53 Argh, give it a rest already.
+54 Are you that worried about Yurie?
+55 Th-that ain't it.
+56 You used the Cube!
+57 You got the Manji!
+58 Everyone, wait a moment.
+59 What's the matter?
+60 Shh! ...Can't you hear something?
+61 ...Now that you mention it, there's a sound like crying coming from somewhere.
+62 It's comin' from over there.
+63 It bothers me. Let's go and see.
+64 Oh! There's somebody there.
+65 ...What, is he bein' bullied?
+66 What!? Bullied, you say!?
+67 Oh, Miruko!
+68 Hey! You there. Stop picking on the weak!
+69 ...That one's ignorin' you.
+70 .........! I said, stop it!!
+71 Thank you for saving me.
+72 And what are you?
+73 I'm a baku.
+74 A cuckoo?
+75 No, a baku.
+76 A baku... The baku that eats dreams?
+77 That's right.
+78 And what are you doing here? This is the Nightmare World, isn't it?
+79 We baku love Nightmares. They're a lot tastier than ordinary dreams, you see. And so...
+80 But I think I got a bit carried away. I could never eat a scary thing like that one.
+81 I'm going home. I'll give you this for saving me.
+82 You got a Velvet Plume!
+83 You got Marple's Ring!
+84 You got the Baku Map!
+85 What's this?
+86 It's a map of the Nightmare World. It's scary if you get lost, so none of us baku can do without one.
+87 Oh, that's a handy item. Thank you very much.
+88 But... there's nothing drawn on it.
+89 Oh, will you lend it to me a moment?
+90 The little baku pressed its paw onto the map!
+91 There, that'll do it. Now the map of the Nightmare World you're in will show up on it.
+92 So the map changes dependin' on which Nightmare World it is? That really is handy.
+93 See you, then. Bye-bye.
+94 But this map... It doesn't tell us where we are now.
+95 A map that don't show where you are is just a bit of paper, ain't it?
+96 There are landmarks. Let's look for one.
+97 Eeek! H-help meeee!
+98 !?
+99 What was that!? It came from over there.
+100 That was Yurie's voice! She's callin' for help!
+101 H-hey, wait a moment. Yurie can't possibly be here.
+102 That's all very well, but what if it really is Yurie!?
+103 You lose your head whenever it's about Yurie, don't you? <0c01>, you say something to him too.
+104 What... should I do?<15>Go and see/Don't go
+105 Let's go and see, anyway.
+106 No good, it's a dead end...
+107 What!?
+108 You heartless lot...
+109 Hang on! There's a pitfall there.
+110 Oh, you're right.
+111 ...That was close. If we'd rushed ahead at that voice, we'd have been hurt for sure.
+112 Too true. You've got me to thank for it.
+113 Good grief. And you were the one in such a rush a moment ago. You do have a nerve.
+114 Let's find out where it leads. Even a pitfall can't hurt us if we know it's there.
+115 You were hurt by the pitfall!
+116 Ow ow... Honestly, I did warn you.
+117 ...I'm really sorry.
+118 I'm sorry.
+119 You got the Picture of an Open Door!
+120 ^<Crystal Synthesis Lab>
+121 You don't have enough crystals.
+122 Choose the first crystal.
+123 Choose the second crystal.
+124 Choose the third crystal.
+125 Nightmare Crystal a<01> x<0c01> 
+126 Nightmare Crystal b<01> x<0c01> 
+127 Nightmare Crystal c<01> x<0c01> 
+128 Nightmare Crystal d<01> x<0c01> 
+129 Nightmare Crystal e<01> x<0c01> 
+130 Nightmare Crystal f<01> x<0c01> 
+131 Nightmare Crystal g<01> x<0c01> 
+132 Nightmare Crystal z<01> x<0c01> 
+133 Combine these?<15>Yes/No
+134 ^<Cube Room>
+135 The door says <Neoclassical Room>.
+136 ...This door won't open either.
+137 There's a picture of a flower on the wall.
+138 Push it?<15>Yes/No
+139 I pushed the picture.
+140 No, I'd better not.
+141 I think this should...
+142 The door to the <Neoclassical Room> opened.
+143 Right, it looks as if we can go on. Let's go.
+144 There's a picture of a strange cow.
+145 ..."Two, four, one, three."
+146 To open the door, visit the rooms in the order laid down, and push the pictures on the walls.
+147 "Two, four, one, three"... What does it mean, I wonder?
+148 There's a picture of a strange cow on the wall.
+149 Whoa, it just started talkin'.
+150 It seems to be giving us a hint.
+151 Miruko made a note of what the picture of the strange cow said!
+152 ^<Neoclassical Room>
+153 ...Detective novels? This is Miruko's department.
+154 "The Amerivan Gun Mystery".../"The Poisoned Chocolates Sase".../"The Red Nouse Mystery".../"The Ponson Cuse"...
+155 ...The letters are wrong? ...V, S, N, U?
+156 I'll make a note of it, just in case.
+157 Miruko made a note of the titles of the books!
+158 There's an awful lot of books.
+159 "The Tangled Autometon".../"The Tower of Three Hoads".../"The Phantom Pllusion".../"Why Are Dolls Hilled?"...
+160 ...The letters are wrong? ...E, O, P, H?
+161 There are a lot of books.
+162 "The Easino Murder Case".../"The Perfume of the Nady in Black".../"The Man Who Was Thurssay"...
+163 ...The letters are wrong? ...E, N, S?
+164 There's a row of dubious-looking books.
+165 I think there's some sort of trick hidden here...
+166 What will you do?<15>Pull a book/Push a book
+167 The books are numbered from one to eight.<15>No. one/No. two/No. three/No. four/No. five/No. six/No. seven/No. eight
+168 Nothing happens.
+169 A way down to a basement appeared!
+170 So the boss is showin' up at last.
+171 You beat the Laughing Woman!
+172 This is... a gear.
+173 It's a gear. What is it from, I wonder?
+174 What will you do with the gear?<15>Take it/Smash it
+175 You got Gear 1!
+176 It's no good. It won't break.
+177 Huh? There's something inside the gear...
+178 This is... a <Nightmare Crystal>.
+179 You got Nightmare Crystal z!

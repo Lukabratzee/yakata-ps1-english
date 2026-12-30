@@ -1,0 +1,880 @@
+1 Blue Mansion debug. Which chapter?<15>Ch. 1 (start)/Ch. 3 (after Mill House)/Ch. 5 (after Labyrinth)/Ch. 7 (after Doll House)/Ch. 8 (time leap)/Ch. 9 (after Clock House)
+2 Chapter 1 debug<15>Entered mansion/Drawing room/Chiori (A)/Midnight/Morning/Ranko appears (A)/Wait for Kinugawa (A)/Back inside (A)/Sealing (A)/Drawing room Ranko/Study Ranko/See the database/Get the cipher/After that/Sleep
+3 It seems the boat I was on capsized.
+4 It... seems, sir?
+5 Um, you see, I... I don't have any memory.
+6 I beg your pardon?
+7 I must have hit my head hard... and lost my memory because of it.
+8 Who I am, where I'm from, what I'm doing in a place like this... I have no idea.
+9 What? Amnesia?
+10 Amnesia? How awful! But in that case...
+11 Then you don't even know whether you're a guest here like us, do you?
+12 I was carrying this...
+13 Oh, indeed. There is no doubt that this is a letter sent by the master of this house.
+14 First of all, you had better change out of those wet clothes. And your wound must be seen to. One moment, please.
+15 Let us see to your wound first.
+16 This way, if you please.
+17 We're going to look round the mansion again. If you go outside, be sure to tell us first.
+18 The wind and rain are terrible. I'd better not go out.
+19 Please hurry and change your clothes, sir.
+20 Everyone is waiting in the drawing room.
+21 It is the room beside the fireplace.
+22 There is nothing particularly out of the ordinary anywhere in the mansion...
+23 Miss Miruko? I unlocked Miss Chiori's sitting room for her, so I expect you will find her there.
+24 Miss Ranko? I believe she was in the drawing room.
+25 Yes. Miss Chiori's study and sitting room are across from her bedroom.
+26 The Decagon House, you say?
+27 It has not been used of late, so I believe it is still locked.
+28 Where is the key to the front door?
+29 I wonder. Miss Chiori saw to the Decagon House herself...
+30 I am afraid I do not know where the key is kept.
+31 We simply have to get into the Decagon House.
+32 I see. Then we shall have to look for the key.
+33 We shall have to look for the key to the front door of the Decagon House.
+34 Miss Chiori saw to the Decagon House herself... I am afraid I do not know where the key is kept.
+35 If I recall correctly, the head of the key has a decagonal design on it...
+36 Then isn't the one we found just now that decagonal key?
+37 Ah, yes, that is it. That is the key to the front door of the Decagon House.
+38 You have found the key? I am very glad to hear it.
+39 Where is the key to the front door of the Decagon House?
+40 I wonder...
+41 That door's awful solid. We rammed it and rammed it, and it didn't do a thing.
+42 Dear me. I was not aware that the door there was as solid as that.
+43 It isn't so much that the door itself is solid. It's more as if some special power were at work on it...
+44 Right. If even I can't ram it open, there's something wrong with it.
+45 So we do need the key after all...
+46 Even so, I'm afraid...
+47 Come to think of it, we found a key at the scene of the murder and left it with you. What about that one?
+48 That is... No, that is not the key to the front door.
+49 The key to the front door, if I recall correctly, has a decagonal design on its head...
+50 I see.
+51 Perhaps you might all search the mansion once more?
+52 Miss Chiori instructed me to assist you all in every way.
+53 I consider that those instructions still stand. Please feel free to search wherever you like.
+54 Where is the key to the front door of the Decagon House?
+55 It ought to be somewhere in this mansion...
+56 It has a decagonal design on its head, so I should think you will know it at once when you see it.
+57 A decagonal key...
+58 The door has opened? I am very glad to hear it.
+59 ...The Mill House? That would be a house designed by the late Mr. Seiji, would it not? I have heard of it, yes.
+60 I don't understand complicated stuff.
+61 But if Miss Chiori says so, then it's bound to be right.
+62 Any day now the Nightmare's going to come for this world and turn it upside down.
+63 Heh heh heh heh...
+64 Hey, wait, wait. After what's happened, you'd better not go walking about on your own.
+65 If you really have to, let's fetch Miruko and Mizuki and go together.
+66 Well, that's fine, but... what about Ranko?
+67 Ranko? Who's that?
+68 ...Hmm. So Souichi himself doesn't know.
+69 Call everyone?<15>Yes/No
+70 What, not going out after all?
+71 Right, let's go.
+72 Hey, are you going outside? Then we'd better fetch the other two as well.
+73 Come on, let's go.
+74 Oh? Are you going outside? Then we'd better fetch the other two as well.
+75 Come on, let's go.
+76 What, you goin' outside? Then we'd better fetch the other two an' all.
+77 Right, let's be off.
+78 What's this? Ain't Ranko waitin' for us?
+79 <0c01>, wasn't Ranko waiting for us?
+80 Of course, Ranko's waiting. We'd better hurry.
+81 Ah, there you are. What were you up to, Mizuki?
+82 Just went to have a look at things outside.
+83 There were weird things comin' out in the forest.
+84 So I taught 'em a bit of a lesson. Easy, even on my own. But there's no end to 'em, so I called it a day.
+85 Anyway, you want me for somethin'?
+86 Ranko's calling us. She says there's some important-looking data on the computer in the study.
+87 A computer? That reminds me, I found this just now. You can read it on a computer, right?
+88 A floppy disk...
+89 You got Floppy 1!
+90 Right, let's go.
+91 I'd better not try to get out through here.
+92 ^<Drawing Room>
+93 What, you haven't changed yet? Hurry up or you'll catch cold.
+94 What do you suppose this master of the Blue Mansion is like, the one who called us here?
+95 Me?
+96 I'm Souichi Akagi. I'm an actor... not that you'll have heard of me.
+97 I made my debut as a child star. In those days they raved about me: a child actor who comes along once in ten thousand years.
+98 They had actors ten thousand years ago?
+99 It's a figure of speech.
+100 Oh, just call me Souichi. That'll do.
+101 The woman over there is, er, Miruko Kawaguchi. An editor at some publisher or other.
+102 And the schoolboy there is Mizuki Kitahama. You're about the same age. Seventeen or so?
+103 Though he looks a good deal naughtier than you.
+104 Mind your own business.
+105 There's no use racking our brains. Let's just wait for this Chiori Nakamura woman to show up.
+106 It's no joke. What's split about me? Come on, you agree with me, don't you?
+107 You'll catch cold in those wet things. Hadn't you better go and change?
+108 Your name's <0c01> Koga, right?
+109 I'm Mizuki Kitahama.
+110 Why was I called here? Search me.
+111 It was in the letter, and it's true, I do still have nightmares. How about you?
+112 I see.
+113 Souichi and Miruko over there still have nightmares too, they say...
+114 I dunno what it's about, but that was some letter. I wish somebody'd hurry up and explain it.
+115 It's true, I do still have nightmares. Souichi and Miruko still have 'em too, they say...
+116 I wish somebody'd hurry up and explain it to us.
+117 "Pure love"?
+118 Those psychology tests are a load of rubbish.
+119 Hm? Oh... Those psychology tests are a load of rubbish.
+120 Oh, you haven't changed yet? Do you need a big sister to give you a hand?
+121 Oh, no... I'm fine.
+122 I'm only joking.
+123 Ah, you've changed. Well, have a seat. How about some hot tea?
+124 Have some tea?<15>Yes/No
+125 You're <0c01> Koga, aren't you?
+126 I'm Miruko Kawaguchi. I edit fiction at a publisher called Gen'eisha.
+127 Hmm. Why was I called to a place like this? I really have no idea.
+128 What it said in the letter bothered me, so I came to see... How about you?
+129 I see...
+130 They say you hit your head and lost your memory?
+131 ...Yes.
+132 You can't remember anything, anything at all?
+133 ...Huh?
+134 What's the matter? Does your wound hurt?
+135 Oh, no, it's nothing... I'm all right.
+136 Here you are.
+137 Is it good?<15>Yes/No
+138 Well! How rude.
+139 <0c01> Koga, then.
+140 You seem to have had quite a time of it getting here...
+141 Well, anyway, now that you've come, the whole cast is assembled.
+142 A mansion on a lonely island in the sea... What sort of play is about to begin, I wonder?
+143 Saying my tea is bad... How rude.
+144 Um... I'm sorry about before. It was, how can I put it, only a little joke...
+145 Your tea was really good, Miruko.
+146 Oh, all right. We'll leave it at that.
+147 Say, <0c01>. It's boring just waiting. Shall I give you a little psychology test?
+148 Take the test?<15>Yes/No
+149 Why not? Here I am, kindly offering to give you a test.
+150 And who knows, it might even help you get your memory back.
+151 Do you still say no?<15>Yes/No
+152 Then let's begin. Answer the questions just as you feel.
+153 A car is driving along a motorway at night.
+154 What kind of car is it?<15>A two-seater sports car/A four-door saloon/A big estate car
+155 It leaves the motorway, and a traffic light comes into view ahead.
+156 What colour is the light?<15>Red/Yellow/Green
+157 The car comes to a crossroads.
+158 Which way does it go?<15>Right/Left/Straight on
+159 The friend's house you're heading for comes into view.
+160 What's the scenery around it?<15>Deep in the mountains/By the sea/In town
+161 There's a dog in the garden of the house.
+162 What kind of dog is it?<15>A clever-looking one/A sturdy-looking one/A strong-looking one
+163 The dog comes running towards you. Call it by its name.
+164 Your friend is at the front door.
+165 What kind of house is it?<15>A red-brick mansion/An old Japanese house/A log cabin
+166 Hmm, I see, I see.
+167 Did you find anything out?
+168 <0c01>, you seem to be regretting something.
+169 I can't tell what, but you regret it very much. And you're blaming yourself for it. ...That's about the size of it.
+170 I don't think you should brood too much over the past. You're still young. All right?
+171 By the way, I gave those two over there the same sort of test before you came.
+172 Want to hear how they did?<15>Yes/No
+173 For Souichi Akagi, it came out as "a tendency to a split personality".
+174 And for Mizuki Kitahama... "pure love".
+175 Not interested in other people, eh? Well, fair enough.
+176 What business could an immensely rich young lady have with the likes of us?
+177 Still, what are we all here for, I wonder? Why have we been called together?
+178 You know, the name Chiori Nakamura rang a bell, so I did a bit of digging before I came.
+179 It seems she's the daughter of an architect called Seiji Nakamura.
+180 And Seiji Nakamura was quite a famous architect, among those who know about such things.
+181 He built strange houses all over the country, and got himself talked about quite a bit...
+182 But then about two years ago, he died in an accident.
+183 And his only daughter, Chiori, inherited his fortune... So the story goes.
+184 It was no ordinary fortune, either, by the sound of it.
+185 What business could an immensely rich young lady like that have with the likes of us?
+186 Ladies and gentlemen, dinner is served. Please come to the dining room.
+187 The scene of the murder is Chiori's bedroom.
+188 The door and the windows were all firmly locked. The door even had its bolt drawn, for good measure.
+189 The key to the door was lying inside the room, and as far as I could see, there was no trace of tricks with needles or thread.
+190 So it was a perfect locked room.
+191 It may be too soon to call it "perfect", though.
+192 The first thing we have to consider is the possibility that Chiori killed herself.
+193 But nobody in their right mind would kill themselves by hitting themselves over the head like that.
+194 And even supposing she did hit herself over the head, the weapon ought to have been left at the scene.
+195 But there was no weapon there.
+196 She didn't kill herself. Somebody killed her.
+197 There must be some trick to it.
+198 A trick...
+199 Who do you think is suspicious, Ranko?
+200 I can't say anything yet.
+201 If we think about motive, the people of this house are far more suspicious than us guests.
+202 Are they?
+203 Well, think about it. The four of us met Chiori for the first time last night.
+204 Didn't we? Or had you met her before, <0c01>?
+205 No... I don't think so.
+206 Oh, right. You've got amnesia, haven't you?
+207 I, at least... or rather, Souichi, had never met her. And the same ought to go for Miruko and Mizuki.
+208 There's no way we could have a motive for killing her.
+209 But the people of this house...
+210 They've been living with her on this island. It wouldn't be strange if they had a motive or two.
+211 So you're saying the killer is one of them?
+212 Well... nothing's settled yet. Somebody may have sneaked in from outside, too.
+213 Now then. I think I'll take another look at Chiori's room.
+214 Chiori's room?
+215 Yes. I just asked Kinugawa, and he says her study and sitting room are across from the bedroom.
+216 Oh, wait, Ranko. Just how long are you going to go on being Ranko...?
+217 See you later.
+218 The people of this house are suspicious, but that one's quite suspicious enough...
+219 You got into the Decagon House? That's good.
+220 Did you find anything? You'd better look properly, so you won't be sorry later.
+221 Mr. Kinugawa? If he isn't in the house, try looking outside.
+222 He may be making his rounds.
+223 The Mill House? I'm afraid I don't know what you mean.
+224 Welcome, everyone. I am Chiori Nakamura, the head of this Blue Mansion.
+225 I shall now tell you the reason why I have asked you all to come here.
+226 Some of you may already know that my father was Seiji Nakamura, an architect of great talent. But two years ago...
+227 this Blue Mansion, where he lived, caught fire by accident, and my father lost his life. Together with my mother...
+228 Hmph. That's a sad story. But what does it have to do with us?
+229 Does any of you know anything about my father's work?
+230 I hear he built nothing but strange houses.
+231 Yes. This Blue Mansion, too, was originally built by my father.
+232 It burned down in the fire two years ago, and I had it rebuilt.
+233 My father built a great many mansions all over the country. Nothing but strange mansions, each with a design all its own.
+234 Some of them still stand unharmed today.
+235 The problem...
+236 lies in those mansions.
+237 A squabble over the inheritance?
+238 No. It has nothing to do with worldly problems of that kind. It belongs to another dimension altogether.
+239 Another dimension...? What's that supposed to mean?
+240 You may not believe me straight away... but the mansions my father built have a certain special function.
+241 A special... function?
+242 They are what you might call Nightmare amplifiers...
+243 What's that?
+244 They catch the nightmares of the people who live in them, absorb them, and amplify them... That is their function.
+245 Ha ha. That's a good one. Mansions that amplify nightmares, eh?
+246 Ever thought of writing a novel? The lady editor there might turn it into a book for you.
+247 As I wrote in my letter... you do know that nightmares are vanishing from people's sleep?
+248 Well... yes.
+249 Once, people had all kinds of dreams as they slept. Sweet dreams, happy dreams, beautiful dreams...
+250 But at some point, dreams like those vanished from their sleep.
+251 However much they slept, all they saw were terrible nightmares. And then, recently...
+252 people have stopped seeing even those nightmares.
+253 That's right. All sorts of magazines have been running features lately on how people no longer dream...
+254 But in the end, it seems nobody really knows why. I still have scary dreams, though.
+255 I have them all the time too. Nightmares, I mean.
+256 Same here.
+257 What if... the reason people no longer have nightmares were my father's mansions?
+258 What if the nightmares of those living there were not enough, and they had begun to absorb nightmares from the outside world too?
+259 And so people stopped having nightmares. But among them there are a few, very few, who have a special Power.
+260 People who, like you, are still able to go on having nightmares...
+261 That was in the letter too, wasn't it? A special Power, you call it? Just... "having nightmares"?
+262 Yes.
+263 Not exactly cheering, that. If you ask me, the fewer bad dreams, the better.
+264 But please, think about it.
+265 If people's nightmares are being absorbed by my father's mansions, more and more of them... what do you think will happen?
+266 What'll happen...? How should I know?
+267 The nightmares gathered and amplified in the mansions are twisted there into even more warped shapes, and gain great power...
+268 And in time they will flow back into the real world.
+269 Huh?
+270 The proof of it is...
+271 As you all know, strange events have been occurring again and again in our world of late.
+272 Freak weather, bizarre crimes, great earthquakes, uncanny phenomena...
+273 Events that nobody could have imagined before, events that are, quite literally, like a nightmare...
+274 And that's all... because of the mansions your old man built?
+275 I believe so. The nightmares flowing back out of the mansions have begun to have a warping influence on the real world.
+276 As I wrote in my letter, the real world is even now being eaten away by the Nightmare, little by little. And...
+277 there is a still more terrible secret in my father's mansions... One that, if nothing is done, could even bring about the end of the world...
+278 And so... to prevent that, your Power is needed now. The Power of you who still go on having nightmares.
+279 That's all very well, but...
+280 It's all very well, but...
+281 That's a mighty big story.
+282 I suppose it is too much to ask you to believe a story like this all at once.
+283 I shall leave it at that for tonight. Please think it over well, all of you. I will tell you the rest tomorrow.
+284 And now, if you will excuse me.
+285 Oh... It's midnight already.
+286 ^<Dining Room>
+287 I'm Tamami. I work here in the mansion.
+288 You must be Master <0c01>. Welcome to Tsunojima. Welcome to the Blue Mansion... Teehee.
+289 I'm Tamami. I work here in the mansion. Everyone is waiting in the drawing room.
+290 It's a splendid mansion.
+291 Teehee. This mansion is called the Blue Mansion.
+292 But actually, the Blue Mansion burned down in a fire once before...
+293 And Miss Chiori had it rebuilt exactly as it was, I'm told.
+294 There was another house on the way here, wasn't there?
+295 Oh, that. That building is called the Decagon House. Seen from above, it has ten sides. Isn't that funny? Teehee.
+296 I think I'll go and explore the mansion a bit.
+297 Mansions that collect nightmares... It sounds like a tall story to me.
+298 It sounds like a tall story to me. Don't you think so?
+299 Mansions that collect nightmares... I ask you.
+300 Do you think that young lady might be a bit funny in the head?
+301 I think I might have a shower.
+302 Let's all meet here again later.
+303 It is a fact that Seiji Nakamura built strange mansions all over the place, after all.
+304 Anyway, let's hear the rest of it tomorrow, and then... we'll see. Let's get a good rest tonight.
+305 It's certainly a wild story, but what she said wasn't all nonsense, either.
+306 And in one of those mansions there really was that murder case...
+307 A murder...? Is that true?
+308 I'm goin' to have a look round the house.
+309 It's a bit much, springin' that on us. We've got a Power to stop the end of the world, she says?
+310 Havin' nightmares... What makes that a Power? I don't get it.
+311 I don't get any of it.
+312 Well, it's no good us sittin' here talkin' about it. All we can do is hear the rest tomorrow, and think then.
+313 I should talk to the others about what we're going to do.
+314 I think I'll go to bed soon too.
+315 While I'm here, I might as well talk to everyone.
+316 I didn't find anything special myself...
+317 What, you're all here already?
+318 Ahh, that was refreshing.
+319 I think I'll go to bed too.
+320 We'll think about what to do after we've heard the rest of it tomorrow.
+321 See you, then. Good night.
+322 Past midnight... I'm worn out. I'm off to bed.
+323 I'm going to bed too.
+324 Let's not think about it any more until we've heard the rest from Chiori tomorrow.
+325 Look at the time. I think I'll turn in. I'm exhausted.
+326 I'm off to bed an' all. Hadn't you better get some sleep yourself?
+327 I don't reckon the lady's story is nonsense from start to finish, but...
+328 Somethin' about it still don't quite add up.
+329 I'd say there's still somethin' she's hidin' from us.
+330 Once we've heard the rest tomorrow, maybe it'll all be a bit clearer.
+331 It's past midnight. I'm worn out, so I'm goin' to bed.
+332 To think that Miss Chiori has been killed...
+333 We can't use the boat, and we can't reach the police. What on earth are we to do?
+334 Mr. Kinugawa? He said he was going over to the boat hut.
+335 The Mill House? I don't know anything about it.
+336 If Miss Chiori says so, then I am sure it is true.
+337 The door is locked.
+338 There doesn't seem to be anything special here. Though there are a lot of rooms we can't get into.
+339 You got HP Powder!
+340 Ah, one of our guests. I'm Arima, the cook. I shall be giving tonight's dinner everything I've got, so look forward to it.
+341 Ah, one of our guests. I'm Arima, the cook.
+342 Are you hungry?<15>Yes/No
+343 Please wait just a little longer. I'm putting all my skill into it.
+344 I see. Well, by the time it's ready, I'm sure you will be.
+345 Ah, how was the dinner? A dream of a meal, wasn't it?
+346 Even with things as they are, I must at least see to it that you all get proper meals...
+347 It's a professional cook's pride, you might say.
+348 There's plenty of food in the storeroom in the basement. We needn't worry for a good while.
+349 And we keep some fine, lively black pigs in the back garden, too.
+350 One of these days I'll serve you a delicious pork cutlet. Look forward to it.
+351 Can you think of anything to do with the murder?
+352 No, nothing at all. Who on earth would do such a terrible thing...?
+353 About the murder? No, I really don't know a thing...
+354 Mr. Kinugawa? Now where might he be...?
+355 But never mind that...
+356 Are there any foods you all like or dislike?
+357 The Mill House? I couldn't say. What sort of food do they serve there?
+358 I'm told the first Blue Mansion was built a good twenty years ago.
+359 And then it burned down in the fire two years ago...
+360 After that, Miss Chiori had exactly the same house built again. And that's this mansion, they say.
+361 I'm Beppu.
+362 You'll catch cold.
+363 The servants' rooms are through here. Everybody's in the drawing room.
+364 ^<Tamami's Room>
+365 Miss Chiori, killed? What's going on? Nobody told me anything about...
+366 Oh, no. It's nothing.
+367 To think that Miss Chiori has been killed... It can't be...
+368 You got Indra's Wrath!
+369 ^<Orochi's Room>
+370 ^<Beppu's Room>
+371 Who the hell killed Miss Chiori...? When I find out, I'll murder him.
+372 Kinugawa? Don't know.
+373 The Mill House? Don't know it.
+374 ^<Arima's Room>
+375 You got an Antidote!
+376 This seems to be the music room.
+377 There's a big piano.
+378 A piano... It's been a while.
+379 Oh? You talk as if you could play it, Mizuki.
+380 'Course I can. I'm not bad on the piano, if I say so myself. I'll play you somethin' next time.
+381 Next time, hm... I wonder.
+382 It's a splendid piano.
+383 Take a closer look?<15>Yes/No
+384 It's a splendid piano. The lid over the keys is closed.
+385 Open the lid?<15>Yes/No
+386 There's something lying on the keys.
+387 It's a rectangular piece of paper. There are holes in it here and there, and an arrow is drawn on it.
+388 I think I'd better hold on to this.
+389 You got the Paper with Holes!
+390 This piano has an automatic playing device.
+391 Set it going?<15>Yes/No
+392 It's a sad melody.
+393 Oh! What am I doing, you ask?
+394 I forgot to lock this door yesterday, so I was just locking it now.
+395 Um, what is this place...?
+396 It's the food storeroom.
+397 ...Oh, please don't tell Mr. Kinugawa about this. He'd cut my wages.
+398 To think that Miss Chiori has been killed...
+399 Can you think of anything to do with the murder?
+400 Well... What are we to do now?
+401 The key to the boat is gone, and we can't even leave the island.
+402 And besides... what's going to happen to this month's wages?
+403 I'd better not wander about as I please.
+404 It's a cup.
+405 I'm Orochi. I work here in the mansion.
+406 Oh, sir. If you walk around in those wet clothes, you'll catch cold.
+407 What sort of person is the master of this house... Chiori Nakamura?
+408 Miss Chiori is the daughter of the architect, Mr. Seiji Nakamura.
+409 She inherited Mr. Seiji's fortune, and she's terribly, terribly rich.
+410 ...Pardon? Why did she invite you here?
+411 I'm afraid I couldn't say. Please ask Miss Chiori herself.
+412 Nightmares? I don't really understand it. I only work here because the wages are good.
+413 Miss Chiori's father? Well...
+414 I only came here a year ago. The mansion had been rebuilt by then, and there wasn't a trace of the fire anywhere...
+415 Maybe I'd better not wander about too freely.
+416 You got Sylph's Lament!
+417 Here, take a good look.
+418 Ah, Miruko. So this is where you were.
+419 Ah, Miruko. Here you are this time.
+420 Did you find anything?
+421 Mm. This was on the easel over there.
+422 It looks like a paintbrush. The end of the handle has a funny shape.
+423 It looks like a paintbrush.
+424 The end of the handle looks a bit like a key, doesn't it?
+425 Doesn't it? I don't think it's just a paintbrush. It bothers me. Shall we take it along?
+426 Take it?<15>Yes/No
+427 You got the Paintbrush!
+428 ...Oh yes, Miruko.
+429 Ranko's been looking at the computer in... in Chiori's study over there.
+430 And she found some data that looks important. So she wants you to come right away.
+431 All right. Let's go.
+432 There's an easel. Does Chiori paint in here?
+433 There's an easel. Did Chiori use to paint in here?
+434 There's something on the easel. This is...
+435 There's something on the easel.
+436 It's a paintbrush.
+437 There's a rather strange picture hanging in Chiori's sitting room. Did you see it?
+438 What on earth is the matter?
+439 Something is wrong with Miss Chiori.
+440 What?
+441 However often I call, there is no answer.
+442 Nobody has seen Miss Chiori this morning. She ought to be in her bedroom...
+443 Miss Chiori is a person of very regular habits. Nothing like this has ever happened before.
+444 And so... I am afraid something serious may have happened...
+445 It's a big house, but there's nothin' much in it.
+446 If I remember rightly, this is my room.
+447 It wasn't this room.
+448 This is Mizuki's room.
+449 This is Miruko's room.
+450 This is Souichi's room.
+451 This seems to be the guest room Souichi is using.
+452 This seems to be the guest room Miruko is using.
+453 Ah, Miruko. Here you are.
+454 I was having a little rest.
+455 Miruko is taking a shower.
+456 ...I'll come back later.
+457 ...It's locked.
+458 Miruko?
+459 <0c01>? I was just about to have a shower... Do you want something?
+460 Oh, don't tell me... Did you want to join me?
+461 Whaaat!?
+462 Teehee. Only joking.
+463 There's a sunroom right above the drawing room. Have you been up there yet?
+464 Oh, and another thing...
+465 Please make use of this room, sir.
+466 Here is a change of clothes.
+467 When you have changed, please come to the drawing room on the ground floor. Everyone is waiting there.
+468 The drawing room is beside the entrance hall.
+469 Change clothes?<15>Change clothes/Walk round the mansion
+470 Oh... I really am tired.<15>Go to sleep now/Look back on the day
+471 Let me think back over things a little.
+472 I... <0c01> Koga, was invited to Tsunojima by Chiori Nakamura, the mistress of the Blue Mansion. ...So it seems.
+473 I was late for the appointed time, and so I missed the boat that had been sent for me. ...So it seems.
+474 Then the boat that agreed to take me across to the island capsized. ...So it seems.
+475 I was thrown into the sea and, by good luck, washed up on the shore of Tsunojima.
+476 But in the shock of the accident, I lost my memory...
+477 The creepy monsters that attacked me in the forest... ...Just like a nightmare.
+478 And in this Blue Mansion, when I reached it at last, the three guests I met...
+479 Souichi Akagi, an actor. Miruko Kawaguchi, an editor. Mizuki Kitahama, a high school student.
+480 Then Chiori Nakamura appeared, with her wild story...
+481 The special function of the mansions built by the architect Seiji Nakamura...
+482 Catching people's nightmares, absorbing them, amplifying them... ...Nightmare amplifiers?
+483 It's because of Seiji's mansions, she says, that nightmares have vanished from people's sleep.
+484 And if nothing is done, the world will come to an end, she says.
+485 To prevent that, she called the four of us, who have the Power to see nightmares. ...So she says.
+486 Can such a thing really be...?
+487 ...I don't know. I just don't know.
+488 I don't know who I am, either. I don't even know where I lived.
+489 Oh... There really is nothing but things I don't know.
+490 I'd better get some sleep.
+491 And that night, once again, I had a terrible dream...
+492 I feel sort of sluggish. And a bit feverish...
+493 I wonder if I've caught a cold.
+494 Take some vitamins?<15>Yes/No
+495 You took some vitamins!
+496 They're vitamins.
+497 You got Vitamins!
+498 Three tablets at a time...
+499 I'm fine now, so there's no need to take any.
+500 Are you awake, sir?
+501 Oh, yes. What is it?
+502 Something terrible has... Please come at once.
+503 Everyone is waiting. Please, hurry.
+504 <1601>Take a rest?<15>Yes/No
+505 <1601>Save the game?<15>Yes/No
+506 You got the Plan of the Blue Mansion!
+507 This seems to be the guest room Mizuki is using.
+508 You got Leblanc's Bangle!
+509 Hey, you're late.
+510 Are you all right? You look pale.
+511 Miss Chiori can't have gone out of the house.
+512 Whenever she goes out, she always tells somebody.
+513 She isn't in her sitting room over there, or in the study.
+514 We've searched every corner of the mansion. But she's nowhere to be found...
+515 The door is still locked. What is more, it seems to have been bolted from the inside...
+516 So Miss Chiori must be in there. And yet, however often I call, there is no answer...
+517 Heeey, Chiori. If you're in there, say something.
+518 Miss Chiori Nakamuraaa. Telegram for you. If you're not in, I'll take it away agaaain.
+519 The keyhole... What if we tried looking in through it?
+520 Th-this is... Mr. Kinugawa?
+521 So something... something serious has happened?
+522 Please, look for yourself.
+523 Oh, Miss Chiori...
+524 What the hell is going on?
+525 Miss Chiori is lying on the floor.
+526 Seriously?
+527 And the key to the room has fallen beside her.
+528 Then we can't get into this room? Isn't there a spare key?
+529 There is not. The key to this bedroom is a special one. Not even the master key will open it.
+530 Let's break the door down. What else can we do?
+531 I have telephoned.
+532 Then the police will be here soon.
+533 No. I do not think the police will come.
+534 What do you mean?
+535 It seems last night's storm has cut the line. The telephone does not work.
+536 But you just said you had telephoned...
+537 I did not say that I got through.
+538 Oh, no...
+539 I know. Has anybody got a mobile phone?
+540 Nobody has one...
+541 That's no good, Miruko. Even if we did have one, we're so far from land here, there'd be no signal, I bet.
+542 Oh, right. Of course...
+543 Which means that somebody has to go to the mainland by boat and report it.
+544 Ah, Beppu. Will you go?
+545 The storm has passed, so it ought to be possible to take the boat out.
+546 Right.
+547 Even if the police do come, it won't be for quite a while yet.
+548 In that case, perhaps I'd better examine the scene properly now...
+549 Come in, everyone.
+550 We don't know when the police will come, but we must see to it that the scene is properly preserved for them.
+551 Mr. Kinugawa, please close the door.
+552 Very good.
+553 Do you have any packing tape?
+554 Yes, we do.
+555 Then please fetch it at once.
+556 May I ask what you intend to use it for?
+557 We've broken the lock, so I want to tape up the door and seal this room.
+558 So that nobody goes in without permission.
+559 And if somebody does go in, so that we can tell afterwards.
+560 I see. Very good.
+561 Beppu. I am sorry, but would you bring some packing tape at once?
+562 There, that will do.
+563 Now then. Suppose we go and search the mansion.
+564 I think I'll start with the ground floor.
+565 It's a big clock.
+566 It's the door to the murder scene. It's been sealed with packing tape.
+567 ^<Chiori's Sitting Room>
+568 So this is where you were, Miruko.
+569 Oh, <0c01>. I asked Mr. Kinugawa to unlock it for me.
+570 They say Chiori used this as her sitting room. I thought there might be some sort of clue here.
+571 Nothing so far. But all the same...
+572 Look at this. It's a rather strange picture, isn't it?
+573 To think that something like this was hidden here...
+574 I'm curious about this hidden safe.
+575 It's a rather strange picture, isn't it? Come to think of it, there was a room with an easel upstairs.
+576 I see. So what was in the safe was... a decagonal key.
+577 It's a big picture.
+578 It has the artist's signature.
+579 It's signed "ISSEI".
+580 So it's by a painter called Issei. And also...
+581 There's a little hole in the corner of the frame. What can it be? It's too odd to be just a scratch...
+582 There's a little hole in the corner of the frame. It's almost like...
+583 I know, I bet with this...
+584 You put the end of the paintbrush into the hole in the frame!
+585 Ah!
+586 It looks like a hidden safe.
+587 It looks like a hidden safe. There's something like a calculator on its door.
+588 There's something like a calculator, with numbers on it. An electronic lock... I suppose.
+589 Enter a number?<15>Yes/No
+590 The door opened!
+591 There's a key in the safe!
+592 This polygon... A decagon? That's it. A decagonal key...
+593 You got the Decagonal Key!
+594 So it won't open unless you press the right numbers.
+595 It looks as if it won't open unless you press the right numbers.
+596 I know. What if I put the paper with holes over the table of numbers?
+597 You got the Mysterious Number Table!
+598 It's a key to something. There's a design of a polygon on its head.
+599 There doesn't seem to be anything else.
+600 Maybe I should look around some more before I go out into the hallway.
+601 ^<Chiori's Study>
+602 Ah, Ranko. The drawing room a moment ago, and now the study... You really are a busy person.
+603 Heh heh heh. A great detective appears and vanishes like a phantom.
+604 Isn't it phantom thieves who do that, not great detectives?
+605 Never mind, never mind. Don't fuss over trifles. You'll never be a great man that way.
+606 I don't particularly want to be a great man...
+607 And besides...
+608 ...I still don't even know who I am or where I come from.
+609 Did you find something?
+610 Look, look at this. It seems to be the computer Chiori used...
+611 Let's have a little look, shall we?
+612 There's a file like this in the database...
+613 "Nightmare"... Let's see what's in it.
+614 Hmm. This is...
+615 I think we'd better show this to the other two as well.
+616 Sorry, <0c01>, but would you go and fetch Miruko and Mizuki?
+617 What about Mizuki? You have to bring him too.
+618 You took your time. Well then, shall we call up the data?
+619 Which one shall we read?<15>1: Seiji Nakamura/2: The Blue Mansion/3: The Decagon House/4: The Power of Nightmare/5: Function of the Mansions
+620 Which one shall we read next?<15>1: Seiji Nakamura/2: The Blue Mansion/3: The Decagon House/4: The Power of Nightmare/5: Function of the Mansions
+621 Oh, look. There are new entries on the screen...
+622 Oh, you're right.
+623 Which one shall we read next?<15>1: Seiji Nakamura/2: The Blue Mansion/3: The Decagon House/4: The Power of Nightmare/5: Function of the Mansions/6: The Mill House/7: The Labyrinth House/8: The Doll House/9: The Clock House/10: The Nightmare Forest
+624 Oh, there's another...
+625 ..."The Last Mansion", it says.
+626 We have to read this one too.
+627 11: The Last Mansion
+628 The Last Mansion is a mansion designed by Seiji Nakamura in the last years of his life. It is said to be the ultimate Nightmare amplifier, but the details are unknown. The energy of the Nightmare, absorbed and amplified in mansions across the country, is said to be sent to the Last Mansion through the Nightmare Tablets.
+629 The Last Mansion feeds on that energy, growing towards completion. When the Great Nightmare is released from the completed Last Mansion, the real world will lose its present form entirely.
+630 You're kiddin'.
+631 So this is... the "still more terrible secret" Chiori talked about last night?
+632 And she was going to tell us about it today?
+633 Probably. But before she could, somebody killed her.
+634 Then... it was to keep her from telling us?
+635 So there's somebody around who's like an agent of the Nightmare.
+636 But even so...
+637 When she'd told us this, what did Chiori want us to do about it?
+638 Prevent the completion of the Last Mansion, maybe?
+639 But how...? It looks as if nobody even knows where it's been built.
+640 Did she want us to find it and smash it up?
+641 Hmm. The Nightmare Tablets it mentions here... I think it's about these.
+642 What do you mean?
+643 The energy of the Nightmare is sent to the Last Mansion through the Nightmare Tablets... It says so, doesn't it?
+644 So if we were to destroy those Nightmare Tablets, or carry them off...
+645 I see. Which means...
+646 First of all we have to go to those "mansions across the country" where the Nightmare Tablets are kept.
+647 Exactly. But... hmm.
+648 For the time being we can't get off this island, so there's nothing we can do.
+649 Um... In the part about the Decagon House that we read just now...
+650 What about it?
+651 I have a feeling there was something odd written there...
+652 Something odd? Wait a moment. Let's have a look.
+653 3: The Decagon House
+654 The annex to Seiji Nakamura's residence on Tsunojima. Like the Blue Mansion, the main building, it is a Western-style house designed by Seiji himself. As its name suggests, the whole building is a regular decagon when seen from the sky.
+655 This building now holds within it a space that transcends the laws of reality. When one with ties to it, and with the Power, opens the door, there a Path shall be born.
+656 Here it is. The last part...
+657 "When one with ties to it, and with the Power, opens the door, there a Path shall be born."
+658 What does it mean?
+659 I'm not sure, but that bit about "a Path shall be born" somehow...
+660 You have a point.
+661 Well then, shall we go to the Decagon House?
+662 Right. We'll get nowhere just stayin' here.
+663 Yes. But before that...
+664 I haven't searched the library next door properly yet. I just can't help feeling there's something there...
+665 Let's go to the Decagon House.
+666 How about taking this laptop along with us?
+667 You got the Computer!
+668 I do think it would be handy to take it along.
+669 There's a laptop computer.
+670 1: Seiji Nakamura
+671 An architect who was called a singular genius. Known for having built eccentric mansions, each with a design all its own, across the country. It is said that the buildings he designed often had some kind of trick built into them, such as hidden rooms and secret passages.
+672 He lived in the Blue Mansion on Tsunojima with his wife Kazue and his only daughter Chiori, but burned to death two years ago when the mansion caught fire. His wife Kazue died in the same fire. Chiori escaped.
+673 2: The Blue Mansion
+674 The popular name of Seiji Nakamura's residence on Tsunojima, an island off the east coast of Kyushu. A Western-style mansion, designed and built by Seiji himself twenty years ago, with "blue" as the motif of the whole. Burned to the ground two years ago in an accidental fire. Later rebuilt exactly as it was before by Chiori Nakamura, who had escaped.
+675 The annex to Seiji Nakamura's residence on Tsunojima. Like the Blue Mansion, it is a Western-style house designed by Seiji himself. As its name suggests, the whole building is a regular decagon when seen from the sky. This building now holds within it a space that transcends the laws of reality. When one with ties to it, and with the Power, opens the door, there a Path shall be born.
+676 This emblem... It's the same as the design on the key we found in the hidden safe.
+677 4: The Power of Nightmare
+678 The source of Reality is people's Illusion, and the source of the Nightmare, too, is people's Illusion. The essence of the Nightmare is the Power to be free of a fixed Reality. It is a Power that every person has.
+679 The Power to resist Reality, the Power to make reality nothing, and even the Power to alter reality... Often, however, these are kept locked up inside people by the pressure of institutions that seek to stabilise Reality as an unshakable thing.
+680 What's all this? I can't make head or tail of it.
+681 What it's trying to say, in short, is that the Nightmare is a Power.
+682 So people who no longer have nightmares have lost that Power?
+683 Right. And so we, who still have nightmares, have the Power...
+684 5: Function of the Mansions
+685 Some of the mansions Seiji Nakamura designed have the function of taking in people's Nightmares as Power. The Nightmares taken in are amplified by the mansion, at times greatly distorted... and in time another space will be formed, one that might be called the Nightmare World.
+686 The mansions believed to have this function to a marked degree are the following four./The Mill House/The Labyrinth House/The Doll House/The Clock House
+687 6: The Mill House
+688 Stands in the mountains of Okayama Prefecture. Designed by Seiji Nakamura at the request of Kiichi Fujinuma, son of the visionary painter Issei Fujinuma. Its name comes from the enormous triple waterwheel built onto the building.
+689 Okayama... A waterwheel... An enormous triple waterwheel?
+690 Does it remind you of something?
+691 Nah, it's just...
+692 I might have been to this Mill House before.
+693 It was when I was a kid. I remember seein' a huge mansion with a waterwheel, deep in the mountains somewhere.
+694 I'm pretty sure that was in Okayama...
+695 7: The Labyrinth House
+696 Stands near the tip of the Tango Peninsula. Designed by Seiji Nakamura at the request of the mystery writer Yotaro Miyagaki. Its name comes from the complicated maze built inside the building.
+697 The Tango Peninsula is far up in the north of Kyoto Prefecture, isn't it?
+698 The Labyrinth House... Ah, I thought so.
+699 Do you know it, Miruko?
+700 I've been there before, just once.
+701 Yotaro Miyagaki has written several books for our company too. The editor in charge of him took me along once...
+702 Did you know it was one of Seiji Nakamura's mansions?
+703 ...Yes. I vaguely remember hearing something like that. But that place is now...
+704 8: The Doll House
+705 Stands on the outskirts of Kyoto City. Designed by Seiji Nakamura at the request of the doll maker Koyo Hiryu. Its name comes from the many dolls placed all over the building.
+706 Kyoto... Kyoto City.
+707 Well, well. Koyo Hiryu, of all people.
+708 You don't mean you know the Doll House, Ranko?
+709 You could say so.
+710 Then Souichi knows it too?
+711 Yes. But...
+712 I don't think Souichi wants to remember. Not that house, and not Koyo Hiryu either...
+713 9: The Clock House
+714 Stands on the outskirts of Kamakura City. Designed by Seiji Nakamura at the request of Michinori Koga, chairman of Koga Precision Clocks. Its name comes from the shape of the building, which looks like an enormous pendulum clock when seen from the sky, from the clock tower built beside it, and from the many antique clocks collected inside.
+715 Kamakura... A clock tower... Koga...
+716 ...Oh.
+717 Hey, <0c01>, what's wrong?
+718 ...Oh, no. I just felt as if I was about to remember something.
+719 Did your memory come back?
+720 ...No. Something did come into my head, but it's already...
+721 I see.
+722 There, there. Don't rush it. You're sure to remember before long.
+723 I reckon you've got somethin' to do with this Clock House yourself, <0c01>.
+724 It says that a man called Michinori Koga had it built. He has the same surname. Is he a relative of yours, <0c01>?
+725 ...I wonder. I really don't know.
+726 10: The Nightmare Forest
+727 If the influence of the Nightmare goes on growing, the forest of Tsunojima can be expected to turn half into the Nightmare World. Nightmares of every kind will take the shape of monsters and appear in the forest. In time, even the Legendary Killer may come to haunt it.
+728 Ah. So the monsters we met in the forest just now really were...
+729 What's "the Legendary Killer" when it's at home?
+730 Ah. So those monsters in the forest really were...
+731 ^<Library>
+732 I think there's something in this room. Call it a great detective's hunch. Give me a hand.
+733 There's an awful lot of books.
+734 "A Great Detective's Hunch"... It looks like a dull book.
+735 There's something between the pages of the book.
+736 It's a rectangular piece of paper. It has lots of numbers written on it.
+737 Did you find something?
+738 Just this...
+739 Hmm, hmm. It looks like some sort of cipher.
+740 A cipher...
+741 Let's take it with us.
+742 You got the Number Table!
+743 Now then. Suppose we all go to the Decagon House.
+744 About that computer just now, how about taking it along with us?
+745 There's a book called "A Great Detective's Hunch".
+746 There are rows and rows of books.
+747 Chiori!?
+748 Nnngh...
+749 H-hey, what's wrong? Are you all right?
+750 Just a moment, if you please.
+751 "If you please"...? And that voice just now sounded like a woman's.
+752 What on earth is going on?
+753 Who are you? What happened to Souichi?
+754 What are you talking about? I am Souichi.
+755 Also known as the great detective Ranko.
+756 Whaaat?
+757 Miruko. This... You don't think it's one of them split personalities?
+758 A rather keen deduction, Mizuki.
+759 Exactly so. I am the second personality of Souichi Akagi...
+760 The great detective of the century, Ranko Edogawa!
+761 Now that a great detective has appeared on the scene, you will all have to follow my instructions from here on. Is that clear?
+762 ...Very good, my dear detective.
+763 The scene has to be preserved. Everyone, please don't move from where you are without permission.
+764 And you, the butler... Mr. Kinugawa. Please telephone the police at once.
+765 So this is the key to this bedroom?
+766 Yes. There is no doubt about it.
+767 And you say there is no spare?
+768 There is not. As I said before, the key to this door is a special one, unlike those of the other rooms.
+769 And so it cannot be opened even with the master key of this house.
+770 Mm-hm.
+771 Then I'll leave this key in your care for now. Please keep it somewhere safe.
+772 The inside lock too... The bolt does seem to have been drawn.
+773 Hmm, I see, I see.
+774 I'm sure there's some clue here.
+775 Yes, that's just it. You noticed too, didn't you?
+776 Chiori Nakamura was beaten to death. Somebody struck her with something.
+777 But there's nothing in this room that looks like the weapon.
+778 Where did the weapon go?
+779 What do you think?
+780 Um... The killer took it away somewhere?
+781 That's quite likely. And then...
+782 It doesn't look as if the blood spurted from the wound, so the killer may have got away without a drop on them.
+783 The door of the room was locked. And on top of that, it was bolted from the inside.
+784 All the windows are locked from the inside, too.
+785 And when we came in, there was nobody here but the dead woman.
+786 In other words, this is a locked-room murder.
+787 I expect that clock was knocked down and broken while Chiori was struggling with the killer.
+788 There's no blood on it, so it wasn't used as the weapon.
+789 The hands have stopped at three. So the crime must have taken place at about three in the morning...
+790 I suppose I should ask everyone for their alibi at that time.
+791 I... or rather, Souichi was fast asleep, so I don't have one.
+792 Something... bothers me. I wonder if there isn't still something hidden in this room that might be a clue.
+793 So you noticed too? Chiori Nakamura was beaten to death. Somebody struck her with something.
+794 This is clearly a locked-room murder. You don't come across a case like this every day.
+795 Nobody has an alibi, then. And Beppu, who's gone to take the boat out, won't have one either, I dare say.
+796 In other words, everyone except me is a suspect.
+797 Hang on. How come you're the only one left out?
+798 Why, naturally.
+799 I am the great detective Ranko Edogawa. I can hardly be the killer.
+800 I'm not so sure about that.
+801 It happens often enough that the detective turns out to be the killer...
+802 And for one thing, at that hour you weren't "the great detective Ranko", you were Souichi Akagi.
+803 A rather keen observation. Well, very good.
+804 Then let me put it this way.
+805 Everyone present here is a suspect.
+806 Then, my dear detective, what do you make of the mystery of the locked room?
+807 I can't say anything yet. I'm just about to start thinking about it.
+808 So in the end you don't know a thing, right?
+809 Never mind. If I solved it straight away, it would be no fun.
+810 A great detective only presents her brilliant deductions at the very, very end.
+811 I think the police will come and solve it before that...
+812 The police ain't coming.
+813 Why not?
+814 The boat's engine key is gone.
+815 What do you mean?
+816 It's not where it's always kept.
+817 Where was the key kept?
+818 In the hut by the jetty. It was in the desk drawer.
+819 Who knew about that?
+820 Everybody in this house knows.
+821 The telephone doesn't work. The boat can't be used.
+822 So now we have no way at all of getting in touch with the outside.
+823 A noise in the night? Well... I didn't hear anything in particular.
+824 I was still awake, but I was only reading a book in bed.
+825 Can anybody vouch for me? Of course not.
+826 Is the killer someone in this mansion? Or did somebody sneak in from outside...? Which could it be?
+827 A noise in the night? I didn't hear nothin'.
+828 Three in the mornin'? I was asleep.
+829 Maybe we'll all get killed now, one after another.
+830 And then there were none... eh?
+831 If I remember correctly, I last saw Miss Chiori at about midnight last night.
+832 At that hour I had long since gone to bed.
+833 There is no doubt that this is the only key to this room.
+834 Last night? I didn't...
+835 I have trouble sleeping. So I took a sleeping pill... and slept like a log.
+836 I never dreamed that such a thing could happen in this mansion...
+837 I didn't notice anything out of the ordinary.
+838 At about three in the morning...
+839 Um...
+840 What is it?
+841 I have a feeling that the music box that was in this room is gone.
+842 A music box? Did the killer take it away?
+843 Three in the morning? I was already asleep...
+844 Um... I have a feeling that the music box that was in this room is gone.
+845 I was getting things ready for breakfast... but I didn't notice anything.
+846 I don't stay up late, so I was already asleep by then.
+847 Ah... So Miss Chiori will never taste my cooking again.
+848 There's nobody in this house who'd kill Miss Chiori.
+849 The killer came from outside. Wasn't it one of you lot?
+850 ...I was asleep too, of course.
+851 ...But what was that?
+852 ...That nightmare?
+853 ...A prophetic dream?
+854 I saw what was about to happen in a dream... Could that be what it was?
+855 There's a key of some kind in the drawer.
+856 Hmm. A key. There's some sort of design carved on it... Where is it for, I wonder?
+857 Tell me, Mr. Kinugawa. Have you seen this key before?
+858 This is probably the key to a room in the Decagon House. You see, there is a design here.
+859 I seem to recall that one of the rooms in the Decagon House has a door with the same design carved on it.
+860 The Decagon House...
+861 That's the funny-shaped house over there, isn't it?
+862 It was built by the late Mr. Seiji as an annex to this Blue Mansion.
+863 Then I suppose it has no direct connection with this murder.
+864 I'll leave this one in your care too, for the time being.
+865 There's no doubt she was beaten to death.
+866 There's a wound on her head. It looks as if she was hit with something blunt. There's blood, but it doesn't seem to have spurted out.
+867 I can't see anything that might be the weapon anywhere.
+868 No, <0c01>. Don't leave without permission.
+869 The door was locked, and its key was inside the room. The bolt had been drawn from the inside, too.
+870 I can't see any sign that it's been tampered with.
+871 The hands of the clock have stopped at three, all right.
+872 Three o'clock...
+873 A clock has fallen down. ...It's broken. The hands have stopped at three.
+874 That's...
+875 The windows are locked from the inside.
+876 There's nothing suspicious about it at all.
+877 There's a wardrobe. Nothing unusual about it.
+878 ^<Breakfast Room>
+879 ^<Courtyard>
+880 You got the Pimpernel Ring!

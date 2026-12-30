@@ -1,0 +1,407 @@
+1 Walk-around test<15>Yes/No
+2 Blue Mansion test<15>Yes/No
+3 From where?<15>Ch. 5 (after Labyrinth, 2)/Ch. 7 (after Doll House, 3)/Ch. 8 (time leap, 3)/Ch. 9 (after Clock House, 3)
+4 Chapter opening test<15>Yes/No
+5 Which chapter?<15>Ch. 3 (after Mill House, 1)/Ch. 5 (after Labyrinth, 2)/Ch. 7 (after Doll House, 3)/Ch. 9 (after Clock House, 3)
+6 When?<15>Thunder Tackle/To Mill House/After Yurie joins/To Labyrinth House/Back from Labyrinth/To Doll House/Back from Doll House/To Clock House/To Decagon basement/To Last Mansion
+7 When?<15>After tackle/Door opens 1/Door opens 2
+8 When?<15>Return room/After the above/Does Yurie dream?
+9 When?<15>Door opens 1/Door opens 2
+10 When?<15>Return room/After the above/Moved the boat (Ranko)/Walking alone
+11 When?<15>Return room/After the above/Yukiya & Maya
+12 When?<15>Return room/After the above/Chiori's real killer/Cup in the table/Basement found/Read the diary
+13 When?<15>Before finding Seiji/After the above
+14 From where?<15>Don't choose/Before return room/Return room/Basement entrance/Before Seiji's room/Seiji's bedroom/Basement Baku shop
+15 <0c01>, it's dangerous outside!
+16 You got Floppy 2!
+17 ...It's become a perfectly ordinary room. And it used to lead to the Mill House.
+18 You got an NP Capsule!
+19 ...It's become a perfectly ordinary room. And it used to lead to the Doll House.
+20 You got Hammett's Earring!
+21 You got a Healing Voice!
+22 There are lots of coffee cups. Every one is a polygon... They're decagonal cups.
+23 There's a way down to a basement here, of all places!
+24 The Mill House, the Labyrinth House,
+25 the Doll House, and the Clock House.
+26 Now that we have destroyed
+27 the Nightmare that nested in all four...
+28 what in the world
+29 can be waiting for us?
+30 What is about to happen?
+31 ...I have a feeling
+32 that by then
+33 I already half knew.
+34 What are we to do now?
+35 We've recovered all four of the Nightmare Tablets, so there should be nothing left to send energy to the Last Mansion...
+36 And yet here we are... back on Tsunojima again.
+37 It isn't over yet. ...That's what it means.
+38 It's not over yet. The power of the Nightmare isn't gone.
+39 ...The Last Mansion may be very close to completion. And so...
+40 What are we to do?
+41 As the endless darkness swallowed me,
+42 something crossed my mind.
+43 ...What is it?
+44 ...What is this uneasy feeling?
+45 The good old Decagon House again.
+46 Now then. That leaves just one locked door...
+47 The one to the Clock House.
+48 The mansion Seiji Nakamura designed for Michinori Koga, chairman of Koga Precision Clocks... On the outskirts of Kamakura, wasn't it?
+49 That's what it said in the database.
+50 Koga Precision Clocks is a famous firm...
+51 Going by the surname, <0c01>, you must be a relative of his after all.
+52 You still can't remember anything about that?
+53 ...No. Um...
+54 ...Hmph. Well, anyway, let's get back to the Blue Mansion.
+55 There's Mizuki and Miruko to think about. And the matter of the vanished body, too...
+56 A vanished body? What's that?
+57 I'll explain it to you properly later, Maya.
+58 Right, let's go.
+59 Outside the gate, just as before,
+60 endless darkness lay in wait.
+61 And the Path
+62 led us once again
+63 to Tsunojima.
+64 Ah, it's the Decagon House again...
+65 Just as I expected.
+66 It feels as if a lot of time has passed since we came to this island, and it also feels as if none has...
+67 Perhaps in a world ruled by the Nightmare, time flows differently from the real world.
+68 Anyway, let's go back to the Blue Mansion. I'm worried about Mizuki, too. All right, Yurie?
+69 The moment we left the gate of the Mill House,
+70 we were swallowed up
+71 by endless darkness.
+72 And then...
+73 This is... a room in the Decagon House?
+74 The Decagon House?
+75 There's an island called Tsunojima off the coast of Kyushu, and the Blue Mansion and the Decagon House stand on it.
+76 It was from the Decagon House that we flew to the Mill House in the first place...
+77 It looks as if we've come right back to where we started.
+78 I thought so. So that's how it works.
+79 How come? We beat the Nightmare of the Mill House, didn't we?
+80 All the others got out all right. Why is it just us that...?
+81 Does it mean the power of the Nightmare isn't gone?
+82 Or... is it because we have the Power to see nightmares?
+83 Both, I'd say.
+84 There are three more of these mansions of Seiji's, aren't there? The Labyrinth House, the Doll House... and the Clock House.
+85 We did manage to recover the Nightmare Tablet that was in the Mill House...
+86 But the Nightmare is still being amplified in the other mansions, and its energy is being sent to the Last Mansion, right?
+87 Somewhere, the Last Mansion is steadily growing, coming closer and closer to completion...
+88 That is what the database said, yes.
+89 It may not be complete yet, but the Last Mansion might already have become active.
+90 And we, with our Nightmare Power, are being influenced by it...
+91 Would you believe it? So unless we do somethin' about the Last Mansion, we're stuck?
+92 It looks as if we'll just have to brace ourselves.
+93 You got the Panorama Ring!
+94 ...It's become a perfectly ordinary room. And it used to lead to the Clock House.
+95 You got Knox's Earring!
+96 ...It's become a perfectly ordinary room. And it used to lead to the Labyrinth House.
+97 You got Simenon's Pendant!
+98 Huh? There are small holes in the floor.
+99 You got a Hope of Reunion!
+100 The pentagonal chair is fitted into the holes.
+101 There's nothing left in the cupboard.
+102 What are these holes? They don't look natural...
+103 Five pentagonal holes, laid out in a pentagon...
+104 You fitted the legs of the pentagonal chair into the holes!
+105 There's a hidden cupboard here, of all places!
+106 There's a key inside.
+107 There are keys inside. Two of them.
+108 There are two keys, a gold one and a silver one. Both have pentagonal shafts... What are they for?
+109 What will you do?<15>Take them/Eat them
+110 You got the Golden Key and the Silver Key!
+111 Stop being silly.
+112 Are you an idiot? Don't eat those.
+113 You mustn't eat things like that!
+114 I suppose this is no time for silliness.
+115 There's something I have to tell you...
+116 What is it?
+117 What is it?
+118 In the clock tower of the Clock House, when I was sucked into that black hole... the Path of Time, that was when I...
+119 I had an experience you'll never believe. Something quite unbelievable...
+120 ...What do you mean?
+121 I was the one who killed her... who killed Chiori Nakamura. That's what it comes to.
+122 But that's...
+123 At that moment... when I was sucked into the Path of Time...
+124 I think I fell into a kind of crack in time and space that the Nightmare of the Clock House had made.
+125 And so I went to that night... Only my mind flew back to that first night after I came to Tsunojima. I made a time leap.
+126 It probably only happened to me because I have such deep ties to that mansion...
+127 Didn't you just lose consciousness and have a dream?
+128 No. It wasn't a dream... I don't think.
+129 And with that, everything fits. Don't you see?
+130 Nobody but the people who live in the mansion could have known about that secret passage, or how to open its door.
+131 And in fact, I had no idea that such a thing existed. At least, not on the night of the murder...
+132 But once I'd made the time leap from the clock tower to that night, my mind did already know about it...
+133 I knew there was an underground passage from the storeroom to the bedroom, and I knew how to open the door... And so...
+134 That is what made such a crime possible.
+135 My own mind, from the future, moved my body on that night and committed that murder.
+136 And my mind of that night was experiencing it all in my sleep. As one of my terrible nightmares...
+137 ...What Chiori was saying to the mirror that time. That was...
+138 That as the conquest of the four mansions went on, the Nightmare Power of the four would grow?
+139 Yes. And that she would take in that Power and use it to complete the Last Mansion...
+140 It was an evil voice. And that shape I saw in the mirror for a moment, too...
+141 So in truth, she herself was the one who wanted the Last Mansion completed?
+142 She lied to us. She meant to...
+143 Oh, now that I think of it...
+144 Fatten the pig before you...
+145 What about it?
+146 No, nothing...
+147 In any case, there's no doubt that Chiori was going to use us. As one part of her plan...
+148 What plan?
+149 I don't know exactly... but to complete the Last Mansion and release the Great Nightmare into the real world. ...A plan like that.
+150 But that night I killed Chiori with these very hands...
+151 So her plan ought to have collapsed right there.
+152 Then why did the body vanish?
+153 ...I don't know.
+154 Oh, what on earth is going on?
+155 The room just now... That was one of the rooms that were locked.
+156 So it's a room just for coming back, I suppose.
+157 We have to hear what Yurie has to say. She's the one who told Mizuki about the Nightmare World, isn't she?
+158 That's right. Tell us, Yurie, how come you...
+159 Yurie, do you still have nightmares, even now?
+160 Nightmares... When I sleep, you mean?
+161 Yes. Do you?
+162 ...Yes, I do. Scary dreams come to me all the time.
+163 I see. So she has the gift, the same as us. And that's why she came flying here with us.
+164 Let's get back to the Blue Mansion for now. We can take our time and talk over some tea.
+165 It's locked. I push and pull, but it won't budge. What sort of room is it?
+166 There's something drawn on the door.
+167 There's something drawn on the door. It's some kind of... emblem.
+168 Oh. If I remember rightly, this was in the data on the computer, for the "Mill House"...
+169 You're right. It's the same as that emblem.
+170 And look, the key we found in Chiori's bedroom has the same design on it...
+171 So that's the key to this door?
+172 Old Kinugawa's lookin' after that one, ain't he? Right. Let's go and borrow it.
+173 This is the emblem of the Mill House. Mr. Kinugawa should have the key with the same design on it.
+174 That's odd. The key won't turn.
+175 The emblem on this key is the same as the one on the door, however I look at it.
+176 You're doing it wrong. Here, give it to me.
+177 Tch, why won't it turn?
+178 Hey, hey. You'll break the key if you're so rough with it.
+179 Let me do it.
+180 Oh, it's no good. Why won't it turn?
+181 Can't be helped. Shall I have a go?
+182 There. It turns all right, see?
+183 Why? Why does it open so easily when you use it, Mizuki?
+184 Why? Well, let's see... I reckon only somebody with a kind, pure heart can open it. You get that a lot in fairy tales.
+185 Oh, stop joking.
+186 Now, now, Miruko. It's open, so what does it matter?
+187 It does matter!
+188 Why couldn't we do it, when Mizuki could? I want to know the proper reason.
+189 Quite right. That's an important question.
+190 Waah. When did you...?
+191 I think I can guess why only Mizuki could open it.
+192 Think back. When we read the database on the computer...
+193 Mizuki said he might have been to the Mill House a long time ago, didn't he?
+194 That he remembered seeing a mansion with a turning waterwheel, deep in the mountains of Okayama.
+195 In other words, he is a person with ties to the Mill House. And then, those words in the entry on the Decagon House...
+196 "When one with ties to it, and with the Power, opens the door, there a Path shall be born." ...Remember?
+197 The emblem of the Mill House is drawn on this door. And so...
+198 Only Mizuki, the "one with ties" to the Mill House, could turn the key. Don't you think that's it?
+199 Then what about the doors of the other rooms? The key won't turn for anyone without ties to that mansion?
+200 Right. Miruko's must be the Labyrinth House.
+201 The Doll House is... Souichi's. And the Clock House is...
+202 Yours, <0c01>, perhaps?
+203 Well, we can think about the rest later. Now that we've finally got it unlocked...
+204 Go on, Mizuki.
+205 What?
+206 Open this door with your own hands. Now, I wonder what sort of Path will be born here?
+207 The door opened!
+208 Go inside?<15>Yes/No
+209 It's the same emblem as on that key. No doubt about it.
+210 ...It won't turn.
+211 Why...? Oh, I see.
+212 "When one with ties to it, and with the Power, opens the door, there a Path shall be born." So...
+213 Let me do it.
+214 It's open!
+215 Oh, I see. This key must be...
+216 Hmph, right. I suppose this one's no good unless I use it.
+217 What's drawn on this door is the emblem of the Doll House. So probably...
+218 It's open.
+219 I thought so.
+220 We've got no choice but to go in. We'll have to brace ourselves, just the three of us...
+221 ...It's open.
+222 What's this? There's a hole in the middle of the decagonal table...
+223 There's a hole in the middle of the decagonal table, and its shape is...
+224 It isn't a decagon. It's a hole with eleven sides...
+225 In a house full of decagons, just one thing with eleven sides... It seems to mean something.
+226 It isn't a decagon. It has eleven sides...
+227 In a house full of decagons, just one thing with eleven sides... And it's exactly the size of...
+228 You fitted the eleven-sided cup into the hole!
+229 ...What was that noise just now?
+230 The eleven-sided cup is fitted into the hole.
+231 It's a chair. The seat is a decagon.
+232 This door is locked too.
+233 Let me see. Hmph. For this one, I'll just...
+234 Ram it again? I don't think it's any use.
+235 Quiet. You never know until you try.
+236 There, you see?
+237 I'm not done yet.
+238 Space Shuttle Spiral Spin Attaaaack!!
+239 Dear oh dear. What are we goin' to do with him?
+240 There seems to be some special power at work on this door as well... That's how it feels, somehow.
+241 It does.
+242 I wonder if this has something to do with the Nightmare, too.
+243 Do we have to look for another key?
+244 Keys, keys, keys... This game's got nothin' but keys in it.
+245 Well, that's mansions for you.
+246 Anyway, let's search this place.
+247 What's the matter, everyone?
+248 Oh, you're back to normal? Nice work.
+249 Did I do something?
+250 This is the only chair with a different shape from the others.
+251 One of the chairs has a different shape.
+252 This is the only chair with a different shape from the others...
+253 The seat is a pentagon. It has five legs, and the legs are pentagonal too.
+254 You got the Pentagonal Chair!
+255 It's here. I'm sure it was here...
+256 The door is locked.
+257 It's locked. It's a solid-looking door. I don't think we could ram it down.
+258 The keyhole is a pentagon.
+259 You used the Silver Key!
+260 Wait. I don't believe it was this way.
+261 From here on, we are already inside the Last Mansion. Don't let your guard down.
+262 Read the diary?<15>Read it/Don't read it
+263 There's a notebook here... It looks like a diary.
+264 I wonder whose diary it is.
+265 It's torn, and the ink has run. I can hardly read any of it.
+266 ...Oh, but there are some pages I can read.
+267 You used the Golden Key!
+268 ...Why did the mansions I designed come to have such a power? To me, too, it is a mystery. The function of absorbing and amplifying the Nightmares of those who live there, and those who have to do with them. As the Nightmare at the core grows into a warped shape, it draws to itself the Nightmares of the world around it, and takes them in as well.
+269 ...Does it mean that I have, without intending to, hit upon something like a pressure point of this world... of this universe?
+270 Chiori is... No, that is not Chiori after all. It has a shape exactly like Chiori's, but it is something else./Ah, I knew that long ago, and yet...
+271 A great deal of time has passed since I was locked up in this basement room. For a long while now I have not even known what day or month it is./What is Kazue doing now?
+272 ...Chiori is already dead. It is high time that I admitted that fact./Chiori died. Years ago. She was in her first year at university. She was killed in an accident./And yet Chiori appeared before me again as if nothing had happened. She was Chiori herself in every last detail.
+273 I believed that Chiori's death had been a fiction. So did Kazue./We parted with the real world and set foot in the Nightmare... It is too late to realise that now./That is not Chiori after all. That is...
+274 That thing in the shape of Chiori gives me orders. It tells me to pour all the power I have into designing the ultimate mansion. A Nightmare amplifier so powerful that the mansions built so far cannot compare... Ah, if such a thing came into being, what would become of this world?
+275 ...I cannot do it.
+276 But for all that I think so, as an architect I feel a great attraction to this work. That, too, I cannot deny./The ultimate mansion, the Last Mansion of the architect Seiji Nakamura.../If I do not obey, it will kill Kazue. It says that too./What... am I to do?
+277 ...It is finished. The plans of the Last Mansion, at last./If it is ever really built, and completed in the true sense of the word, this world will...
+278 ...They say the Blue Mansion has burned down. And that Kazue died in the fire.../Ah, what a terrible thing to do...
+279 It means to build the Last Mansion where the Blue Mansion burned down, it says./There is nothing left for me but to pray. To pray that the Last Mansion will not be completed in its true sense./Even if a mansion is built according to those plans, that alone is not enough.
+280 At first, that mansion is no more than a vessel. Only when an enormous amount of the energy of the Nightmare is poured into it will it begin to run by itself, as the ultimate amplifier.../All I can do is pray that it never comes to that.
+281 This is... It seems to be Seiji Nakamura's diary.
+282 But didn't he die in the fire two years ago?
+283 I think the burned body that was found was a substitute, prepared beforehand.
+284 Seiji was in fact alive, and was held captive here all along. And the one who locked him up seems to have been Chiori.
+285 And Seiji drew up the plans of the Last Mansion here...
+286 There's somebody here!
+287 ...Seiji Nakamura? He's terribly haggard, but it's certainly the man in the photographs.
+288 Is he dead?
+289 No, he's alive. He has a pulse, and he's breathing...
+290 Are you all right? Mr. Seiji? Mr. Seiji Nakamura?
+291 Oh... If only Rika were here at a time like this.
+292 He has a pulse and he's breathing, but he seems to be very weak.
+293 It's no wonder, when he's been locked up all this time in a place like this.
+294 Lick lick, lick lick...
+295 Oh, hey! <0c01>.
+296 Lick lick... Woof!
+297 Ah, yes. This is the basement of the Decagon House...
+298 Why are you here? Who on earth are you, and how did you get in here?
+299 Chiori Nakamura asked us to come to this island, to Tsunojima.
+300 I'm Yurie.
+301 I'm Maya.
+302 Chiori asked you? But how did you come to this room...?
+303 Well, it's a long story. We've only just found the stairs to the basement...
+304 We read your diary. I think we have a rough idea of what happened...
+305 But even so, why on earth did she... Why did Chiori...
+306 That is not Chiori. The diary says so too, doesn't it?
+307 Yes. Chiori died when she was at university... Is that really true?
+308 We were told that you and your wife burned to death in a fire two years ago...
+309 It was all that thing's doing.
+310 It was that thing that set fire to the Blue Mansion, and through that Kazue... my wife burned to death... It told me so itself.
+311 And it was that thing, of course, that locked me up in here.
+312 That thing was... not Chiori. It was something else... something terribly evil, something not human...
+313 And you completed the plans of the Last Mansion here, didn't you?
+314 ...Yes.
+315 That mansion... What is happening to the Last Mansion now?
+316 It's turning into something terrible.
+317 Which means... that thing has got hold of the energy to complete the mansion.
+318 We were used for that. Because we have a stronger Nightmare Power than ordinary people...
+319 Three of our friends are already being held in that mansion...
+320 And the butler said so. That it's only a matter of time until she... until Chiori is fully revived. And when that happens...
+321 Until Chiori is revived? What do you mean by that?
+322 She was supposed to have died once. I... killed her with my own hands. But the body vanished, and they say it's because she came back to life...
+323 That thing is not human. And so...
+324 At any rate, I must thank you. If you had not come, it would only have been a matter of time until I died, too.
+325 Now then, shall we go?
+326 Let us go and save your friends.
+327 At the end of this underground passage there is a door that leads to that mansion.
+328 Really?
+329 I designed it, so nobody knows it better than I do. I'll show you the way.
+330 Are you strong enough?
+331 I can't say I'm very sure... For months on end, I have been locked up in this room here.
+332 The maid did at least bring me water and meals, but these last few days even that has stopped...
+333 Then first you should have something to eat, and rest a little...
+334 I shall leave that for you to decide.
+335 Are you going to leave Mr. Seiji like this!?
+336 I'm the last little baku. It gets dangerous from here on.
+337 Do you want to swap your coupons?<15>Yes/No
+386 It looks like you don't have enough to swap. Come back when you've collected lots.
+387 What will you swap them for?<15>HP Capsule: 3/Healing Voice: 5/Final HP: 8/Crane's Beak: 15/Simenon's Pendant: 18/Panorama Hat: 18/Panacea: 20/Baku Hat: 20/Baku Sword: 40/Baku Armour: 45/Never mind
+388 You received an HP Capsule!
+389 You received a Healing Voice!
+390 You don't have enough... You need five coupons.
+391 You received a Final HP!
+392 You don't have enough... You need eight coupons.
+393 You received a Crane's Beak!
+394 You don't have enough... You need fifteen coupons.
+395 You received Simenon's Pendant!
+396 You don't have enough... You need eighteen coupons.
+397 You received the Panorama Hat!
+398 You received a Panacea!
+399 You don't have enough... You need twenty coupons.
+400 You received the Baku Hat!
+401 You received the Baku Sword!
+402 You don't have enough... You need forty coupons.
+403 You received the Baku Armour!
+404 You don't have enough... You need forty-five coupons.
+405 I see. Of course, you want the good stuff. Save up lots of coupons and come back.
+406 Good luck, then.
+407 Welcome to the <Baku Shop>. We swap goods for your <Nightmare Shards>.
+338 You have <1705>1<1707> coupon.
+339 You have <1705>2<1707> coupons.
+340 You have <1705>3<1707> coupons.
+341 You have <1705>4<1707> coupons.
+342 You have <1705>5<1707> coupons.
+343 You have <1705>6<1707> coupons.
+344 You have <1705>7<1707> coupons.
+345 You have <1705>8<1707> coupons.
+346 You have <1705>9<1707> coupons.
+347 You have <1705>10<1707> coupons.
+348 You have <1705>11<1707> coupons.
+349 You have <1705>12<1707> coupons.
+350 You have <1705>13<1707> coupons.
+351 You have <1705>14<1707> coupons.
+352 You have <1705>15<1707> coupons.
+353 You have <1705>16<1707> coupons.
+354 You have <1705>17<1707> coupons.
+355 You have <1705>18<1707> coupons.
+356 You have <1705>19<1707> coupons.
+357 You have <1705>20<1707> coupons.
+358 You have <1705>21<1707> coupons.
+359 You have <1705>22<1707> coupons.
+360 You have <1705>23<1707> coupons.
+361 You have <1705>24<1707> coupons.
+362 You have <1705>25<1707> coupons.
+363 You have <1705>26<1707> coupons.
+364 You have <1705>27<1707> coupons.
+365 You have <1705>28<1707> coupons.
+366 You have <1705>29<1707> coupons.
+367 You have <1705>30<1707> coupons.
+368 You have <1705>31<1707> coupons.
+369 You have <1705>32<1707> coupons.
+370 You have <1705>33<1707> coupons.
+371 You have <1705>34<1707> coupons.
+372 You have <1705>35<1707> coupons.
+373 You have <1705>36<1707> coupons.
+374 You have <1705>37<1707> coupons.
+375 You have <1705>38<1707> coupons.
+376 You have <1705>39<1707> coupons.
+377 You have <1705>40<1707> coupons.
+378 You have <1705>41<1707> coupons.
+379 You have <1705>42<1707> coupons.
+380 You have <1705>43<1707> coupons.
+381 You have <1705>44<1707> coupons.
+382 You have <1705>45<1707> coupons.
+383 You have <1705>46<1707> coupons.
+384 You have <1705>47<1707> coupons.
+385 You have <1705>48<1707> coupons.

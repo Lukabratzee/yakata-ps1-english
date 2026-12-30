@@ -1,0 +1,1011 @@
+1 It's a sculpture. It's shaped like a person.
+2 "When the white lovers embrace"... So that's how the trick works.
+3 I moved the sculpture.
+4 It's a sculpture. It's shaped like a person. A man, by the look of it.
+5 White sculptures, hm?
+6 It's a sculpture. It's shaped like a person. A woman, by the look of it.
+7 Looks like we could move this.
+8 Right. Let's move it.
+9 Ah! Look, over there...
+10 Hmph. So that's the entrance.
+11 The door is locked. It seems to be made so that it opens when the right letters are entered.
+12 These don't seem to be the right letters.
+13 Chapter 2 Mill House debug. Start from where?<15>1: Opening/2: Entering the Mill House/3: Just before the meeting/4: Just after the meeting/5: Talking with Yurie/6: Studio (Nightmare World 1)/7: Elevator stops/8: Basement entrance found/9: Kiichi's body found/10: With everyone (NW 2)/11: Invisible picture (after NW 2)/12: Pure Land, Rising Sun (after NW 3)/13: Fitting the gear/14: Hidden elevator/15: Yurie joins/16: Ending/
+14 So this is the Mill House. I wonder if there's really such a thing as a Nightmare Tablet here.
+15 The story was that the energy of the Nightmare gets sent to the Last Mansion through them Tablets, wasn't it?
+16 Maybe there is, maybe there isn't. We'll just have to look around inside.
+17 Mizuki! Where are you going!?
+18 Hm!?
+19 Oh, it's you, Miruko.
+20 ...Is something wrong, Mizuki?
+21 The thing is, I'm just about to remember somethin'.
+22 Remember?
+23 Yeah. Say, how about goin' to have a look at that waterwheel outside?
+24 We have to go and save Yurie, don't we?
+25 I can't stand this smell.
+26 It can't be helped. Let's get him moved and be done with it.
+27 Miruko made a note of something!
+28 Miruko, what are you doing?
+29 Oh, just something. An idea came to me, so I jotted it down.
+30 It's the corridor. There are pictures hanging on the wall.
+31 Come to think of it, this north corridor looked much higher from the outside too. And yet the ceiling isn't really that high...
+32 What is it? It bothers me.
+33 It's a picture with a mysterious air to it. It seems to be a work by Issei Fujinuma.
+34 It's a picture with a mysterious air to it.
+35 It's signed "ISSEI".
+36 Issei...
+37 So it's a picture by Issei Fujinuma. He was in the database, remember? Issei Fujinuma, the visionary painter, famous among those in the know.
+38 And the one who asked Seiji Nakamura to design this mansion was his son, Kiichi Fujinuma...
+39 Come to think of it, the picture in the sitting room of the Blue Mansion had the same signature. So that was by Issei Fujinuma too.
+40 Issei... So this is a picture painted by Issei Fujinuma.
+41 There's no picture in this frame.
+42 If we use this mask from Kiichi's bedroom...
+43 Let's hold it up in front of the picture.
+44 There's an invisible picture here.
+45 I think we need something to be able to see the picture...
+46 Why don't we search Kiichi's room? We might find something.
+47 This is the only one without a picture. An empty frame...
+48 Did you see that just now?
+49 Yes. Some sort of picture, very faintly...
+50 It looks as if this is the way into the next Nightmare World.
+51 But there's nothin' there.
+52 It looks as if there's nothing, but maybe we just can't see it, and there really is something there.
+53 You mean an invisible picture?
+54 Right. An invisible picture.
+55 And we need something to be able to see it?
+56 So it seems.
+57 That picture just now, it looked like a skull to me.
+58 A skull?
+59 Come to think of it, we found a funny mask in Kiichi's bedroom, didn't we? Maybe that's...
+60 Let's try it.
+61 Why only this frame?
+62 You used the Skull Mask!
+63 It's the picture that was the entrance to a Nightmare World. Nothing happens now.
+64 It's a picture by Issei Fujinuma. It has a title: "The Rising Sun".
+65 "The Rising Sun"?
+66 Is something bothering you?
+67 Oh, no...
+68 It's a picture by Issei Fujinuma. The title is "The Rising Sun".
+69 "The Rising Sun", hm?
+70 Is something bothering you?
+71 "The rising sun" means the morning sun, doesn't it?
+72 Yes. What about it?
+73 No, it's just...
+74 If it bothers you that much, let's go and have another look at it.
+75 It's a picture by Issei Fujinuma. The title is "The Rising Sun".
+76 Look, isn't it odd after all?
+77 What's odd, Miruko?
+78 Well, why is "The Pure Land" in the east corridor, and "The Rising Sun" in the west corridor?
+79 Huh?
+80 Oh, I get it. What you mean, Miruko, is...
+81 What will you do?<15>Look at it/Take it down
+82 It's a picture by Issei Fujinuma. The title is "The Rising Sun".
+83 "The Rising Sun" must mean the morning sun. So it's odd that it's in the west corridor.
+84 You got "The Rising Sun"!
+85 "The Rising Sun" was hanging here.
+86 Hang one of the pictures here.<15>The Rising Sun/The Pure Land
+87 You hung "The Rising Sun" on the wall.
+88 You hung "The Pure Land" on the wall.
+89 I hung the picture called "The Pure Land" here.
+90 That's it.
+91 "The Rising Sun", the morning sun, in the east corridor. "The Pure Land", which lies in the west, in the west corridor.
+92 This is where they ought to be.
+93 It's the picture that was the entrance to a Nightmare World.
+94 The mornin' sun rises in the east, an' the Pure Land's in the west. That's it, right?
+95 No good. It's locked.
+96 You used the Machine Room Key!
+97 ^<Machine Room>
+98 There's some kind of machine.
+99 Huh? There's a gear missing in one place.
+100 There are gears missing in several places.
+101 Let's try fitting in the gears we got in the Nightmare Worlds.
+102 This gear doesn't seem to fit.
+103 There's a gear missing.
+104 There's a gear fitted here.
+105 You fitted a gear!
+106 There was... some sort of noise over there.
+107 It came from Kiichi's rooms.
+108 Let's go and see.
+109 This seems to be the room of the master of the house...
+110 ^<Kiichi's Sitting Room>
+111 You got Floppy 3!
+112 It's locked. This must be the bedroom.
+113 You used the Bedroom Key!
+114 This seems to be the study.
+115 Good for you, Mizuki.
+116 What is?
+117 Now at last you can meet Yurie face to face, can't you?
+118 ...Oh, yeah, I suppose so.
+119 You can hardly wait to get to her, can you?
+120 I-it ain't like that.
+121 There doesn't seem to be anything special in the desk.
+122 (How to inspect) Turn the switches OFF once, and then turn them ON again.
+123 You got the Instructions!
+124 Oh! Is this...!?
+125 It looks like an elevator.
+126 To think it was hidden in a place like this... Where does it go, I wonder?
+127 Right, let's find out.
+128 It looks like a simple storeroom.
+129 Shall we lay him on that bed?
+130 Now then... We have to find the way into the next Nightmare World.
+131 Yes. But that was the only picture by Issei in the studio...
+132 Maybe it's one of the pictures hanging all over the place.
+133 So we have to look at them one by one? How depressing...
+134 Everybody, look!
+135 That picture?
+136 Why, all of a sudden...?
+137 Did it resonate with this body?
+138 ...So we're back in the bedroom, as I thought.
+139 Say, don't you think there's still something in this room? Let's search it.
+140 ^<Kiichi's Bedroom>
+141 It's signed "ISSEI". This seems to be a picture by Issei Fujinuma as well.
+142 It's Kiichi's wheelchair.
+143 It's Kiichi's body. There's nothing unusual about it.
+144 Poking around a corpse isn't in very good taste.
+145 There are a lot of white rubber masks here.
+146 The masks Kiichi used to wear.
+147 Huh? This one... There's just one that's odd.
+148 Ugh, how creepy. A skull mask?
+149 What sort of taste did this bloke have?
+150 There's just one odd mask. It's creepy... A skull mask.
+151 You got the Skull Mask!
+152 You got Knox's Ring!
+153 This seems to be the dining room. There's an elevator.
+154 It's an elevator. It seems to go up to the first floor.
+155 What shall we do? Do we get in?
+156 Hadn't we better search all the rooms on the ground floor first?<15>You're right/Let's get in anyway
+157 You found the can opener!
+158 Somebody must have used it and left it here.
+159 Right. Let's take it to Yui.
+160 It's the kitchen. It's been tidied up very neatly.
+161 I can't see a can opener on the shelves.
+162 ...It isn't here.
+163 Can't be helped. Let's try the other rooms.
+164 Where else might it be...? The dining room, maybe?
+165 It's a simple room. A servant's, I suppose. It's neat and tidy.
+166 The desk drawer is locked.
+167 You used the Drawer Key!
+168 There it is... So this is the key to the waterwheel's machine room.
+169 You got the Machine Room Key!
+170 Oh... There seems to be something lying on the bed.
+171 You got Leblanc's Ring!
+172 Oh, it's only a toy. I wish it had been a real one.
+173 It's a circular hall. There are strange pictures on the wall.
+174 The ceiling is low. From outside, it looked about four storeys high...
+175 It's a circular hall. There are strange pictures on the wall.
+176 Nothing unusual about it...
+177 No, wait a moment.
+178 From outside, it looked about four storeys high. So why is the ceiling so low?
+179 The big hall in the southeast has a high ceiling, open all the way up...
+180 Could there be an upper floor here too?
+181 No, there can't be. I don't see any stairs or an elevator...
+182 And even if there is something above, there's no way to get up there.
+183 ^<Small Hall>
+184 What on earth is this?
+185 It's framed and hung on the wall, but all there is on the canvas is a big "I".
+186 It's framed and hung on the wall, but all there is on the canvas is a big "II".
+187 It's framed and hung on the wall, but all there is on the canvas is a big "III".
+188 It's framed and hung on the wall, but all there is on the canvas is a big "IV".
+189 Do these numbers have some meaning?
+190 There's nothing unusual about it.
+191 Wh-what's this? The floor is moving!
+192 Up! We're movin' up!
+193 This whole small hall is an elevator.
+194 ...Nothing happens.
+195 'Course it don't. What's the use of pushin' the number of the floor we're already on?
+196 Push the picture?<15>Push/Don't push
+197 What's up with it? It ain't makin' a sound.
+198 That's odd. I am pushing it, but...
+199 Let me see. Leave this to me.
+200 Flying Pirates Attaaack!
+201 He really does love rammin' things, that one.
+202 Considering that, it hasn't been much use to anybody.
+203 But what's the matter with it, I wonder? Until now, a light push on the picture was enough to move the elevator...
+204 Maybe it's broken.
+205 Waah!
+206 This bloke changes places faster than you can look.
+207 Do you think it's... broken?
+208 We've pushed it and rammed it and it still won't move, so what else could it be?
+209 Let's look at the elevator's control room.
+210 Was there a room like that anywhere?
+211 If it's a control room, won't it be in the basement?
+212 Come to think of it, there were some stairs going down next to the kitchen. Maybe that's it...
+213 Something has to move an elevator this size. There must be some decent machinery for it somewhere.
+214 Let's look for it.
+215 The elevator doesn't move.
+216 It's no good after all. Let's look for the control room.
+217 That one never moved in the first place.
+218 Shall we tell everyone about Yurie?
+219 Hmm, let me see. I think we'd better keep it to ourselves for now.
+220 It didn't look as if those guests have been told about the hidden rooms up here.
+221 It isn't our business to go telling people what the master of the house is hiding.
+222 But what about Mr. Kuramoto?
+223 That butler...
+224 He probably does know about the hidden rooms, if you ask me. And that Yurie is in there, too...
+225 Come to think of it, there was something awkward about the way he acted.
+226 We'll have it out with him when we get the chance.
+227 ...It won't open.
+228 The door doesn't open.
+229 It seems to be locked from this side.
+230 Let's unlock it.
+231 You unlocked the door!
+232 Now we don't have to go all the way round.
+233 ^<Mitamura's Room>
+234 Nightmare or whatever it is, I wish you'd hurry up and do something about it. If I don't get back soon, I'll be worried about my hospital.
+235 The Nightmare World? What's that?
+236 I don't much care what it is, but could you please get us out of here soon?
+237 Come to think of it, Kiichi did say his heart hadn't been too good for some time...
+238 But to have an attack in a place like that, of all places...
+239 I hear you've found out where Yurie is. Why doesn't she show herself?
+240 Even when I ask Kuramoto, he won't give me a clear explanation. What on earth is going on?
+241 The gate still won't open. Is there really any point in conquering these Nightmare Worlds?
+242 I know. How about we go an' see how Yurie's doin' again?
+243 The door to that room won't open till we've set the nightmare free, will it? Isn't it a waste of time going?
+244 Just to be on the safe side. And she must be lonely all on her own, so we ought to cheer her up.
+245 Yes, but...
+246 Now, now, Souichi, why not? Think of how Mizuki feels.
+247 Right, Mizuki?
+248 ...Thanks.
+249 Well then, shall we go?
+250 Oh, you've brought me the can opener! Thank you very much.
+251 You gave Yui the can opener!
+252 This is a little something to thank you. Please share it among you.
+253 You got a Cheering Voice!
+254 Oh, no... To think that Master Kiichi is dead.
+255 You got the Opera House Ring!
+256 You got Lane's Ring!
+257 ^<Mori's Room>
+258 Can't you do something soon? I have a conference coming up, and I absolutely can't miss it...
+259 The Nightmare World? D-does such a thing really exist?
+260 To think that Mr. Kiichi has passed away... Oh, how dreadful.
+261 When will we be able to get out of here?
+262 I-I see. So there's only one more Nightmare World.
+263 You're our only hope. Please do your best.
+264 Can't we go outside yet?
+265 There's nothing unusual here.
+266 There's no sign of any machinery to do with the elevator.
+267 Oh, what are we going to do?
+268 Why don't we search the room of the master of the house?
+269 Kiichi's room?
+270 Right. We might find out what to do in a case like this.
+271 It isn't here. But there must be a control room for the elevator somewhere...
+272 Is there another place where we can get down to the basement?
+273 ^<Basement>
+274 It's an incinerator.
+275 Oh, there's something in it that didn't burn.
+276 You got the Fireproof Ring!
+277 There's nothing but cinders in it.
+278 You got a Dress Sword!
+279 Who is it?
+280 Excuse me, could we talk to you for a moment?
+281 My name is Shuzenji. I'm the priest of a temple.
+282 What's this? Who are you people?
+283 Well, there's a story behind that... But may I ask your name?
+284 I'm Shuzenji. As you can see, I'm a monk. The priest of a temple.
+285 And what might you have to do with Kiichi Fujinuma?
+286 Oh, well... Nothing very much.
+287 Then what are you doing here? We can't get out of this house, but people can still get in, can they?
+288 If we'd come the ordinary way, we wouldn't have got in, I'm sure. We came by a, um, rather special route...
+289 ???
+290 He seems a stubborn sort of priest.
+291 Who's there?
+292 We'd just like to have a word with you.
+293 I'm Hanamaki. I run an art gallery.
+294 And you are?
+295 There's a bit of a story behind that... But what's your name?
+296 Did Kiichi invite you as well? You're all rather young for that.
+297 It ain't like that. Kiichi didn't invite us or nothin'.
+298 You could say it was this mansion that called us here.
+299 There's a lady who knows how to run things, by the look of her.
+300 Two servants and four guests. That's everyone, then.
+301 They said they can't get outside.
+302 I suppose that's the influence of the Nightmare too.
+303 Maybe some invisible power has cut the whole mansion off from the outside world.
+304 So there's something like a barrier around it.
+305 They said monsters appear, too.
+306 That's the lot we fought just now.
+307 Right. Anyway, we'd better get them to tell us more, and find out exactly what's going on.
+308 So there are monsters in the house? Then let's go an' see for ourselves.
+309 Hold on. Hadn't we better get them to tell us more first, and find out exactly what's going on?
+310 What shall we do?
+311 Do we go round an' talk to 'em all again, one by one?
+312 What a bother.
+313 ...Right. Let's get everyone together in one place. That'll be quickest.
+314 Yes, I suppose so.
+315 Let's explain things to the butler and have him gather everyone in the hall.
+316 Explain things... Do you think he'd believe us if we told him the truth?
+317 Hmph, good point...
+318 How about this? A certain person with ties to Seiji Nakamura has asked us to come and investigate the Mill House...
+319 I see. That way it isn't entirely a lie...
+320 Right, that's settled. Let's go to the butler.
+321 ^<Shuzenji's Room>
+322 I left my temple to look after itself. If I don't get home soon, they'll all be grumbling at me again.
+323 Oho, a Nightmare World, you say?
+324 And if you beat the monster there, the power that keeps us shut in may vanish?
+325 Then you'll have to do your very best for us.
+326 To think that Kiichi was dead... May his soul rest in peace.
+327 Terrible burns in a car accident, paralysed from the waist down... and now his heart.
+328 Poor Kiichi never did have any luck.
+329 I do want to be free again soon.
+330 ^<Hanamaki's Room>
+331 I don't mind, myself.
+332 I haven't a lot of work waiting for me, and I was going to take it easy here for a week or so anyway.
+333 What's more, I'm rather interested in what's happening here, and what's about to happen.
+334 You were about to say something downstairs just now, weren't you? To Kiichi, Yurie was... And then you broke off.
+335 Ah, that.
+336 Kiichi was obsessed with "beautiful things". He wanted to collect them, and have them all to himself.
+337 He doesn't want to show them to anybody else. That's the truth of it, I think. Not Issei's pictures, and not Yurie...
+338 And... what's more, Kiichi saw Yurie not as a daughter, but as a woman...
+339 Oops, that won't do. I really had better not say any more than that.
+340 Well, just listen to it as my own idle fancy...
+341 To Kiichi, Issei's pictures and Yurie were one and the same kind of thing. I told you that, didn't I?
+342 What he himself had lost. What could never be brought back. What let him forget how ugly he was. That, to him, was "beauty".
+343 He was obsessed with "beautiful things". He wanted to collect them, and have them all to himself.
+344 Well, well, a Nightmare World.
+345 And you say such a thing has come into being because of Seiji Nakamura's mansion?
+346 You've been to the second Nightmare World?
+347 How many of these Nightmare Worlds are there, anyway?
+348 Four? Hmm. So there are still two to go.
+349 I see. So the third Nightmare World is...
+350 But tell me, what exactly is this Nightmare that has made its nest in the mansion?
+351 People's warped feelings are amplified by the mansion, and then warped still further...
+352 And I think that may be what the Nightmare is.
+353 I think I understand, and then again I don't.
+354 I'm sorry. I can't explain it very well.
+355 We don't really know for sure ourselves, either.
+356 Oh well. At any rate, I understand that you people have the power to fight the Nightmare.
+357 Hurry up and beat every Nightmare in this mansion for us, will you?
+358 You've conquered the fourth Nightmare World as well? Then why hasn't anything changed?
+359 You got Hammett's Ring!
+360 This is the first-floor level of the north corridor.
+361 To think there was a trick like this here...
+362 But who made this peephole?
+363 Kiichi Fujinuma, I expect.
+364 Yes. Nobody but the man who built the mansion could make a contraption like this...
+365 Hang on.
+366 You mean to say the old man was secretly peepin' into his own adopted daughter's room?
+367 I can't think of anything else.
+368 Ugh, what a rotter.
+369 Just as Hanamaki said, Kiichi saw Yurie not as a daughter, but...
+370 Honestly, what a rotten old man.
+371 Never mind that... In that hall just now there were frames with "III" and "IV" too, weren't there?
+372 So there may be a second and a third floor as well.
+373 Let's go and see.
+374 Never mind that... We have to hurry and find the way into the Nightmare World that Yurie talked about.
+375 You're right.
+376 Is this all there is in the way of secret passages and hidden rooms?
+377 We may still have missed something.
+378 Never mind that... We haven't been to number III yet, have we?
+379 Never mind that... We haven't been to number IV yet, have we?
+380 What are you talking about?
+381 N-nothin' at all! Just talkin' to myself!
+382 On the other side of the wall is Yurie's room.
+383 Yes. It must be the floor above the dining room.
+384 But who made this hole?
+385 Press a button?<15>Press "up"/Press "down"/Don't press
+386 It doesn't seem to go down to the basement.
+387 Idiot. This is the ground floor, ain't it? What's the use of pressin' "down"?
+388 Which floor?<15>1F/GF
+389 Peepin' at a girl while she's changin'... Honestly, what a rotten old man.
+390 Is this... a dressing room?
+391 It's the room we were in just now. The one above the dining room, of that girl Yurie...
+392 This is a girl's room. It must belong to that girl Yurie...
+393 This is...
+394 This looks like... a girl's room.
+395 Yes. So it seems.
+396 A girl's room... The girl in the Mill House...
+397 It's that girl Yurie's room.
+398 Yurie... So this is that girl's room.
+399 It's a girl's room.
+400 So there's a girl living in this mansion.
+401 This is Yurie's room.
+402 There's a piano.
+403 Play it?<15>Yes/No
+404 I... can't play the piano.
+405 Shall I play it for you?
+406 Who'd have thought it? You're good, Mizuki.
+407 This is the second-floor level of the north corridor.
+408 There's an awful lot of funny things here. What is this place?
+409 This must be the studio Yurie talked about.
+410 Right, let's look for the way into the Nightmare World.
+411 It looks like a studio.
+412 Does Kiichi Fujinuma paint in here?
+413 Ah. It looks as if we're back in the studio.
+414 Will this save Yurie?
+415 No. She said there were four Nightmare Worlds altogether.
+416 And we haven't found the Nightmare Tablet yet, either.
+417 Then let's hurry up an' find the way into the next Nightmare World. I bet it's got to do with a picture again.
+418 It's signed "KIICHI".
+419 So this is a picture painted by Kiichi Fujinuma.
+420 He's a painter's son. It's hardly strange if he paints a little himself, is it?
+421 It's a picture. There doesn't seem to be anything unusual about it...
+422 It's a sculpture. I wonder if Kiichi made this too.
+423 It's a sculpture. Yurie seems to have said "picture", so this can't have anything to do with it.
+424 It's a big picture. It seems to be by Issei Fujinuma.
+425 It's signed "ISSEI". So it's by Issei Fujinuma.
+426 It's a work by Issei Fujinuma. It looks like an ordinary picture, but does it have some secret?
+427 Wh-what!?
+428 A picture that glows...
+429 Is this the way into the Nightmare World?
+430 Urgh... We're being sucked in!
+431 It's a picture by Issei Fujinuma. It was the entrance to a Nightmare World.
+432 You got Simenon's Ring!
+433 You got a Short Bow!
+434 This is the third-floor level of the north corridor.
+435 It's a solid-looking door.
+436 It's no good, it won't budge. Is it locked?
+437 That's no use. Hadn't we better ask that masked wrestler, the one who loves rammin' things?
+438 Who? What masked wrestler?
+439 Dear oh dear. When you want him to turn up, he don't.
+440 I said, who's that?
+441 Everybody knows but the man himself.
+442 What?
+443 Shall we all ram it together? Or do we look for a key?
+444 Lookin' for keys again? What a tiresome game this is...
+445 Is something wrong?
+446 Shh. Can't you hear somethin'?
+447 Not really... Can you hear anything?
+448 What do you hear, Mizuki?
+449 This way!
+450 It's behind here. You can hear somebody's voice, can't you?
+451 ...m Yurie... ...you... ...I am... behind the door...
+452 What did you say?
+453 ...I... Yurie... ...I am behind that door... ...shut in...
+454 Yurie? You're Yurie?
+455 Do you really hear something?
+456 Are you all right in the head? We don't hear a thing.
+457 Shh. Be quiet. I can't hear her.
+458 ...I am Yurie... ...Who... are you...?
+459 Yurie... Is it really you...?
+460 ...I am... behind that door... ...shut in...
+461 Behind the door... This door here?
+462 ...Yes... I have been... shut up in the room behind that door.
+463 Shut up? Who by?
+464 ...I don't know. But I think... Yesterday... all of a sudden... the door wouldn't open...
+465 Right. I'll have it open in no time.
+466 ...It's no use. However much you try, I don't think the door will open...
+467 How come?
+468 It's as if some strange power were at work on the door... ...So I'm sure...
+469 A strange power? What's that?
+470 ...The Nightmare.
+471 What? The Nightmare? Did you say Nightmare?
+472 The Nightmare!?
+473 Shhh! Be quiet, all of you. I can't talk to her.
+474 The Nightmare... A mighty Nightmare has made its nest in this Mill House.
+475 ...It is what keeps me shut up in here.
+476 It shuts me up, so that nobody else can have me...
+477 How can we save you?
+478 I think... the only way is to destroy the source of the Nightmare...
+479 You... and the people who are with you, you all seem to have the Power to see the Nightmare.
+480 Only the Nightmare can stand up to the Nightmare... Please, with your Power, destroy the Nightmare of this mansion...
+481 I think the source of the Nightmare is in the Nightmare World...
+482 The Nightmare World?
+483 Yes. The Nightmare World.
+484 So we just have to go there, right?
+485 But please be careful. The Nightmare World is dangerous. It's a terrible other world, where all sorts of Nightmares gather...
+486 I don't really get it, but if we go to this Nightmare World, we can get you out of there, can't we?
+487 ...I think so.
+488 Please be careful. Monsters, Nightmares that have taken solid form, are sure to attack you.
+489 We've beaten plenty of them on the way here already.
+490 So how do we get to this Nightmare World?
+491 ...the pictures. Look at the pictures...
+492 The pictures?
+493 ...the picture that glows...
+494 What? I can't hear you!
+495 ...Hurry, to the Nightmare World... ...Or else...
+496 Hey!
+497 ...The picture... ...In the studio, the picture... ...the way into...
+498 ...There are four... Nightmare Worlds... ...Oh, I can't any more...
+499 Hey, are you all right? Yurie!
+500 ............
+501 It's no good. I can't hear her any more.
+502 Mizuki, who on earth were you talking to, and what about?
+503 That girl... Yurie's in there. She's been shut up in there.
+504 Shut up in there? Yurie?
+505 Yeah. She says there's some strange power at work on this door, an' it won't open whatever we do.
+506 But why is it that we can't hear Yurie's voice, and only Mizuki can?
+507 Maybe it's something like telepathy. Two hearts speaking to each other... You've got it in you, Mizuki.
+508 How should I know?
+509 Well? How does she say we can save her?
+510 Go to the Nightmare World and destroy the source of the Nightmare that's nestin' in this mansion, or somethin' like that.
+511 The Nightmare World... Hmm. Come to think of it, those words were in that database too.
+512 Somethin' about there bein' four Nightmare Worlds...
+513 Anyway, if we go there, we can save her?
+514 That's what she said.
+515 And how do we get to this Nightmare World?
+516 That's... "Look at the pictures"... or somethin'.
+517 That's it.
+518 "Look at the pictures." Somethin' about a picture in the studio...
+519 An' that's when I stopped hearin' her voice.
+520 The picture in the studio...
+521 Where is this studio, I wonder?
+522 That hidden room below here, of course.
+523 Let's go down one floor again and search the studio.
+524 ...It still won't open.
+525 Yurie... Just a little longer.
+526 You do look happy, Mizuki.
+527 W-well, of course I do.
+528 We can save a poor girl who's been shut up in there.
+529 I see. Well, let's leave it at that.
+530 I'm Yurie. And you are?
+531 I-I'm Mizuki. Mizuki Kitahama.
+532 Mizuki...
+533 You're the one who answered when I called, aren't you?
+534 Yeah.
+535 Thank you. I'd been calling... all that time. But nobody answered me.
+536 I had almost given up.
+537 You mustn't give up so easy.
+538 If you try an' try an' keep on tryin', there'll always be a way.
+539 Hey, you. Don't just run ahead on your own. Introduce us.
+540 Oh, right. Er, this old bloke here is Souichi Akagi.
+541 I'm Souichi. Pleased to meet you.
+542 This lady here is Miruko Kawaguchi.
+543 How do you do? I'm Miruko.
+544 An' this lad here is <0c01> Koga.
+545 ...Um, hello.
+546 Listen, Yurie... Don't you remember the summer eight years ago?
+547 What? The summer, eight years ago...
+548 ...You're the one from back then?
+549 So you do remember.
+550 Hold on a moment. I'm sorry to interrupt such a touching reunion...
+551 What, old man?
+552 You can catch up later. Let's get out of here for now.
+553 We've beaten the boss of the Nightmares, and we've got the Tablet... The barrier around the mansion must be gone by now.
+554 That's right. Let's see whether we can get out through the gate, anyway.
+555 So you play the piano as well, Yurie.
+556 Which floor?<15>GF/B1
+557  
+558 This one's signed "ISSEI" too.
+559 So the title is "A Group of Phantoms". But this picture...
+560 What's goin' on? This is Issei Fujinuma's picture, right? So how come there's the Mill House an' a wheelchair in it?
+561 Kiichi had his accident after Issei was dead, didn't he? An' that's when he built this mansion, too.
+562 I can't believe this picture.
+563 Could it be... that Issei had the power to see visions of the future? And that's how he painted this...?
+564 He saw the future, and painted it?
+565 The power to see visions of the future... Hmm.
+566 Don't be daft...
+567 If he didn't, there's no explaining how he could paint a picture like this.
+568 You're right. Issei Fujinuma, the visionary painter, really did have visions...
+569 But... I wonder how Kiichi felt when it all happened to him, just as it is in this picture.
+570 It sends a shiver down my spine to think of it.
+571 Say... Didn't you hear the elevator moving just now?
+572 What? ...That can't be.
+573 Wh-what's that!?
+574 Kiichi Fujinuma!?
+575 Why? Wasn't he dead?
+576 He was. He was dead, all right.
+577 Then why?
+578 I'd say... it's the Nightmare's doing.
+579 I think the Nightmare that nests in this mansion is moving Kiichi's dead body.
+580 And another thing... I've been wondering what's at the core of this mansion's Nightmare.
+581 The core?
+582 When a snowflake forms, they say a speck of dust floating in the air becomes its core.
+583 In the same way... for the Nightmare to grow into something huge, there first has to be a Nightmare to be its core.
+584 And that was Kiichi Fujinuma's?
+585 Yes, probably.
+586 His disgust at his own ugliness, his obsession with beautiful things, his wish to have them for himself...
+587 Those excessive feelings were taken in by this Mill House as a Nightmare, amplified, and warped more and more.
+588 And that became the core, which drew in all sorts of Nightmares from the outside world, and grew bigger and bigger and more twisted.
+589 And Kiichi's empty body was a tool that the Nightmare could move as easily as anything...
+590 That's enough explainin'. What are we goin' to do about this?
+591 What can we do? We'll just have to fight.
+592 Waah! Here he comes!
+593 You beat Zombie Kiichi!
+594 Did we... win?
+595 No, not yet. Look around you. Something's wrong.
+596 Th-this is just like the Nightmare World.
+597 Look! Something's coming out of the body...!
+598 You beat the Aesthete!
+599 This time... we've won, haven't we?
+600 Yes. We're back in the basement...
+601 Hey, look at that.
+602 Hm? What's this?
+603 What's that?
+604 It has a funny shape.
+605 Wait. I have a feeling I've seen that shape somewhere...
+606 ...Oh, I know. It was in the computer database...
+607 Ah, that. The emblem in the entry on the Last Mansion.
+608 Right. It's the same as one part of it...
+609 Then... could this be a Nightmare Tablet?
+610 I'm sure it is.
+611 If what we beat just now was the boss of this Mill House's Nightmares, it isn't strange for the Tablet to turn up here.
+612 If we smash it, we can stop the energy from goin' to the Last Mansion, right?
+613 Right. Well then...
+614 Let me do it.
+615 Take that! And that! And that!
+616 It's no good.
+617 It looks as if we can't break it by ordinary means.
+618 We can't very well leave it here, either. We'll have to take it along.
+619 You got <Nightmare Tablet 1>!
+620 Look at that!
+621 I-is he dead?
+622 Yes. If he isn't dead, then neither is a skeleton.
+623 What sort of comparison is that?
+624 He's started to decompose. Hence the smell.
+625 Don't tell me it's another murder.
+626 A murder... Murder... Unnngh.
+627 Not again.
+628 Here I am! Sorry to keep you.
+629 Nobody was really waiting for you...
+630 Where does he keep that change of clothes?
+631 There don't seem to be any wounds.
+632 It doesn't look as if he took poison, either. Hmm. It seems that this is...
+633 Oh, Master Kiichi...
+634 Can you tell the cause of death?
+635 I'd say he had a heart attack or something of the kind, and collapsed.
+636 He may have called for help, but down in this basement, nobody would have heard him.
+637 If it was an illness, it's all right to move him. Let's get the body out of here...
+638 Butler, where should we take him?
+639 Master Kiichi's bedroom would be best, sir. But...
+640 There are monsters, so you people can't go there, is that it?
+641 All right. We'll carry him.
+642 I am terribly sorry. I should be most grateful.
+643 ^<Elevator Control Room>
+644 It's Kiichi... He's dead.
+645 It doesn't seem to be murder.
+646 It's a wheelchair. It must be Kiichi's.
+647 Is it murder?
+648 It seems not, this time.
+649 There are no wounds, and no sign that he took poison.
+650 A heart attack, perhaps. I don't know the details either...
+651 But at least I don't think he was killed.
+652 It's a key. What's it for?
+653 One of Kiichi's private rooms, I expect. His bedroom, or somewhere like that. Let's have a look later.
+654 Is that all right? Without telling the people of the house...
+655 They're so afraid of the monsters they can't walk around the place anyway. In the end, it's up to us to investigate.
+656 You got the Bedroom Key!
+657 Let's look around this room a bit more.
+658 Another murder?
+659 What, it ain't murder?
+660 Was he killed, I wonder?
+661 I see. So he wasn't killed.
+662 There's a picture in a place like this.
+663 It's signed "ISSEI". So this is by Issei Fujinuma too.
+664 I suppose this is also a storeroom for keeping the pictures.
+665 So that's why the air conditioning is on. It's to keep the temperature and humidity steady, so the pictures aren't damaged.
+666 It seems this is also a storeroom for keeping the pictures.
+667 I see. So that's why the air conditioning is on. It's to keep the temperature and humidity steady, so the pictures aren't damaged.
+668 Is this what controls the elevator?
+669 Um... What was it we had to do?
+670 We have to inspect the elevator's machinery.
+671 We have to inspect the elevator's machinery.
+672 We've got to inspect the elevator's machinery.
+673 This seems to be what controls the elevator. What was it we had to do...?
+674 What will you do?<15>Switches OFF/Switches ON
+675 All the switches are ON.
+676 All the switches are OFF.
+677 Right. Now that elevator ought to work again.
+678 Waah. When did you...?
+679 What are you so startled about?
+680 We can't very well leave the body like this.
+681 Let's tell Kuramoto.
+682 The elevator should be workin' again.
+683 Hey, hey, where do you think you're going?
+684 It's a picture by Issei Fujinuma. It has a title: "The Pure Land".
+685 "The Pure Land"?
+686 It's a picture by Issei Fujinuma. The title is "The Pure Land".
+687 "The Pure Land"...
+688 The Pure Land is the Buddhist paradise in the west, isn't it? "The Pure Land of the West"?
+689 It's a picture by Issei Fujinuma. The title is "The Pure Land".
+690 "The Pure Land" must have to do with the west. So it's odd that it's in the east corridor.
+691 You got "The Pure Land"!
+692 "The Pure Land" was hanging here.
+693 Hang one of the pictures here.<15>The Pure Land/The Rising Sun
+694 I hung the picture called "The Rising Sun" here.
+695 It seems to be locked from the other side.
+696 What, so we've got to go all the way round?
+697 It isn't a staircase, it's a slope.
+698 I expect they made it that way for the wheelchair.
+699 Oh, of course.
+700 Say, don't you smell somethin'?
+701 ...You're right. What a nasty smell...
+702 Ugh. What is that? What a terrible smell...
+703 It smells like somethin's rottin'.
+704 Let's go down, anyway.
+705 Before we go back, hadn't we better find out where that smell's comin' from?
+706 It's the big hall on the southeast corner.
+707 It's open all the way up, and the ceiling is high.
+708 There's somebody there!
+709 Hey, mister, do you live here?
+710 Y-yes. I am Kuramoto, the butler of the Mill House. And who might you be?
+711 Nobody suspicious. We just happened to be passing.
+712 Pardon? ...I see.
+713 But... how on earth did you get in here?
+714 Don't let it worry you. We just sort of did.
+715 Is there anybody here besides you?
+716 There are guest rooms here on the ground floor and the first floor, and four guests are staying in them.
+717 We'd like to see the master of the house, Kiichi Fujinuma... Where is he?
+718 The thing is... nobody has seen Master Kiichi for several days.
+719 We cannot get out of the grounds, and monsters appear in the house... We are quite at our wits' end.
+720 ...It can't be helped. Let's talk to the four guests first, then.
+721 I am Kuramoto, the butler of the Mill House.
+722 Nobody has seen Master Kiichi for several days.
+723 There are four guests in all. They are in the guest rooms here on the ground floor and the first floor.
+724 We cannot get out of the grounds, and monsters appear in the house... We are quite at our wits' end.
+725 I'm Yui. I work here in the mansion.
+726 We can't get out of the grounds, and the master has disappeared, and there are creepy monsters in the house...
+727 Oh, what is going to become of us?
+728 I'm Yui.
+729 Who is it?
+730 Sorry, but could we talk to you for a moment?
+731 My name is Mori. I teach art history at a university.
+732 Wh-who are you people?
+733 There's a bit of a story behind that. Anyway, what's your name?
+734 M-my name is Mori. I teach art history at a university...
+735 Oh, a university man. And what might you be doing in a place like this?
+736 What are you doing here yourselves? Are you guests of Mr. Kiichi's?
+737 Not exactly. Though I suppose you could say we were "called here".
+738 He seems an awfully timid sort of professor.
+739 Who is it?
+740 Excuse me. Could we talk to you for a moment?
+741 I'm Mitamura. I'm a surgeon.
+742 What's this? Who are you?
+743 Hmm. So you're a doctor.
+744 Who on earth are you...? Friends of Kiichi's?
+745 Not exactly. But we do seem to have rather close ties to this Mill House.
+746 There's something affected about him. I don't think I'd want him to treat me.
+747 Is there something I can do for you?
+748 To tell the truth, a certain person with ties to Seiji Nakamura has asked us to investigate the Mill House.
+749 You do know about Seiji Nakamura?
+750 Only his name... I am told he is the gentleman who designed the Mill House.
+751 Our client says there's been a string of strange events lately in the mansions Seiji Nakamura designed. So he asked us to look into it.
+752 Your master's disappearance might have something to do with it, too.
+753 Indeed. So that is how it is.
+754 You will help us, won't you?
+755 What would you have me do?
+756 First of all, we'd like to hear more from the guests who are here.
+757 Could you gather everyone in this hall?
+758 Very good, sir. One moment, please.
+759 Well, hello, everyone.
+760 You've gone to the trouble of calling us all together. What are you going to start?
+761 We've asked you here so that we can do something about the situation.
+762 About the situation? Hmm, well, we'd be grateful for that...
+763 You can't get out of the Mill House any more... Is that right?
+764 Quite right.
+765 The gate simply won't open. We try to climb over it, but we can't. And for some reason, the telephone doesn't work...
+766 And yet you got in from outside. Did the gate open?
+767 No. Unfortunately, we didn't get in by opening the gate.
+768 Now what does that mean?
+769 We came here by a certain special Path... and that Path only goes one way.
+770 So you see, unless we can sort this out somehow, we can't get out of here either.
+771 To tell the truth, a certain person has asked us to investigate this Mill House.
+772 Strange things have been happening lately in the mansions Seiji Nakamura designed, and we're to look into it.
+773 So here we are at the Mill House... and something is certainly wrong.
+774 Nobody can get out of the grounds.
+775 There are creepy monsters in the house.
+776 And what's more... the head of the house, Kiichi Fujinuma, is nowhere to be found.
+777 That's right, isn't it, butler?
+778 Yes, sir, quite right.
+779 Do you know what the cause of it is?
+780 Well, roughly, yes.
+781 What we can say for now is that the Nightmare is at the root of it.
+782 The Nightmare?
+783 That's right, the Nightmare.
+784 The mansions of Seiji Nakamura have the function of amplifying the Nightmare. That seems to be the cause of everything.
+785 I don't quite follow.
+786 It is true that we're caught up in something that goes against all common sense, but...
+787 W-what do we have to do to get out of here?
+788 Well... Probably, if we can find a certain object...
+789 A certain object? What's that? And where is it?
+790 We don't know exactly, either.
+791 And that's another reason why we wanted to see Kiichi and hear what he has to say.
+792 Kiichi was already gone when we got here.
+793 When did you all come?
+794 Three days ago.
+795 And when did Kiichi disappear?
+796 I believe it was about two days before that.
+797 Five days ago, then... Hmph.
+798 Could you tell us a little more about Kiichi? You're all close friends of his, aren't you?
+799 We don't know him so well that you could call us close... He's turned his back on the world, you see.
+800 Even the four of us only meet like this once a year, on the day when we're shown Issei's pictures.
+801 Well, if anyone's close to him, it's you, Hanamaki. You've known the Fujinumas longer than any of us, haven't you?
+802 I suppose I have. Then shall I tell the story?
+803 It began about ten years ago... when Kiichi had a serious accident in his own car.
+804 In that accident he lost the use of both his legs, and his face was terribly burned...
+805 It was after that that he built the Mill House here, deep in the mountains, and went into hiding.
+806 Then Kiichi began to use the enormous fortune of the Fujinuma family to buy up the pictures of the late Issei, one after another.
+807 There was nothing ordinary about that passion. Sometimes he paid outrageous sums, and he went on buying and buying...
+808 Why go to such lengths for his own father's work?
+809 An obsession with beauty... perhaps.
+810 An obsession with beauty?
+811 After the accident, Kiichi's life in a wheelchair began. And he took to wearing a rubber mask, to hide the burns on his face.
+812 He hid himself away here in the mountains because he didn't want people to see him as he was. And so he...
+813 came to want beautiful things all to himself, don't you think?
+814 To him, Issei's pictures were more beautiful and more precious than anything.
+815 Beautiful things that were his and nobody else's... With them, he tried to forget his own ugliness.
+816 I see, I see.
+817 And yet he must have felt a little guilty about keeping Issei's pictures all to himself.
+818 So just once a year, he invites us here like this and shows us the pictures he's collected.
+819 So everyone who was invited here is a passionate admirer of Issei Fujinuma's pictures?
+820 Yes, that's about it.
+821 And yet the host himself, Kiichi, doesn't show up?
+822 Right. That's our trouble.
+823 Nobody but Kiichi knows where the pictures are kept.
+824 You mean, the pictures in the corridors aren't all of them?
+825 There seems to be a secret storeroom somewhere in this mansion. He'd bring the pictures out of there for us every year.
+826 I see. I think I've got the picture now...
+827 And if I may add something, Kiichi isn't the only one who hasn't been seen.
+828 What? Somebody else is missing?
+829 Hadn't you better tell them, Kuramoto?
+830 Yes, well, the fact is...
+831 Miss Yurie has not been seen either.
+832 Yurie?
+833 Y-yes. Master Kiichi's daughter... Miss Yurie.
+834 Yurie...
+835 Two people missing... Unnngh, this really does smell of a big case...
+836 Looks to me like...
+837 He's about to turn up again.
+838 Sorry to keep you waiting, everyone.
+839 Who are you?
+840 The great detective of the century, Ranko Edogawa, that's who.
+841 Now that I'm here, you've nothing to worry about. You're in safe hands.
+842 What's all this? Weren't there only four of you?
+843 No, there are only four of us...
+844 Um, she... I mean, he has a kind of illness. Please don't take too much notice.
+845 Well, anyway, it's a fact that neither Kiichi nor Yurie has been seen...
+846 that there are creepy monsters in the house...
+847 and that we can't get out of the grounds.
+848 If you can really do something about it, we shall do all we can to help, of course.
+849 Do something about it I shall. Then I'll begin by asking you all a few questions.
+850 You say your master, Kiichi, has been missing for five days.
+851 Y-yes.
+852 He couldn't have left the house?
+853 Out of the question.
+854 Master Kiichi is in a wheelchair, he would never go out on his own...
+855 Couldn't he have used a car?
+856 Since the accident, Master Kiichi has never driven again...
+857 Oh, now that I think of it, where are everyone's cars?
+858 There is a separate car park outside the grounds, and the cars are there. We cannot even get to it now.
+859 Outside the barrier, then...
+860 This Yurie you mentioned just now, what sort of person is she?
+861 Yes. Miss Yurie is Master Kiichi's daughter...
+862 Though she's an adopted daughter.
+863 Yurie... Yurie... Yurie...
+864 ...Yurie.
+865 Oh, nah, it's nothin'.
+866 Yurie doesn't have any trouble getting about, does she?
+867 Then she might have left the house.
+868 W-well, yes...
+869 But... Miss Yurie is still only seventeen, and has no other family. Even if she left, she would have nowhere...
+870 Nowhere to go?
+871 Yes. And in the first place, Master Kiichi would never have allowed such a thing...
+872 Why not? What do you mean?
+873 What it means is that to Kiichi, Yurie is another of the "beautiful things" that he wants all to himself.
+874 Yurie's father was a pupil of Issei's, but he died just before Kiichi had his accident.
+875 The girl had no family left, and Kiichi took her in.
+876 When he moved here to the Mill House, he formally adopted her...
+877 But Kiichi would never let the girl go outside the mansion.
+878 She was half a prisoner here... That's how it looked to me.
+879 To him, I'm sure, she was... No, I'd better not say any more.
+880 Well, leaving that aside... Butler, could you give me an idea of how the mansion is laid out?
+881 Y-yes. Then please take this...
+882 You got the Plan of the Mill House!
+883 I think you will understand if you look at the plan...
+884 Listen to Kuramoto's explanation?<15>Yes/No
+885 This mansion has circular halls, large and small, on its four corners, joined together by long corridors.
+886 This is the big hall. It is on the southeast corner.
+887 From the entrance hall on the southwest corner, the west corridor runs straight north, and the south corridor leads to this big hall.
+888 Along the west corridor are Master Kiichi's private rooms...
+889 On the northwest corner is the big, circular dining room. On the floor above it is Miss Yurie's room...
+890 From the dining room, the north corridor runs east to the small hall on the northeast corner. From there the east corridor leads back here...
+891 And... the inside, surrounded by the four corridors, is the courtyard.
+892 Is that all?
+893 Yes... That is all.
+894 Well, that gives me a rough idea of the layout.
+895 And these monsters? Where do they appear?
+896 The west corridor, the north corridor, the far end of the east corridor, the small hall, the dining room... and so on.
+897 They do not appear in the entrance hall and the south corridor. This southeast corner, with the big hall, is safe so far as well.
+898 And that is why all of us have gathered in this corner.
+899 I see. Thank you very much.
+900 Then let's be off, everyone.
+901 Sorry?
+902 We're going to explore the mansion.
+903 In the end, it'll be the Nightmare Tablet we're after...
+904 but the first thing to do is to look for the missing Kiichi and the girl called Yurie.
+905 If we can find the two of them and talk to them, we may learn something about the Tablet, too. So at any rate...
+906 Let's search the whole place from top to bottom. There's bound to be a clue somewhere to where the two of them went.
+907 It is already five days since Master Kiichi disappeared.
+908 I am terribly worried about what may have happened to him.
+909 Master Kiichi is missing. Miss Yurie is missing. We can't get outside. There are monsters in the house.
+910 Oh, what are we to do?
+911 Master Kiichi still has not appeared. Where can he have gone?
+912 So Kiichi's still missing. But tell me, butler, don't you know where his daughter Yurie is?
+913 Wh-why would you think...?
+914 The small hall over there is an elevator, isn't it? We found them, you know. The hidden rooms.
+915 Yurie is up there on the top floor. Am I right?
+916 ...Yes. You are quite right.
+917 The door wouldn't open, so we couldn't see her...
+918 I talked to her, to Yurie. Who shut her up in a place like that?
+919 That was... The truth is, it was Master Kiichi himself who hid Miss Yurie there.
+920 "While we have guests, I want Yurie to stay hidden up there," he said...
+921 And on his orders, Miss Yurie went into that room.
+922 And do you know that the door of that room won't open any more?
+923 ...Yes. I do.
+924 I was the one who carried her meals to her there.
+925 But then, last night I think it was, the door would no longer open.
+926 And what is more, however often I called, there was no answer.
+927 Master Kiichi was nowhere to be seen, and I had no idea what to do...
+928 What did Miss Yurie say?
+929 She seems to have said she was shut in there because of this mansion's Nightmare.
+930 But even so... Why did Kiichi go and hide Yurie?
+931 An obsession with beauty, wasn't it? His wish to have beautiful things all to himself...
+932 I'm sure he no longer wanted other people to see Yurie.
+933 But he didn't do anything of the kind until last year, did he?
+934 A girl can change all of a sudden when she gets to be seventeen.
+935 She must have been a pretty girl before, but I expect she's grown even more beautiful. And so...
+936 Hmm. Is that how it works?
+937 By the way, butler, do you know what this is?
+938 A gear, sir?
+939 Have you seen it before?
+940 Let me see... As for gears, there are a great many of them in the machine room that drives the waterwheel.
+941 The machine room of the waterwheel... I see.
+942 The machine room is divided into two parts, one inside the house and one outside.
+943 The one next to the triple waterwheel is the outside one, right?
+944 Yes. And the machine room inside is locked.
+945 We'd like to have a look at that, too. Could you lend us the key?
+946 The key to the machine room is in the desk in my room. But I cannot go over there...
+947 There are monsters over there, so you're too scared to go.
+948 Well then, I suppose we'll go and get it ourselves.
+949 The desk drawer is locked, so please take this...
+950 You got the Drawer Key!
+951 By the way, where's the key to Kiichi's bedroom?
+952 I do not know. I believe Master Kiichi has it on him.
+953 Where can Master Kiichi have gone?
+954 Um, I have a favour to ask of you all.
+955 A favour? Sure, just name it.
+956 Wait a moment. Do we have time for that sort of thing?
+957 Come, come. We can't turn our backs on somebody in trouble, can we? And it might give us some sort of clue.
+958 So you say... Isn't it really because it's a girl who's asking?
+959 Urk... Wh-what are you talking about? I'm not that sort of man.
+960 I wonder.
+961 Now, now. Let's hear what she has to say first.
+962 The thing is, I don't have a can opener. And I'm much too frightened to go and get it.
+963 I have to get the guests' meals ready... Oh, what am I to do?
+964 That certainly is a problem. So where is this can opener?
+965 In the kitchen.
+966 And the kitchen is...?
+967 It's the room next to the stairs that go down to the basement. I think it's on a shelf.
+968 Please. I can't prepare the meals without it.
+969 Thank you very much. Good luck!
+970 W-what did you say? Mr. Kiichi is dead?
+971 Oh, no... Was he killed by the monsters?
+972 What? Kiichi is dead?
+973 Right. I'll go and make sure.
+974 What's that? Kiichi is dead?
+975 What? Kiichi's dead?
+976 Is that true?
+977 What did you say? No, it cannot be... Is it true?
+978 It's true. He seems to have been dead for quite a while.
+979 In the elevator's control room, you say?
+980 Yes.
+981 I shall go and see.
+982 Hold on a moment.
+983 You knew that there was a hidden basement down there, didn't you? Why did you keep quiet about it?
+984 And about that small hall over there being an elevator, too.
+985 Th-that is...
+986 I had been told that there was such a room, but I did not know how to open the entrance...
+987 As for the elevator... I am very sorry that I did not tell you.
+988 Yurie's in the hidden room on the top floor, isn't she? We know.
+989 Why didn't you say so?
+990 She seems to have said she was shut in there because of this mansion's Nightmare.
+991 Anyway, let's do something about the body. We'll lend a hand.
+992 By the way, where's Yui?
+993 She said that she did not feel well, and is resting in the room next to the hall.
+994 I see. Poor thing.
+995 Ah, you are safe.
+996 'Course we are. Them monsters ain't up to much.
+997 The key is in the desk in my room. But I cannot go over there...
+998 I really am terribly sorry.
+999 Then let us go.
+1000 I shall come along too. I ought to say a prayer for him, at the very least.
+1001 I'm coming as well.
+1002 Take me with you too.
+1003 I-I think I'll stay here.
+1004 Ah, there you are. Where is this control room?
+1005 I rushed out in a hurry, and then it struck me that I didn't know where it was.
+1006 To think that Master Kiichi is dead... Is this mansion cursed?
+1007 Not only did you find Master Kiichi, you even carried his body for us... I do not know how to thank you.
+1008 Now that Master Kiichi is dead, will the whole fortune of this house go to Miss Yurie?
+1009 When will Miss Yurie be able to leave that room?
+1010 I don't want to be in a place like this any longer.
+1011 Can Miss Yurie still not leave that room?

@@ -1,0 +1,608 @@
+0 Dummy|Dummy
+1 Blue Mansion Plan|Map of the Blue Mansion
+2 Floppy 1|With a computer, read it with/the Data command
+3 Paper with Holes|???
+4 Paintbrush|There is something odd about/the tip of the handle
+5 Vitamins|Vitamins, sold in any shop
+6 Number Table|???
+7 Computer|Read data with the Data command
+8 Decagonal Key|A key with a decagon on its head
+9 Decagon Key 1|A key with an odd emblem on its head
+10 Mill House Plan|Map of the Mill House
+11 Drawer Key|Key to Kuramoto's desk drawer
+12 Machine Room Key|Key to the machine room of the Mill House
+13 "The Rising Sun"|A work by Issei Fujinuma
+14 "The Pure Land"|A work by Issei Fujinuma
+15 Skull Mask|A strange mask./Its effect when worn is unknown
+16 Bedroom Key|Key to Kiichi's bedroom
+17 Gear 1|A part of some machine
+18 Gear 2|A part of some machine
+19 Gear 3|A part of some machine
+20 Gear 4|A part of some machine
+21 For shards|For collecting shards./Does not appear in the game
+22 Nightmare Tablet 1|A tablet that amplifies/the energy of the Nightmare
+23 Instructions|Instructions for the elevator
+24 Billiard Ball|Billiard ball No. 9
+25 Book Room Key|Key to Miyagaki's book room
+26 Red Star|???
+27 Blue Star|???
+28 White Star|???
+29 Black Star|???
+30 Nightmare Tablet 2|A tablet that amplifies/the energy of the Nightmare
+31 Sake|A legendary, finest-grade sake
+32 Whisky|A treasured single malt/from Scotland
+33 Beer|A local beer from Tango
+34 Bowling Ball|It was lying in the machine room
+35 Mysterious Note|Found in Miyagaki's living room
+36 Kamiya's Book|"Poison Fang in the Dark"
+37 Horinouchi's Book|"The Glazed Message"
+38 Mifune's Book|"The Deformed Wing"
+39 Ogi's Book|"The Head of the Minotaur"
+40 Big Cloth|A big cloth made of velvet
+41 Boat Key|The key of a motorboat
+42 Decagon Key 3|A key with an odd emblem on its head
+43 Doll's Right Arm|A part of a doll
+44 Doll's Left Leg|A part of a doll
+45 Doll's Right Leg|A part of a doll
+46 Doll's Chest|A part of a doll
+47 Doll's Left Arm|A part of a doll
+48 Doll's Belly|A part of a doll
+49 Doll's Head|A part of a doll
+50 Doll's Hips|A part of a doll
+51 Nightmare Tablet 3|A tablet that amplifies/the energy of the Nightmare
+52 Doll House Key|Key to the door of the Japanese house
+53 Nail Puller|An ordinary nail puller
+54 Mop|An ordinary mop
+55 Bucket|An ordinary bucket
+56 Candle|An ordinary candle
+57 Rope|An ordinary rope
+58 Storehouse Key|Key to the door of the storehouse
+59 Koyo's Photograph|Seiji Nakamura and Koyo Hiryu/when they were young
+60 Shovel|An ordinary shovel
+61 Matches|Ordinary matches
+62 Doll House Plan|Map of the Doll House
+63 Floppy 2|With a computer, read it with/the Data command
+64 Jason Mask|A strange mask./Its effect when worn is unknown
+65 Decagon Key 2|A key with an odd emblem on its head
+66 Stand-In Doll|A doll that Souichi gave you
+67 Decagon Key 4|A key with an odd emblem on its head
+68 Music Box|A bloodstained music box
+69 Old Wing Key|Key to the Old Wing of the Clock House
+70 Michinori's Photo|Seiji Nakamura and Michinori/Koga when they were young
+71 Michinori's Sabre|???
+72 Nightmare Tablet 4|A tablet that amplifies/the energy of the Nightmare
+73 Stomach Medicine|Stomach medicine, sold in any shop
+74 Pendulum Tower Key|Key to the Pendulum Tower
+75 Eleven-Sided Cup|A cup with an unusual shape
+76 Golden Key|???
+77 Silver Key|???
+78 Dubious Key|???
+79 Pentagonal Chair|A chair shaped like a pentagon
+80 Floppy 7|With a computer, read it with/the Data command
+81 Miruko's Notebook|Miruko's trusty notebook
+82 Floppy 3|With a computer, read it with/the Data command
+83 Floppy 4|With a computer, read it with/the Data command
+84 Floppy 5|With a computer, read it with/the Data command
+85 Floppy 6|With a computer, read it with/the Data command
+86 The Speckled Band|Shops will buy it
+87 The Green Capsule|Shops will buy it
+88 Two-Sen Coin|Shops will buy it
+89 The Red Beetle|Shops will buy it
+90 Bitter Cider|Shops will buy it
+91 Old Bones|Shops will buy it
+92 Golden Pince-Nez|Shops will buy it
+93 Amber Pipe|Shops will buy it
+94 The Black Dahlia|Shops will buy it
+95 Little Grey Cells|Shops will buy it
+96 Hell in a Bottle|Shops will buy it
+97 Yellow Iris|Shops will buy it
+98 Dancing Gold Idol|Shops will buy it
+99 Dragon's Coffin|Shops will buy it
+100 Hammer|A gigantic hammer
+101 Scissors|Scissors without blades
+102 Ball Ticket|"Admission to the ballroom"
+103 Guide's Mask|A showy mask for a masked ball
+104 Open Door Picture|A picture of an open door
+105 Cube|???
+106 Shadow Flute|A flute that calls the Shadow Man
+107 Cemetery Key|Key to the cemetery gate
+108 Ossuary Key|Key to the door of the ossuary
+109 Broken Moonstone 1|It is broken in half
+110 Broken Moonstone 2|It is broken in half
+111 Well Ladder|A long ladder
+112 House Key|The key to some house
+113 Moonstone|A beautiful stone
+114 Blue Carbuncle|A sapphire
+115 House Key|The key to some house
+116 Goose Feed|What geese like best
+117 Ants|A lot of ants./They are alive
+118 Card|???
+119 Cane|A conjurer's cane
+120 Theatre Key|Key to the door of the theatre
+121 Four of Hearts|???
+122 Glass Eye|An artificial eye
+123 Orb of Light|A mysterious orb/from the chemist
+124 Viper|A live viper
+125 Tonic|A mysterious medicine/from the chemist
+126 Razor|A very sharp razor
+127 French Doll|A doll of a pretty girl
+128 Old Hand Mirror|A well-polished hand mirror
+129 Leather Gloves|Thick leather gloves
+130 Letter in a Bottle|A corked bottle
+131 Silver Leaf|Shiny silver leaf
+132 Glue|A strong adhesive
+133 Empty Bottle|The magician's letter was in it
+134 Coin|A coin like you have never seen
+135 Desk Bell|A bell for calling somebody
+136 Bag of Wind|A bag full of air
+137 Magician's Letter|"Read this in the room/with the magic circle"
+138 Hammett's Ring|Raises STR
+139 Leblanc's Bangle|Raises DEX
+140 Golden Apple|???
+141 Black Apple|???
+142 White Apple|???
+143 Golden Bone Key|A key made of dragon bone
+144 Black Bone Key|A key made of dragon bone
+145 White Bone Key|A key made of dragon bone
+146 Dragon's Tooth|???
+147 Dragon's Eye|???
+148 Dragon's Claw|???
+149 Knox's Pendant|Raises POW
+150 Small Key|A key like those for puzzle boxes
+151 Little Guillotine|A model guillotine/with a sharp blade
+152 Peacock Quill|A quill of the finest quality
+153 Bronze Lamp|A lamp made of bronze
+154 Judas Key|The key that opens/the Judas window
+155 Chicken Feathers|A hen's feathers
+156 Crowbar|A sturdy crowbar
+157 Tar|Thick, sticky tar
+158 Dream Key|???
+159 Simenon's Bangle|Raises HP
+160 Angel Doll|A doll in the shape of an angel
+161 Devil Doll|A doll in the shape of a devil
+162 Old Man Doll|A doll that looks like an old man
+163 Panorama Bangle|Raises NP
+164 Warding Lantern|Fewer enemies will appear
+165 Soldier Doll|???
+166 Wooden Screwdriver|A wooden cross-head screwdriver
+167 Iron Screwdriver|An iron flat-head screwdriver
+168 Spring|A powerful spring
+169 Board|A board from the chest of drawers
+170 Longevity Charm|When HP is down to 1, further/damage is taken from NP
+171 Beckoning Cat|Battles give less experience/but more money
+172 Aluminium Dagger|A toy dagger
+173 Skull Key|A key with a skull on its head
+174 Bridge of Bones|A bridge made of bones
+175 Weight|A cube-shaped weight
+176 Copper Doll|A doll made of copper
+177 Silver Doll|A doll made of silver
+178 Golden Doll|A doll made of gold
+179 Copper Key|A key made of copper
+180 Silver Key|A key made of silver
+181 Golden Key|A key made of gold
+182 Badge of Poverty|Battles give less money/but more experience
+183 Fireproof Ring|Protects against fire (weak)
+184 Red Doll|A red doll
+185 Blue Doll|A blue doll
+186 Yellow Doll|A yellow doll
+187 Green Doll|A green doll
+188 Morning Trumpet|Blow it and it will be morning
+189 Noon Trumpet|Blow it and it will be noon
+190 Night Trumpet|Blow it and it will be night
+191 Windproof Ring|Protects against wind (weak)
+192 Gaia's Ring|Protects against earth (weak)
+193 Shading Bangle|Protects against light (weak)
+194 Book of Spells|Illegible
+195 Mysterious Incense|Incense with a strange smell
+196 Flint|An ordinary flint
+197 Crystal Plug|A plug made of crystal
+198 Number VIII|A number from the clock face
+199 Number I|A number from the clock face
+200 Number III|A number from the clock face
+201 Goblin Wood Key|Key to the House in Goblin Wood
+202 Scrap of Paper|"Aiguille creuse" is written on it
+203 Treasure Chest Key|It opens a treasure chest
+204 Bottle of Water|A bottle full of water
+205 Bottle of Ice|A bottle full of ice
+206 Burnt-Out Match|What is left of a match
+207 Burning Match|A match that is alight
+208 Bottle of Air|A bottle full of air
+209 Bottle of Wind|A bottle full of wind
+210 Sandbag|A bag full of sand
+211 Bag of Pebbles|A bag full of pebbles
+212 Torn Cloth|A tattered cloth
+213 Cloth Doll|A crude doll made of cloth
+214 Wooden Board|A small piece of wood
+215 Model Mill|A wooden model of a waterwheel
+216 Broken Glass|Cracked glass
+217 Glass Clock|A clock made of glass
+218 Burnt Book|What is left of a book
+219 Book of Labyrinths|A book full of mazes
+220 Clock Key|It opens the big clock
+221 HP Powder|Restores about 40 HP/(one member)
+222 HP Capsule|Restores about 100 HP/(one member)
+223 Super HP|Restores about 230 HP/(one member)
+224 Ultra HP|Restores about 550 HP/(one member)
+225 Final HP|Restores about 1300 HP/(one member)
+226 Healing Voice|Restores about 40 HP/(everyone)
+227 Cheering Voice|Restores about 100 HP/(everyone)
+228 Healing Echo|Restores about 230 HP/(everyone)
+229 Healing Song|Restores about 550 HP/(everyone)
+230 Madonna's Lullaby|Restores about 1300 HP/(everyone)
+231 NP Capsule|Restores about 30 NP/(one member)
+232 Sedative|Cures confusion (one member)
+233 Super NP|Restores about 160 NP/(one member)
+234 Ultra NP|Restores about 370 NP/(one member)
+235 Scarlet Whisper|Restores about 30 NP/(everyone)
+236 Dark Whisper|Restores about 160 NP/(everyone)
+237 Dusk Whisper|Restores about 370 NP/(everyone)
+238 Antidote|Cures poison (one member)
+239 Smelling Salts|Cures paralysis (one member)
+240 Liberating Potion|Cures binding (one member)
+241 Indra's Wrath|Attack: light, one enemy, weak
+242 Sylph's Lament|Attack: wind, one enemy, weak
+243 Sylph's Fury|Attack: wind, one enemy, medium
+244 Fire Dragon Scale|Attack: fire, one enemy, weak
+245 Indra's Tremor|Attack: light, one enemy, medium
+246 Golem's Wrath|Attack: earth, one enemy, medium
+247 Indra's Hammer|Attack: light, one enemy, strong
+248 Sylph's Embrace|Attack: wind, one enemy, strong
+249 Halcion Z|Cures sealing (one member)
+250 Fire Dragon Fang|Attack: fire, one enemy, strong
+251 Sylph's Whisper|Attack: wind, all enemies, weak
+252 Indra's Cry|Attack: light, all enemies, weak
+253 Golem's Silence|Attack: earth, all enemies, weak
+254 Golem's Cry|Attack: earth, all enemies, strong
+255 Sylph's Cry|Attack: wind, all enemies, strong
+256 Fighter's Soul|Raises STR by about 100
+257 Idaten Drink|Raises DEX by about 130
+258 Bizarre Bun|Raises POW by about 90
+259 Panacea|Cures any condition (everyone)
+260 Nuclear Rocket|300 to 3000 points of damage/to one enemy
+261 Comeback Wish|A fallen member returns/with 50% HP
+262 Unyielding Soul|A fallen member returns/with 100% HP
+263 Rejected|Back to the last save point
+264 Super Skateboard|Everyone retreats/(not from bosses)
+265 Getaway Skateboard|One member retreats/(not from bosses)
+266 Baku Flute|Calls the Baku
+267 Sealing Light|Stops the use of magic
+268 Hope of Reunion|A fallen member returns/with 25% HP
+269 Virtual Adventure|Turns your money into/experience for one member
+270 Pauper's Stone|Turns one member's experience/into money (down to 0)
+271 Copycat Charm|Use someone else's magic
+272 Dimension Charm|AP +1 for everyone./Commands are reset
+273 Short Sword|Close range
+274 Marple's Ring|Protective gear
+275 Black Garb|Protective gear
+276 Mini Passau|Close range
+277 Pimpernel Ring|Protective gear
+278 Light Armour|Protective gear
+279 Dress Sword|Close range
+280 Opera House Ring|Protective gear
+281 Leblanc's Ring|Raises DEX
+282 Knox's Ring|Raises POW
+283 Simenon's Ring|Raises HP
+284 Short Bow|Long range
+285 Manji|Long range
+286 Hindi|Long range
+287 Marple's Bangle|Protective gear
+288 Hammett's Bangle|Raises STR
+289 Strong Acid Phial|Long range
+290 Peacock Plume|Protective gear
+291 Antler Sword|Close range
+292 Survival Suit|Protective gear
+293 Mace|Close range
+294 Amazoness Sword|Close range
+295 Pimpernel Pendant|Protective gear
+296 Knox's Bangle|Raises POW
+297 Panorama Ring|Raises NP
+298 Mel Putter|Close range
+299 Fairy's Robe|Protective gear
+300 Miniature Bow|Long range
+301 Hammett's Pendant|Raises STR
+302 Lane's Earring|Protective gear
+303 Copper Horns|Protective gear
+304 Mini Solingen|Close range
+305 Judas Plume|Protective gear
+306 HM Bow|Long range
+307 Richard's Armour|Protective gear
+308 Mini Sax|Close range
+309 Mini Gendawa|Long range
+310 Pimpernel Charm|Protective gear
+311 Simenon's Earring|Raises HP
+312 Panorama Shoes|Raises NP
+313 Witch's Flask|Long range
+314 Silver Horns|Protective gear
+315 Lane's Shoes|Protective gear
+316 Mini Dirk|Close range
+317 Goddess's Flask|Long range
+318 Ellery's Armour|Protective gear
+319 Broadsword|Close range
+320 Walloon Sword|Close range
+321 Highland Sword|Close range
+322 Schiavona|Close range
+323 Tuck|Close range
+324 Gladius|Close range
+325 Orichalcum|Close range
+326 Psycho Sword|Close range
+327 Djuna's Sword|Close range
+328 Richard's Sword|Close range
+329 Ellery's Sword|Close range
+330 Metal Armour|Protective gear
+331 Heavy Armour|Protective gear
+332 Djuna's Armour|Protective gear
+333 Lane's Ring|Protective gear
+334 Lane's Bangle|Protective gear
+335 Lane's Pendant|Protective gear
+336 Lane's Medal|Protective gear
+337 Lane's Gloves|Protective gear
+338 Small Sword|Close range
+339 Rapier|Close range
+340 Pallasch|Close range
+341 Poirot's Foil|Close range
+342 Agatha's Foil|Close range
+343 Ackroyd's Bow|Long range
+344 Agatha's Bow|Long range
+345 Battle Suit|Protective gear
+346 Power Suit|Protective gear
+347 Agatha's Suit|Protective gear
+348 Marple's Pendant|Protective gear
+349 Marple's Earring|Protective gear
+350 Marple's Hairpin|Protective gear
+351 Needle Dart|Long range
+352 Kurogane|Close range
+353 Shirogane|Close range
+354 Happo Star|Long range
+355 Pinwheel Star|Long range
+356 Leroux's Shuriken|Long range
+357 Chain Mail|Protective gear
+358 Do-maru|Protective gear
+359 Leroux's Armour|Protective gear
+360 Opera Pendant|Protective gear
+361 Opera Medal|Protective gear
+362 Long Sword|Close range
+363 Kopis|Close range
+364 Tonfa|Close range
+365 Passau Knife|Close range
+366 Folding Fan|Long range
+367 Scalpel|Long range
+368 Playing Cards|Long range
+369 Viking Sword|Close range
+370 Kilij|Close range
+371 Copper Tonfa|Close range
+372 Solingen Knife|Close range
+373 Copper Fan|Long range
+374 Gale Scalpel|Long range
+375 Copper Cards|Long range
+376 Middle Bow|Long range
+377 Silver Fan|Long range
+378 Storm Scalpel|Long range
+379 Silver Cards|Long range
+380 Claymore|Close range
+381 Shamshir|Close range
+382 Silver Tonfa|Close range
+383 Rondel Dagger|Close range
+384 Long Bow|Long range
+385 Golden Fan|Long range
+386 Lightning Scalpel|Long range
+387 Golden Cards|Long range
+388 Talwar|Close range
+389 Golden Tonfa|Close range
+390 Sax|Close range
+391 Crossbow|Long range
+392 Rainbow Fan|Long range
+393 Laser Scalpel|Long range
+394 Rainbow Cards|Long range
+395 Fell's Sword|Close range
+396 Fell's Scimitar|Close range
+397 Fell's Tonfa|Close range
+398 Fell's Knife|Close range
+399 HM Fan|Long range
+400 HM Scalpel|Long range
+401 HM Cards|Long range
+402 Carr's Bow|Long range
+403 Carr's Fan|Long range
+404 Carr's Scalpel|Long range
+405 Carr's Cards|Long range
+406 Carr's Sword|Close range
+407 Carr's Scimitar|Close range
+408 Carr's Tonfa|Close range
+409 Carr's Knife|Close range
+410 Traveller's Garb|Protective gear
+411 Cheongsam|Protective gear
+412 Student's Coat|Protective gear
+413 Conjurer's Cape|Protective gear
+414 Traveller's Hides|Protective gear
+415 Kung Fu Dress|Protective gear
+416 Doctor's Coat|Protective gear
+417 Warlock's Cape|Protective gear
+418 Poet's Leather|Protective gear
+419 Feng Shui Dress|Protective gear
+420 Great Doctor Coat|Protective gear
+421 Illusionist's Cape|Protective gear
+422 Sage's Leather|Protective gear
+423 Holy Fist Dress|Protective gear
+424 Legendary Coat|Protective gear
+425 Sorcerer's Cape|Protective gear
+426 Wanderer's Garb|Protective gear
+427 Dragon Dress|Protective gear
+428 Angel's Coat|Protective gear
+429 King's Cape|Protective gear
+430 Carr's Clothes|Protective gear
+431 Carr's Dress|Protective gear
+432 Carr's Coat|Protective gear
+433 Carr's Cape|Protective gear
+434 Velvet Plume|Protective gear
+435 Velvet Hairpin|Protective gear
+436 Velvet Ring|Protective gear
+437 Velvet Hat|Protective gear
+438 Peacock Hairpin|Protective gear
+439 Peacock Bangle|Protective gear
+440 Peacock Bow Tie|Protective gear
+441 Poisoner's Plume|Protective gear
+442 Poisoner's Hairpin|Protective gear
+443 Poison Pendant|Protective gear
+444 Poisoner's Beard|Protective gear
+445 Judas Hairpin|Protective gear
+446 Judas Earring|Protective gear
+447 Judas Sunglasses|Protective gear
+448 Unicorn Plume|Protective gear
+449 Unicorn Hairpin|Protective gear
+450 Unicorn Shoes|Protective gear
+451 Unicorn Wig|Protective gear
+452 Goblin Plume|Protective gear
+453 Goblin Hairpin|Protective gear
+454 Goblin Gloves|Protective gear
+455 Goblin Top Hat|Protective gear
+456 Acid Phial|Long range
+457 Copper Staff|Close range
+458 Poison Phial|Long range
+459 Silver Staff|Close range
+460 Venom Phial|Long range
+461 Golden Staff|Close range
+462 Borgia Phial|Long range
+463 Rainbow Staff|Close range
+464 Exorcism Phial|Long range
+465 Staff of Exorcism|Close range
+466 Galaxy Phial|Long range
+467 Galaxy Staff|Close range
+468 Holy Mace|Close range
+469 Baroness's Staff|Close range
+470 Baroness's Phial|Long range
+471 Orczy's Staff|Close range
+472 Orczy's Phial|Long range
+473 Flower Robe|Protective gear
+474 Holy Maiden's Robe|Protective gear
+475 Angel's Robe|Protective gear
+476 Goddess's Robe|Protective gear
+477 Orczy's Robe|Protective gear
+478 Pimpernel Ribbon|Protective gear
+479 Pimpernel Medal|Protective gear
+480 Mini Hindi|Long range
+481 Mini Rondel|Close range
+482 Mini Uta|Long range
+483 Mini Compound Bow|Long range
+484 Dupin's Dagger|Close range
+485 Dupin's Bow|Long range
+486 Poe's Dagger|Close range
+487 Poe's Bow|Long range
+488 Tattered Dress|Protective gear
+489 Frilly Dress|Protective gear
+490 Sparkly Dress|Protective gear
+491 Shiny Dress|Protective gear
+492 Poe's Dress|Protective gear
+493 Black Cat Bangle|Protective gear
+494 Raven Pochette|Protective gear
+495 Gold-Bug Apron|Protective gear
+496 Usher Shoes|Protective gear
+497 Rue Morgue Drum|Protective gear
+498 Golden Horns|Protective gear
+499 Holmes's Horns|Protective gear
+500 Doyle's Horns|Protective gear
+501 Bronze Katar|Close range
+502 Steel Katar|Close range
+503 Van's Katar|Close range
+504 Van's Armour|Protective gear
+505 Cotton Turban|Protective gear
+506 Silk Turban|Protective gear
+507 Magma Armour|Protects against fire
+508 Water God's Sword|Close range./Element: water
+509 Euros|Protects against wind
+510 Notos|Protects against wind
+511 Zephyros|Protects against wind
+512 Skiron|Protects against wind
+513 Fire God's Foil|Long range./Element: fire
+514 Wind God's Sword|Close range./Element: wind
+515 Gaia's Robe|Protects against earth
+516 Lightning Rod|Protects against light
+517 Fire God's Dagger|Close range./Element: fire
+518 Earth God's Katar|Close range./Element: earth
+519 Agni's Armour|Protects against fire
+520 Agni's Bangle|Protects against fire
+521 Raijin Sword|Close range./Element: light
+522 Shading Bangle|Protects against light (strong)
+523 Fireproof Bangle|Protects against fire (strong)
+524 Earth Talisman|Protects against earth (strong)
+525 Windproof Bangle|Protects against wind (strong)
+526 Indra's Fang|Strengthens light magic
+527 Sylph's Fang|Strengthens wind magic
+528 Golem's Fang|Strengthens earth magic
+529 Fire Dragon Wing|Strengthens fire magic
+530 Mizuchi's Fang|Strengthens water magic
+531 Lupin's Glasses|Prevents surprise attacks
+532 Prayer of Rebirth|Revives after 3 turns
+533 Baku's Stomach|Saves 20% of the NP cost
+534 Salamander Spirit|Gives your weapon the/element of fire
+535 Earth God Idol|Gives your weapon the/element of earth
+536 Indra's Grace|Gives your weapon the/element of light
+537 Kamaitachi's Tail|Gives your weapon the/element of wind
+538 Mizuchi's Jewel|Gives your weapon the/element of water
+539 Formations Vol. 1|Joint Nightmare magic
+540 Formations Vol. 2|Joint Nightmare magic
+541 Formations Vol. 3|Joint Nightmare magic
+542 Formations Vol. 4|Joint Nightmare magic
+543 Formations Vol. 5|Joint Nightmare magic
+544 Leblanc's Pendant|Raises DEX
+545 Simenon's Pendant|Raises HP
+546 Panorama Hat|Raises NP
+547 Hammett's Earring|Raises STR
+548 Leblanc's Earring|Raises DEX
+549 Knox's Earring|Raises POW
+550 Hammett's Medal|Raises STR
+551 Leblanc's Medal|Raises DEX
+552 Knox's Medal|Raises POW
+553 Simenon's Medal|Raises HP
+554 Panorama Gloves|Raises NP
+555 Rejected?|Swaps characters between parties
+556 Falcon's Bones|Raises DEX by about 5
+557 Power Rice Cake|Raises STR by about 5
+558 Vivid Mushroom|Raises POW by about 5
+559 Crane's Beak|Raises HP by about 30
+560 Cheetah's Bones|Raises DEX by about 20
+561 Wrestler's Powder|Raises STR by about 20
+562 Halcion Z|Raises NP by about 35
+563 Incubus's Bones|Raises NP by about 50
+564 Turtle's Shell|Raises HP by about 150
+565 Charred Lizard|Raises POW by about 65
+566 Herbal Vigour Pill|Raises HP by about 240
+567 Matango|Raises POW by about 20
+568 Bio Drink|Raises HP by about 65
+569 Muscle Drink|Raises STR by about 50
+570 Mach Drink|Raises DEX by about 50
+571 Baku Brand Tonic|Raises NP by about 110
+572 Book of Experience|Raises XP by about 210
+573 Book of Adventure|Raises XP by about 290
+574 Book of Travels|Raises XP by about 410
+575 Book of Secrets|Raises XP by about 510
+576 Book of Mysteries|Raises XP by about 610
+577 N. Crystal a|A Nightmare Crystal./Fuse it at a Fusion Point
+578 N. Crystal b|A Nightmare Crystal./Fuse it at a Fusion Point
+579 N. Crystal c|A Nightmare Crystal./Fuse it at a Fusion Point
+580 N. Crystal d|A Nightmare Crystal./Fuse it at a Fusion Point
+581 N. Crystal e|A Nightmare Crystal./Fuse it at a Fusion Point
+582 N. Crystal f|A Nightmare Crystal./Fuse it at a Fusion Point
+583 N. Crystal g|A Nightmare Crystal./Fuse it at a Fusion Point
+584 Labyrinth Plan 1|Map of the Labyrinth House,/basement 1
+585 Labyrinth Plan 2|Map of the Labyrinth House,/basement 2
+586 Clock House Plan|Map of the Clock House
+587 Old Wing Plan|Rejected
+588 N. Crystal z|A Nightmare Crystal./Fuse it at a Fusion Point
+589 Odd Number Table|???
+590 Collection Room Key|Key to the Collection Rooms/of the Old Wing
+591 Archive Key|Key to the door of the archive
+592 Night Cicada|Shops will buy it
+593 Medusa's Mirror|Shops will buy it
+594 Holy Maiden's Bones|Shops will buy it
+595 Angel's Fang|Shops will buy it
+596 Baku Map|Map of the Nightmare Worlds,/from the little baku
+597 Killer I|???
+598 Killer II|???
+599 ??? Key|Nobody knows what it opens
+600 Tin Opener|An ordinary tin opener
+601 Storeroom Key|Key to the storeroom upstairs/in the Doll House
+602 Baku Coupon|Shops give you items for it
+603 Baku Hat|Protective gear
+604 Baku Sword|Close range
+605 Baku Armour|Protective gear
+606 Collection Room Key|Key to the Collection Rooms/of the Old Wing
+607 Archive Key|Key to the door of the archive

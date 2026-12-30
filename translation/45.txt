@@ -1,0 +1,74 @@
+1 Jump to the end?<15>Yes/No
+2 You're in great form, Souichi.
+3 Hm? Now that you mention it... Here in the Doll House, I've grown far more than any of you.
+4 So it's me this time...
+5 I know, couldn't we get across with this?
+6 You used the Bridge of Bones!
+7 There's a doll of a soldier, made of aluminium.
+8 Hello.
+9 Let's go and see what it was that fell out of the chest.
+10 Take a look at it?<15>Yes/No
+11 If you look closely, the hand is made to hold something.
+12 Let it hold the dagger?<15>Yes/No
+13 You let it hold the Ornamental Aluminium Dagger!
+14 Oh, the treasure chest!
+15 The treasure chest hanging by the wall opened, and something fell down!
+16 All of a sudden, the floor gave way!
+17 There's something lying here.
+18 You got the Ornamental Aluminium Dagger!
+19 There's an invisible wall. We can't go any further.
+20 There's a pair of scales.
+21 It looks as if something will happen if we put something on it.
+22 I took the weight off the scales.
+23 On which side will you put the weight?<15>Right/Left
+24 You got the Copper Doll!
+25 You have a doll. It's very precious, so you'd better take good care of it. Don't leave it lying around.
+26 There are pitfalls all over the place. Isn't it scary? But if you fall in, something good may come of it.
+27 There's a copper stand.
+28 You put the Copper Doll on the stand!
+29 I took the Copper Doll.
+30 You got the Copper Key!
+31 You got the Judas Plume!
+32 You used the Copper Key!
+33 You used the Silver Key!
+34 You used the Golden Key!
+35 We pulled the lever, so the warp zone ought to be working now.
+36 There's a doll's arm.
+37 Phew. Thanks.
+38 Heeey, hurry up and bring me the key.
+39 There's a skull hanging in the air.
+40 Heeey, undo that lock and save me. If you save me, I'll give you something nice.
+41 I-it talked...
+42 Yurie, I think it's about time you stopped being surprised at things like this.
+43 It's the Nightmare, after all. Whatever happens, it's nothing strange.
+44 There's a keyhole, but we don't have a key that fits.
+45 Then go and look for the key. It's the Skull Key.
+46 You used the Skull Key!
+47 Phew, down at last. Here, a promise is a promise. You can have this.
+48 You got the Bridge of Bones!
+49 Right, now we can get across to places we couldn't reach.
+50 The Skull Key is lying here.
+51 If it fell down here... then this must be what was in the treasure chest on the floor above.
+52 You got the Skull Key!
+53 There's a golden stand.
+54 You put the Golden Doll on the stand!
+55 I took the Golden Doll.
+56 You got the Golden Key!
+57 You got the Weight!
+58 There's a silver stand.
+59 You put the Silver Doll on the stand!
+60 I took the Silver Doll.
+61 You got the Silver Key!
+62 There's a spring.
+63 There's something written on the signboard. Let me see... "Put a doll into the spring."
+64 Right, let's try putting this doll in.
+65 You put the Copper Doll into the spring!
+66 The doll changed into the Silver Doll!
+67 You put the Silver Doll into the spring!
+68 The doll changed into the Golden Doll!
+69 You put the Golden Doll into the spring!
+70 The doll changed into the Copper Doll!
+71 So this time it is me. Don't tell me...
+72 You beat the Rika Doll!
+73 These are... parts of a doll. The left arm and the belly.
+74 You got the doll's left arm and the doll's belly!

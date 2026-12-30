@@ -1,0 +1,77 @@
+1 Oh... It all looks different somehow.
+2 The rooms aren't where they used to be, either.
+3 The Last Mansion is a mansion that changes and grows... You mustn't let a thing like this surprise you, all of you.
+4 The door is broken.
+5 It's no good. We can't get upstairs.
+6 ...It won't open. But it isn't locked.
+7 This is no time to be outside!
+8 Maya's right. If we don't do something quickly, something terrible will happen!
+9 There seems to be some power at work.
+10 Miruko!!
+11 So you've come back. How very good of you. You've come back to be eaten by the mansion.
+12 This time we really will take you there. To the lovely world of the Nightmare.
+13 You beat Orochi (Nightmare Version)!
+14 You beat Tamami (Nightmare Version)!
+15 Miruko!
+16 Ah... Aah...
+17 You've saved me. I thought I was done for...
+18 I'm sorry we took so long.
+19 Then there are two more who've been caught?
+20 Who's that? And that dragon...
+21 This is Mr. Seiji Nakamura. And the dragon is the dog...
+22 Whaat? What's Seiji Nakamura doing...?
+23 I'll tell you all about it later. We have to hurry now.
+24 ...All right.
+25 ...This time it looks as if it's really over.
+26 And our clothes are back as they were...
+27 But what on earth was that thing just now...?
+28 Mm, look out! The mansion's...
+29 Let's get out, quickly. We'd have nothing to show for it if we died here.
+30 Mizuki!!
+31 <0c01>, behind ya!
+32 I have been waiting for you. If you were all to vanish at this point, it would put us in a very awkward position.
+33 After all, the Last Mansion is just about to be completed.
+34 There are a good many of you. Dear, dear. And who should I see but Master Seiji himself...
+35 Very well. I shall see to it that all of you are entertained together.
+36 Heh, heh, heh... Hah, hah, hah...
+37 You beat Kinugawa (Nightmare Version)!
+38 You beat Beppu (Nightmare Version)!
+39 Phew, ya saved me! I really thought that was it for me, honest.
+40 ...Thank goodness.
+41 What's this? There's a whole lot more of ya than there was before I went missin'.
+42 I'll introduce them later. First we have to do something about this mansion...
+43 Mr. Nakamura, what should we do?
+44 It's that thing. Whatever happens, we have to destroy that thing...
+45 You mean... Chiori?
+46 It must be somewhere in this mansion. We have to find it, before it has come back to life completely...
+47 There is no need for that. I am here.
+48 ...Did we get her?
+49 No... I think it only ran away.
+50 It looks as if the crucial part is still to come.
+51 There are two ways in...
+52 So we're supposed to split up? Well, there are enough of us, so that shouldn't be a problem.
+53 <0c01>. You and Yurie, and Maya, and that dragon...
+54 His name's <0c02>.
+55 The four of you, with <0c02>, go on ahead. You've made it all the way here together, so you ought to be a balanced team.
+56 We'll meet up again later. That's how these things usually go.
+57 The rest of you will come with me. All right?
+58 Yes.
+59 I guess there's no helpin' it.
+60 I'm in your hands.
+61 Right, let's go.
+62 Beyond here... It seems to lead to the front hall.
+63 You got Ellery's Armour!
+64 You got an Ultra NP!
+65 You got Simenon's Medal!
+66 Souichi!!
+67 There's somebody here!
+68 This time I shall cook you properly. How would you like to be done?
+69 Boiled? Grilled? Deep-fried? Or sliced up alive?
+70 Come along, then!
+71 You beat Arima (Nightmare Version)!
+72 ...You certainly took your time. I was so tired of waiting, I nearly fell asleep.
+73 ...Hm? That old fellow there... It can't be... Seiji Nakamura?
+74 He was being held prisoner in the basement of the Decagon House.
+75 They were good enough to rescue me.
+76 So you were alive. Well, that is a surprise...
+77 Then there's only Mizuki left. We have to get him out, quickly.

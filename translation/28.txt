@@ -1,0 +1,85 @@
+1 It's the Nightmare World, isn't it?
+2 So it seems.
+3 I'm counting on you, Mizuki. Since we came to the Mill House, you seem to have "grown" more than any of us.
+4 Heheh. Leave it to me.
+5 ^<Notice Board>
+6 "Blow the flute, and the Shadow Man shall appear and lend his aid."
+7 You blew the Shadow-Calling Flute!
+8 Ahead waits the master of this Nightmare World. For the one who blew the flute, I shall lay a bridge.
+9 <Cemetery Entrance>, it says. What a place to end up in.
+10 You used the Cemetery Key!
+11 They say the Moonstone is a treasure from a temple in India. The people of this Nightmare World love things that glitter.
+12 Did you find the three keys? "The Cemetery Key, the Ossuary Key, and the House Key." Those three.
+13 Say, have you met the Shadow Man yet? He lives in that house there.
+14 I do not come unless the flute is blown. Seek the three keys, and take what is in the rooms. There you will find the flute.
+15 Um, where are these three keys?
+16 Um, the three keys...
+17 Argh, he's a cold fish. He could at least give us a hint.
+18 You got a Hindi!
+19 ^<Cemetery>
+20 The door says <Ossuary>.
+21 It looks as if it's locked again.
+22 You used the Ossuary Key!
+23 Something is lying here.
+24 ^<Ossuary>
+25 You got a Broken Moonstone!
+26 The Broken Moonstones changed into the Moonstone!
+27 To think the two stones would join together into one...
+28 But it's a really pretty stone, isn't it?
+29 Gazin' at a pretty stone... You're a woman after all, Miruko.
+30 Well! How rude!
+31 ^<Well>
+32 You let down the well ladder!
+33 It looks pretty deep.
+34 I think we could get down there, if only we had a ladder...
+35 Excuse me, we'd like to get past here.
+36 To pass... give. Give Moonstone.
+37 Moonstone?
+38 What, you not know? Waste of time talking to you.
+39 Here, the Moonstone.
+40 Is something wrong?
+41 Not this one. Not half one. Want proper whole one.
+42 Picky, ain't he?
+43 It doesn't look as if we can get any further unless we do something about this monster.
+44 Can't be helped. Let's look for the Moonstone.
+45 We've got the Moonstone, but... what shall we do?
+46 He wants it. Why not just give it to him?
+47 What? But... it might be something important...
+48 You never can make up your mind. Stop ditherin' an' hand it over.
+49 Oi, Mr. Monster, this is for you!
+50 Mizuki threw the Moonstone to the monster!
+51 Aah, he's eaten it!
+52 See? I'm on top form. Nothin' I do can go wrong.
+53 ...Good grief. I never thought that would really work.
+54 Why not? The monster looked happy too.
+55 You got the Shadow-Calling Flute!
+56 Right, now we can call the Shadow Man at last.
+57 Yes. Let's go back to the pond.
+58 ^<Empty House>
+59 You used the House Key!
+60 It's locked. There's no sign of anyone living here.
+61 You got the House Key!
+62 This treasure chest... It won't open.
+63 There's a hollow in the chest, as if something fits into it.
+64 It's about the size of a pebble... What should we put in it?
+65 The Blue Carbuncle. Let's try putting that in. Isn't it just the right size?
+66 You put the Blue Carbuncle into the hollow of the chest!
+67 We did it, it's open!
+68 ^<Bust of Napoleon>
+69 The bust of Napoleon smashed to pieces!
+70 You got the Cemetery Key!
+71 You got the Ossuary Key!
+72 You got a Sealing Light!
+73 What are these footprints, I wonder?
+74 Ah! There's a switch of some kind.
+75 Press it?<15>Press/Don't press
+76 I can't see anything like a keyhole. It doesn't look as if this one opens with a key.
+77 You got the Well Ladder!
+78 There's a goose here, of all places.
+79 It looks hungry. Let's give it something.
+80 You gave the goose its feed!
+81 The goose spat out the Blue Carbuncle!
+82 You got the Blue Carbuncle!
+83 You got the Goose Feed!
+84 You beat the Golden Venus!
+85 You got Gear 2!
